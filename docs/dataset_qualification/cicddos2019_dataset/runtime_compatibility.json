@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-0026",
+  "required_features": 40,
+  "mapped_features": 36,
+  "exact_matches": 36,
+  "synonym_matches": 0,
+  "derived_features": 0,
+  "missing_features": [
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Min Packet Length",
+    "Max Packet Length"
+  ],
+  "semantic_conflicts": [],
+  "compatibility": "Partially Compatible"
+}

@@ -1,0 +1,44 @@
+{
+  "dataset_id": "DS-0009",
+  "dataset_name": "Thursday-01-03-2018_TrafficForML_CICFlowMeter",
+  "provenance": {
+    "source_name": "/home/mahanth-s/CICIDS2018_ML",
+    "source_directory": "/home/mahanth-s/CICIDS2018_ML",
+    "discovery_timestamp": "2026-07-23T19:08:56.326544",
+    "original_filename": "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+    "copied_filename": "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+    "sha256": "b0534c5d7d8b41e03df71c6966c995d116a8ed28e61f377c8b14cdf5d28f4edf",
+    "size_bytes": 107842858,
+    "audit_version": "1.1"
+  },
+  "rows": 331125,
+  "columns": 80,
+  "representation": "Flow-level, CICFlowMeter-derived",
+  "label_metadata": {
+    "total_unique": 3,
+    "type": "Multiclass",
+    "suspected_benign": [
+      "Benign"
+    ],
+    "suspected_attack": [],
+    "suspected_unknown": [
+      "Infilteration",
+      "Label"
+    ],
+    "label_column": "Label"
+  },
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "qualified": "Pending",
+  "parsing_statistics": {
+    "parsing_time_sec": 5.51,
+    "hashing_time_sec": 0.14,
+    "rows_per_sec": 60111
+  },
+  "quality_score_informational": {
+    "Integrity": "20/20",
+    "Completeness": "18/20",
+    "Documentation": "10/10",
+    "Parse Success": "20/20"
+  }
+}

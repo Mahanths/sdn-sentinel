@@ -1,0 +1,12 @@
+{
+    "status": "FAIL",
+    "timestamp": "2026-08-05T23:24:34.170538",
+    "evidence": {
+        "tx_id": "tx-1785952500-192.168.1.100"
+    },
+    "failure_reason": [
+        "tx_id not found in ONOS enforcement history.",
+        "OVS Drop rule not found for target MAC.",
+        "Projection DTO parity broken for tx_id."
+    ]
+}

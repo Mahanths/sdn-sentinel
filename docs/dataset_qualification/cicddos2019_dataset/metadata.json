@@ -1,0 +1,60 @@
+{
+  "dataset_id": "DS-0026",
+  "dataset_name": "cicddos2019_dataset",
+  "provenance": {
+    "source_name": "/home/mahanth-s/datasets",
+    "source_directory": "/home/mahanth-s/datasets",
+    "discovery_timestamp": "2026-07-23T19:12:08.748920",
+    "original_filename": "cicddos2019_dataset.csv",
+    "copied_filename": "cicddos2019_dataset.csv",
+    "sha256": "97af3b16e45f5309a6492cc16d947a74fdc135267f03756b8cea2eb13f4b2379",
+    "size_bytes": 154662153,
+    "audit_version": "1.1"
+  },
+  "rows": 431371,
+  "columns": 80,
+  "representation": "Flow-level, CICFlowMeter-derived",
+  "label_metadata": {
+    "total_unique": 18,
+    "type": "Multiclass",
+    "suspected_benign": [
+      "Benign"
+    ],
+    "suspected_attack": [
+      "DrDoS_NTP",
+      "DrDoS_UDP",
+      "DrDoS_MSSQL",
+      "DrDoS_DNS",
+      "DrDoS_SNMP",
+      "DrDoS_LDAP",
+      "DrDoS_NetBIOS",
+      "WebDDoS"
+    ],
+    "suspected_unknown": [
+      "TFTP",
+      "Syn",
+      "UDP",
+      "UDP-lag",
+      "MSSQL",
+      "LDAP",
+      "Portmap",
+      "NetBIOS",
+      "UDPLag"
+    ],
+    "label_column": "Label"
+  },
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "qualified": "Pending",
+  "parsing_statistics": {
+    "parsing_time_sec": 2.89,
+    "hashing_time_sec": 0.15,
+    "rows_per_sec": 149454
+  },
+  "quality_score_informational": {
+    "Integrity": "20/20",
+    "Completeness": "20/20",
+    "Documentation": "10/10",
+    "Parse Success": "20/20"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "report_type": "forwarding_pipeline",
+  "generated_at": "2026-07-06T10:24:45Z",
+  "summary": {
+    "pass": 16,
+    "fail": 0
+  },
+  "results": [
+    {
+      "check": "OVS bridge s1 exists",
+      "pass": true,
+      "observed": "rc=0",
+      "expected": "bridge s1 must exist (rc=0)",
+      "detail": ""
+    },
+    {
+      "check": "OVS bridge s1 link state UP",
+      "pass": true,
+      "observed": "operstate=unknown",
+      "expected": "up or unknown",
+      "detail": ""
+    },
+    {
+      "check": "OVS fail-mode (expect: secure)",
+      "pass": true,
+      "observed": "fail-mode=secure",
+      "expected": "secure (set intentionally)",
+      "detail": "CRITICAL: secure fail-mode means the switch DROPS ALL PACKETS when controller disconnects or no flow matches"
+    },
+    {
+      "check": "OVS controller is_connected",
+      "pass": true,
+      "observed": "is_connected=True",
+      "expected": "is_connected=true",
+      "detail": ""
+    },
+    {
+      "check": "OpenFlow flow table readable",
+      "pass": true,
+      "observed": "total_flows=6 normal_flows=1 sentinel_flows=0",
+      "expected": "total_flows>0",
+      "detail": ""
+    },
+    {
+      "check": "NORMAL forwarding rule exists",
+      "pass": true,
+      "observed": "NORMAL action flows=1",
+      "expected": ">0 NORMAL flows for basic L2 forwarding",
+      "detail": ""
+    },
+    {
+      "check": "NORMAL rule packet counter >0",
+      "pass": true,
+      "observed": "n_packets=137633",
+      "expected": "n_packets>0 (traffic forwarded)",
+      "detail": ""
+    },
+    {
+      "check": "veth pair ovs-wan/ovs-router",
+      "pass": true,
+      "observed": "ovs-wan=up; ovs-router=up",
+      "expected": "ovs-wan=up ovs-router=up",
+      "detail": ""
+    },
+    {
+      "check": "ovs-wan attached to s1 bridge",
+      "pass": true,
+      "observed": "ports=enx00e04c3a1890,ovs-wan",
+      "expected": "ovs-wan must be in s1 bridge",
+      "detail": ""
+    },
+    {
+      "check": "IP forwarding enabled",
+      "pass": true,
+      "observed": "ip_forward=1",
+      "expected": "1 (enabled)",
+      "detail": ""
+    },
+    {
+      "check": "NAT MASQUERADE rule present",
+      "pass": true,
+      "observed": "MASQUERADE=found",
+      "expected": "MASQUERADE rule present",
+      "detail": ""
+    },
+    {
+      "check": "iptables FORWARD rules present",
+      "pass": true,
+      "observed": "FORWARD rules present=yes",
+      "expected": "ACCEPT rules for ovs-router",
+      "detail": ""
+    },
+    {
+      "check": "Gateway 10.10.10.1 reachable",
+      "pass": true,
+      "observed": "ping 10.10.10.1 via ovs-router: OK (2 packets transmitted, 2 received, 0% packet loss, time 1060ms)",
+      "expected": "100% success",
+      "detail": ""
+    },
+    {
+      "check": "DNS resolution via 8.8.8.8",
+      "pass": true,
+      "observed": "dig @8.8.8.8 google.com: resolved",
+      "expected": "IP address returned",
+      "detail": ""
+    },
+    {
+      "check": "ONOS fwd application ACTIVE",
+      "pass": true,
+      "observed": "state=ACTIVE",
+      "expected": "state=ACTIVE",
+      "detail": ""
+    },
+    {
+      "check": "Verifier contradiction check",
+      "pass": true,
+      "observed": "No contradiction (data plane and control plane agree)",
+      "expected": "control plane and data plane consistent",
+      "detail": ""
+    }
+  ],
+  "raw_evidence": {
+    "bridge_rc": 0,
+    "bridge_operstate": "unknown",
+    "fail_mode": "secure",
+    "ovs_show_snippet": "7de94b70-95f1-4432-beb0-16565a5d8445\n    Bridge s1\n        Controller \"tcp:127.0.0.1:6653\"\n            is_connected: true\n        fail_mode: secure\n        Port s1\n            Interface s1\n                type: internal\n        Port enx00e04c3a1890\n            Interface enx00e04c3a1890\n        Port ovs-wan\n            Interface ovs-wan\n    ovs_version: \"3.3.4\"",
+    "ovs_is_connected": true,
+    "ovs_dump_rc": 0,
+    "ovs_dump_stderr": "",
+    "ovs_flow_count": 6,
+    "ovs_flows": [
+      "cookie=0x100009465555a, duration=29.486s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40000,dl_type=0x88cc actions=CONTROLLER:65535,clear_actions",
+      "cookie=0x10000021b41dc, duration=29.486s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=5,ip actions=CONTROLLER:65535,clear_actions",
+      "cookie=0x10000ea6f4b8e, duration=29.486s, table=0, n_packets=259, n_bytes=10878, send_flow_rem priority=40000,arp actions=CONTROLLER:65535,clear_actions",
+      "cookie=0x100007a585b6f, duration=29.486s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40000,dl_type=0x8942 actions=CONTROLLER:65535,clear_actions",
+      "cookie=0xb00000cd56338f, duration=12.977s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=22000,ip,dl_src=08:00:27:aa:03:8f,nw_src=10.10.10.105 actions=meter:1,NORMAL",
+      "cookie=0xb00000dade129c, duration=1499.363s, table=0, n_packets=137633, n_bytes=129577922, send_flow_rem priority=100 actions=NORMAL"
+    ],
+    "normal_flow_count": 1,
+    "sentinel_flow_count": 0,
+    "normal_flows": [
+      "cookie=0xb00000dade129c, duration=1499.363s, table=0, n_packets=137633, n_bytes=129577922, send_flow_rem priority=100 actions=NORMAL"
+    ],
+    "sentinel_flows": [],
+    "normal_pkt_count": 137633,
+    "veth_states": {
+      "ovs-wan": "up",
+      "ovs-router": "up"
+    },
+    "ovs_ports": "enx00e04c3a1890\novs-wan",
+    "ip_forward": "1",
+    "nat_postrouting": "Chain POSTROUTING (policy ACCEPT)\nnum  target     prot opt source               destination         \n1    MASQUERADE  0    --  172.17.0.0/16        0.0.0.0/0           \n2    MASQUERADE  0    --  0.0.0.0/0            0.0.0.0/0",
+    "iptables_forward": "Chain FORWARD (policy DROP)\ntarget     prot opt source               destination         \nSDN_SENTINEL  0    --  0.0.0.0/0            0.0.0.0/0           \nDOCKER-USER  0    --  0.0.0.0/0            0.0.0.0/0           \nDOCKER-FORWARD  0    --  0.0.0.0/0            0.0.0.0/0           \nACCEPT     0    --  0.0.0.0/0            0.0.0.0/0           \nACCEPT     0    --  0.0.0.0/0            0.0.0.0/0            state RELATED,ESTABLISHED",
+    "gateway_ping_rc": 0,
+    "gateway_ping_out": "PING 10.10.10.1 (10.10.10.1) from 10.10.10.1 ovs-router: 56(84) bytes of data.\n64 bytes from 10.10.10.1: icmp_seq=1 ttl=64 time=0.033 ms\n64 bytes from 10.10.10.1: icmp_seq=2 ttl=64 time=0.038 ms\n\n--- 10.10.10.1 ping statistics ---\n2 packets transmitted, 2 received, 0% packet loss, time 1060ms\nrtt mi",
+    "dns_out": "142.251.43.206",
+    "dns_rc": 0,
+    "onos_fwd_state": "ACTIVE"
+  }
+}

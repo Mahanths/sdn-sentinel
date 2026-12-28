@@ -1,0 +1,11 @@
+{
+    "status": "PASS",
+    "timestamp": "2026-08-05T18:07:55.247479",
+    "evidence": {
+        "mac_address": "00:11:22:33:44:55",
+        "version_before": 276,
+        "version_after": 277,
+        "difference": 1
+    },
+    "failure_reason": []
+}

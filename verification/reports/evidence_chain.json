@@ -1,0 +1,159 @@
+[
+  {
+    "evidence_id": "EVID-20260706-162410966689",
+    "stage": "Packet Capture",
+    "timestamp": "2026-07-06T10:54:12.126380+00:00",
+    "pass": true,
+    "summary": {
+      "Traffic Agent process alive": "PIDs: 17748,17749,17750",
+      "Capture interface enx00e04c3a1890 exists and is receiving": "exists=True operstate=up rx_t1=300904 rx_t2=301662 incrementing=True",
+      "Agent stats: packets captured > 0": "packets_captured=365454 ignored=367618 flows_exported=338 age=0.4s interface=enx00e04c3a1890",
+      "Monitored subnet filter configured": "subnets=['10.10.10.0/24']",
+      "SDN_SENTINEL iptables chain exists (PolicyEnforcer alive)": "Chain exists=True, rules=1",
+      "Agent log: recent TELEMETRY PIPELINE entries": "pipeline_entries=True flow_finalized=True pipeline_failure=False log_age=10.4s"
+    },
+    "report": "/home/mahanth-s/sdnproject/verification/reports/2026-07-06_16-24_packet_capture.txt"
+  },
+  {
+    "evidence_id": "EVID-20260706-162418923317",
+    "stage": "Flow Builder",
+    "timestamp": "2026-07-06T10:54:18.927606+00:00",
+    "pass": false,
+    "summary": {
+      "Flow Builder: flows exported > 0": "packets_captured=365454 ignored=367618 flows_exported=338 (ratio=0.1%) stats_age=7.2s",
+      "Flow Builder: Dual-direction subnet filter analysis": "external_traffic_dropped=True monitored_subnets=['10.10.10.0/24']",
+      "Flow Builder: Finalization rules vs. attack patterns": "2 finalized, 3 dropped/buffered",
+      "Flow Builder: API submission log (last 100 lines)": "pre_send_entries=6 responses=6 successes=7 failures=0 batch_lines=6"
+    },
+    "report": "/home/mahanth-s/sdnproject/verification/reports/2026-07-06_16-24_flow_builder.txt"
+  },
+  {
+    "evidence_id": "EVID-20260706-162426460142",
+    "stage": "Feature Vector",
+    "timestamp": "2026-07-06T10:54:26.481449+00:00",
+    "pass": false,
+    "summary": {
+      "feature_list_v2.json readable": "count=40, first=['Flow Duration', 'Tot Fwd Pkts', 'Tot Bwd Pkts'], last=['Pkt Len Min', 'Pkt Len Max', 'Pkt Len Mean']",
+      "Model artifact files present": "{'isolation_forest_v2.pkl': 'OK (2020KB)', 'xgboost_model_v2.pkl': 'OK (7918KB)', 'scaler_v2.pkl': 'OK (2KB)', 'label_encoder_v2.pkl': 'OK (0KB)', 'feature_list_v2.json': 'OK (0KB)'}",
+      "Feature vector construction (synthetic DoS flow)": "feature_count=40 non_zero=22 flow_pkts_s=200 flow_byts_s=12800 fv_pass=True missing=[] extra=[]",
+      "API /batch_predict with synthetic DoS vector": "HTTP 200 but ALL FLOWS REJECTED (rejected_count=1)"
+    },
+    "report": "/home/mahanth-s/sdnproject/verification/reports/2026-07-06_16-24_feature_vector.txt"
+  },
+  {
+    "evidence_id": "EVID-20260706-162441146692",
+    "stage": "Detection Events (SQLite)",
+    "timestamp": "2026-07-06T10:54:41.806558+00:00",
+    "pass": false,
+    "summary": {
+      "SQLite 'flows' table contains detection events": "count=2461 latest=Benign",
+      "SQLite 'hosts' table updates trust_history": "hosts_with_history=0",
+      "Live detection event injection (End-to-End)": "api_label=Benign db_label=Benign ok=True"
+    },
+    "report": "/home/mahanth-s/sdnproject/verification/reports/2026-07-06_16-24_detection_events.txt"
+  },
+  {
+    "evidence_id": "EVID-20260706-164205473942",
+    "stage": "Flow Builder",
+    "timestamp": "2026-07-06T11:12:05.477666+00:00",
+    "pass": false,
+    "summary": {
+      "Flow Builder: flows exported > 0": "packets_captured=539319 ignored=541888 flows_exported=458 (ratio=0.1%) stats_age=4.4s",
+      "Flow Builder: Dual-direction subnet filter analysis": "external_traffic_dropped=True monitored_subnets=['10.10.10.0/24']",
+      "Flow Builder: Finalization rules vs. attack patterns": "2 finalized, 3 dropped/buffered",
+      "Flow Builder: API submission log (last 100 lines)": "pre_send_entries=6 responses=6 successes=6 failures=0 batch_lines=6"
+    },
+    "report": "/home/mahanth-s/sdnproject/verification/reports/2026-07-06_16-42_flow_builder.txt"
+  },
+  {
+    "evidence_id": "EVID-20260706-165622192741",
+    "stage": "Feature Vector",
+    "timestamp": "2026-07-06T11:26:22.214733+00:00",
+    "pass": false,
+    "summary": {
+      "feature_list_v2.json readable": "count=40, first=['Flow Duration', 'Tot Fwd Pkts', 'Tot Bwd Pkts'], last=['Pkt Len Min', 'Pkt Len Max', 'Pkt Len Mean']",
+      "Model artifact files present": "{'isolation_forest_v2.pkl': 'OK (2020KB)', 'xgboost_model_v2.pkl': 'OK (7918KB)', 'scaler_v2.pkl': 'OK (2KB)', 'label_encoder_v2.pkl': 'OK (0KB)', 'feature_list_v2.json': 'OK (0KB)'}",
+      "Feature vector construction (synthetic DoS flow)": "feature_count=40 non_zero=22 flow_pkts_s=200 flow_byts_s=12800 fv_pass=True missing=[] extra=[]",
+      "API /batch_predict with synthetic DoS vector": "HTTP 200 but ALL FLOWS REJECTED (rejected_count=1)"
+    },
+    "report": "/home/mahanth-s/sdnproject/verification/reports/2026-07-06_16-56_feature_vector.txt"
+  },
+  {
+    "evidence_id": "EVID-20260706-165738191996",
+    "stage": "Flow Builder",
+    "timestamp": "2026-07-06T11:27:38.204148+00:00",
+    "pass": true,
+    "summary": {
+      "Flow Builder: flows exported > 0": "packets_captured=568336 ignored=571079 flows_exported=558 (ratio=0.1%) stats_age=7.9s",
+      "Flow Builder: Dual-direction subnet filter analysis": "external_traffic_dropped=False monitored_subnets=['10.10.10.0/24']",
+      "Flow Builder: Finalization rules vs. attack patterns": "2 finalized, 3 dropped/buffered",
+      "Flow Builder: API submission log (last 100 lines)": "pre_send_entries=6 responses=6 successes=6 failures=0 batch_lines=6"
+    },
+    "report": "/home/mahanth-s/sdnproject/verification/reports/2026-07-06_16-57_flow_builder.txt"
+  },
+  {
+    "evidence_id": "EVID-20260706-165751694352",
+    "stage": "Feature Vector",
+    "timestamp": "2026-07-06T11:27:51.704376+00:00",
+    "pass": false,
+    "summary": {
+      "feature_list_v2.json readable": "count=40, first=['Flow Duration', 'Tot Fwd Pkts', 'Tot Bwd Pkts'], last=['Pkt Len Min', 'Pkt Len Max', 'Pkt Len Mean']",
+      "Model artifact files present": "{'isolation_forest_v2.pkl': 'OK (2020KB)', 'xgboost_model_v2.pkl': 'OK (7918KB)', 'scaler_v2.pkl': 'OK (2KB)', 'label_encoder_v2.pkl': 'OK (0KB)', 'feature_list_v2.json': 'OK (0KB)'}",
+      "Feature vector construction (synthetic DoS flow)": "feature_count=40 non_zero=22 flow_pkts_s=200 flow_byts_s=12800 fv_pass=True missing=[] extra=[]",
+      "API /batch_predict with synthetic DoS vector": "HTTP 200 but ALL FLOWS REJECTED (rejected_count=1)"
+    },
+    "report": "/home/mahanth-s/sdnproject/verification/reports/2026-07-06_16-57_feature_vector.txt"
+  },
+  {
+    "evidence_id": "EVID-20260706-165829554788",
+    "stage": "Feature Vector",
+    "timestamp": "2026-07-06T11:28:29.564481+00:00",
+    "pass": false,
+    "summary": {
+      "feature_list_v2.json readable": "count=40, first=['Flow Duration', 'Tot Fwd Pkts', 'Tot Bwd Pkts'], last=['Pkt Len Min', 'Pkt Len Max', 'Pkt Len Mean']",
+      "Model artifact files present": "{'isolation_forest_v2.pkl': 'OK (2020KB)', 'xgboost_model_v2.pkl': 'OK (7918KB)', 'scaler_v2.pkl': 'OK (2KB)', 'label_encoder_v2.pkl': 'OK (0KB)', 'feature_list_v2.json': 'OK (0KB)'}",
+      "Feature vector construction (synthetic DoS flow)": "feature_count=40 non_zero=22 flow_pkts_s=200 flow_byts_s=12800 fv_pass=True missing=[] extra=[]",
+      "API /batch_predict with synthetic DoS vector": "HTTP 200 but ALL FLOWS REJECTED (rejected_count=1)"
+    },
+    "report": "/home/mahanth-s/sdnproject/verification/reports/2026-07-06_16-58_feature_vector.txt"
+  },
+  {
+    "evidence_id": "EVID-20260706-170104227166",
+    "stage": "Feature Vector",
+    "timestamp": "2026-07-06T11:31:04.235738+00:00",
+    "pass": false,
+    "summary": {
+      "feature_list_v2.json readable": "count=40, first=['Flow Duration', 'Tot Fwd Pkts', 'Tot Bwd Pkts'], last=['Pkt Len Min', 'Pkt Len Max', 'Pkt Len Mean']",
+      "Model artifact files present": "{'isolation_forest_v2.pkl': 'OK (2020KB)', 'xgboost_model_v2.pkl': 'OK (7918KB)', 'scaler_v2.pkl': 'OK (2KB)', 'label_encoder_v2.pkl': 'OK (0KB)', 'feature_list_v2.json': 'OK (0KB)'}",
+      "Feature vector construction (synthetic DoS flow)": "feature_count=40 non_zero=22 flow_pkts_s=200 flow_byts_s=12800 fv_pass=True missing=[] extra=[]",
+      "API /batch_predict with synthetic DoS vector": "HTTP 200 but ALL FLOWS REJECTED (rejected_count=1)"
+    },
+    "report": "/home/mahanth-s/sdnproject/verification/reports/2026-07-06_17-01_feature_vector.txt"
+  },
+  {
+    "evidence_id": "EVID-20260706-170508666632",
+    "stage": "Feature Vector",
+    "timestamp": "2026-07-06T11:35:08.815523+00:00",
+    "pass": false,
+    "summary": {
+      "feature_list_v2.json readable": "count=40, first=['Flow Duration', 'Tot Fwd Pkts', 'Tot Bwd Pkts'], last=['Pkt Len Min', 'Pkt Len Max', 'Pkt Len Mean']",
+      "Model artifact files present": "{'isolation_forest_v2.pkl': 'OK (2020KB)', 'xgboost_model_v2.pkl': 'OK (7918KB)', 'scaler_v2.pkl': 'OK (2KB)', 'label_encoder_v2.pkl': 'OK (0KB)', 'feature_list_v2.json': 'OK (0KB)'}",
+      "Feature vector construction (synthetic DoS flow)": "feature_count=40 non_zero=22 flow_pkts_s=200 flow_byts_s=12800 fv_pass=True missing=[] extra=[]",
+      "API /batch_predict with synthetic DoS vector": "label=Benign is_attack=False if_score=0.03980225690620387 elapsed=0.14s"
+    },
+    "report": "/home/mahanth-s/sdnproject/verification/reports/2026-07-06_17-05_feature_vector.txt"
+  },
+  {
+    "evidence_id": "EVID-20260706-170519399656",
+    "stage": "Feature Vector",
+    "timestamp": "2026-07-06T11:35:19.455658+00:00",
+    "pass": false,
+    "summary": {
+      "feature_list_v2.json readable": "count=40, first=['Flow Duration', 'Tot Fwd Pkts', 'Tot Bwd Pkts'], last=['Pkt Len Min', 'Pkt Len Max', 'Pkt Len Mean']",
+      "Model artifact files present": "{'isolation_forest_v2.pkl': 'OK (2020KB)', 'xgboost_model_v2.pkl': 'OK (7918KB)', 'scaler_v2.pkl': 'OK (2KB)', 'label_encoder_v2.pkl': 'OK (0KB)', 'feature_list_v2.json': 'OK (0KB)'}",
+      "Feature vector construction (synthetic DoS flow)": "feature_count=40 non_zero=22 flow_pkts_s=200 flow_byts_s=12800 fv_pass=True missing=[] extra=[]",
+      "API /batch_predict with synthetic DoS vector": "label=Benign is_attack=False if_score=0.03980225690620387 elapsed=0.05s"
+    },
+    "report": "/home/mahanth-s/sdnproject/verification/reports/2026-07-06_17-05_feature_vector.txt"
+  }
+]

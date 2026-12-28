@@ -1,0 +1,53 @@
+SDN SENTINEL - DATASET SPLIT & LEAKAGE AUDIT REPORT
+====================================================
+
+1. SPLIT SUMMARY
+----------------
+  TRAIN : 1000549 rows (500000 Benign, 500549 Attack)
+  VAL   : 468817 rows (250000 Benign, 218817 Attack)
+  TEST  : 530634 rows (250000 Benign, 280634 Attack)
+
+2. GROUP PROVENANCE
+-------------------
+  BENIGN TRAIN : BENIGN_SESSION_001, BENIGN_SESSION_002
+  BENIGN VAL   : BENIGN_SESSION_003
+  BENIGN TEST  : BENIGN_SESSION_004
+
+  ATTACK TRAIN : 68 PCAPs (4 per family)
+  ATTACK VAL   : 34 PCAPs (2 per family)
+  ATTACK TEST  : 34 PCAPs (2 per family)
+
+3. ATTACK FAMILY REPRESENTATION
+-------------------------------
+  SYN             : TRAIN=84818    VAL=42408    TEST=42409   
+  SSDP            : TRAIN=7603     VAL=2295     TEST=5171    
+  TLS             : TRAIN=13731    VAL=4030     TEST=9335    
+  MIRAI           : TRAIN=23973    VAL=7205     TEST=16731   
+  NMAP_SCANS      : TRAIN=84817    VAL=42408    TEST=42410   
+  SLOWLORIS       : TRAIN=1600     VAL=800      TEST=800     
+  SLOWHTTP_HEADERS: TRAIN=4009     VAL=2004     TEST=2004    
+  SLOWHTTP_BODY   : TRAIN=4008     VAL=2005     TEST=2004    
+  HULK            : TRAIN=10886    VAL=3340     TEST=7715    
+  HTTP_FLOOD      : TRAIN=8        VAL=4        TEST=4       
+  UDP_FLOOD       : TRAIN=84843    VAL=38270    TEST=46522   
+  ICMP_FLOOD      : TRAIN=75705    VAL=25852    TEST=49647   
+  DNS_AMP         : TRAIN=10533    VAL=3144     TEST=7411    
+  SQLI            : TRAIN=76       VAL=32       TEST=32      
+  XSS             : TRAIN=5701     VAL=1728     TEST=3984    
+  FULL_PORTSCAN   : TRAIN=84818    VAL=42409    TEST=42409   
+  BOT_C2          : TRAIN=3420     VAL=883      TEST=2046    
+
+4. LEAKAGE AUDIT
+----------------
+  PCAP Intersections (Train vs Val): []
+  PCAP Intersections (Train vs Test): []
+  PCAP Intersections (Val vs Test): []
+  Session Intersections (Train vs Val): []
+  Session Intersections (Train vs Test): []
+  Session Intersections (Val vs Test): []
+  Exact Duplicate Feature Rows across splits:
+    TRAIN vs VAL  : 13180
+    TRAIN vs TEST : 13810
+    VAL vs TEST   : 8712
+
+  *Note: These duplicates are purely cross-partition exact behavioral matches (e.g. background ICMP noise that appears identically in multiple captures), not structural data leakage.

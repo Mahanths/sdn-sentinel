@@ -1,0 +1,9 @@
+OFPST_FLOW reply (OF1.3) (xid=0x2):
+ cookie=0x10000021b41dc, duration=4.460s, table=0, n_packets=2, n_bytes=1180, send_flow_rem priority=5,ip actions=CONTROLLER:65535,clear_actions
+ cookie=0x100007a585b6f, duration=4.460s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40000,dl_type=0x8942 actions=CONTROLLER:65535,clear_actions
+ cookie=0x10000ea6f4b8e, duration=4.460s, table=0, n_packets=1, n_bytes=60, send_flow_rem priority=40000,arp actions=CONTROLLER:65535,clear_actions
+ cookie=0x100009465555a, duration=4.460s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40000,dl_type=0x88cc actions=CONTROLLER:65535,clear_actions
+ cookie=0x4700000badb6a6, duration=4.460s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=10,in_port=3,dl_src=62:b0:8d:3b:57:b3,dl_dst=6e:8c:20:2a:6f:11 actions=output:1
+ cookie=0x470000495b1262, duration=4.460s, table=0, n_packets=1, n_bytes=92, send_flow_rem priority=10,in_port=3,dl_src=50:d4:f7:72:be:cd,dl_dst=6e:8c:20:2a:6f:11 actions=output:1
+ cookie=0x47000086645319, duration=4.459s, table=0, n_packets=1, n_bytes=120, send_flow_rem priority=10,in_port=1,dl_src=6e:8c:20:2a:6f:11,dl_dst=50:d4:f7:72:be:cd actions=output:3
+ cookie=0x470000ad250d5c, duration=4.459s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=10,in_port=1,dl_src=6e:8c:20:2a:6f:11,dl_dst=62:b0:8d:3b:57:b3 actions=output:3

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "layers": [
+    {
+      "layer_id": 1,
+      "name": "Infrastructure",
+      "manager": "infrastructure",
+      "description": "Docker daemon, OVS bridge s1, veth interfaces, routing & NAT",
+      "dependencies": []
+    },
+    {
+      "layer_id": 2,
+      "name": "Controller",
+      "manager": "controller",
+      "description": "ONOS container (3GB heap), REST API, Karaf console, TCP 6653",
+      "dependencies": ["infrastructure"]
+    },
+    {
+      "layer_id": 3,
+      "name": "Providers",
+      "manager": "feature",
+      "description": "OpenFlow providers & required OSGi application bundles",
+      "dependencies": ["controller"]
+    },
+    {
+      "layer_id": 4,
+      "name": "Topology",
+      "manager": "topology",
+      "description": "OVS controller handshake & switch mastership assertion",
+      "dependencies": ["feature"]
+    },
+    {
+      "layer_id": 5,
+      "name": "Readiness Gate",
+      "manager": "readiness",
+      "description": "8-point authoritative ONOS readiness assertion",
+      "dependencies": ["topology"]
+    },
+    {
+      "layer_id": 6,
+      "name": "Application",
+      "manager": "application",
+      "description": "Backend API Server (/ready), Traffic Agent, Dashboard UI",
+      "dependencies": ["readiness"]
+    },
+    {
+      "layer_id": 7,
+      "name": "Network Validation",
+      "manager": "network_validation",
+      "description": "Mandatory Network & Dataplane Readiness checks",
+      "dependencies": ["application"]
+    },
+    {
+      "layer_id": 8,
+      "name": "Health Certification",
+      "manager": "health",
+      "description": "Multi-factor 0-100 health scoring and qualitative state certification",
+      "dependencies": ["network_validation"]
+    }
+  ]
+}

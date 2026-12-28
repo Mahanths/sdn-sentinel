@@ -1,0 +1,500 @@
+	at org.eclipse.jetty.server.handler.ScopedHandler.handle(ScopedHandler.java:143)
+	at org.eclipse.jetty.security.SecurityHandler.handle(SecurityHandler.java:602)
+	at org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:235)
+	at org.eclipse.jetty.server.session.SessionHandler.doHandle(SessionHandler.java:1624)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:233)
+	at org.eclipse.jetty.server.handler.ContextHandler.doHandle(ContextHandler.java:1434)
+	at org.ops4j.pax.web.service.jetty.internal.HttpServiceContext.doHandle(HttpServiceContext.java:298)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:188)
+	at org.eclipse.jetty.servlet.ServletHandler.doScope(ServletHandler.java:501)
+	at org.eclipse.jetty.server.session.SessionHandler.doScope(SessionHandler.java:1594)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:186)
+	at org.eclipse.jetty.server.handler.ContextHandler.doScope(ContextHandler.java:1349)
+	at org.eclipse.jetty.server.handler.ScopedHandler.handle(ScopedHandler.java:141)
+	at org.ops4j.pax.web.service.jetty.internal.JettyServerHandlerCollection.handle(JettyServerHandlerCollection.java:82)
+	at org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127)
+	at org.eclipse.jetty.server.Server.handle(Server.java:516)
+	at org.eclipse.jetty.server.HttpChannel.lambda$handle$1(HttpChannel.java:388)
+	at org.eclipse.jetty.server.HttpChannel.dispatch(HttpChannel.java:633)
+	at org.eclipse.jetty.server.HttpChannel.handle(HttpChannel.java:380)
+	at org.eclipse.jetty.server.HttpConnection.onFillable(HttpConnection.java:277)
+	at org.eclipse.jetty.io.AbstractConnection$ReadCallback.succeeded(AbstractConnection.java:311)
+	at org.eclipse.jetty.io.FillInterest.fillable(FillInterest.java:105)
+	at org.eclipse.jetty.io.ChannelEndPoint$1.run(ChannelEndPoint.java:104)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.runTask(EatWhatYouKill.java:338)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.doProduce(EatWhatYouKill.java:315)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.tryProduce(EatWhatYouKill.java:173)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.run(EatWhatYouKill.java:131)
+	at org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.run(ReservedThreadExecutor.java:386)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:883)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1034)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+[90m12:10:39.916[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:39.916[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:39.917[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:39.917[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:39.960[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:39.961[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:42.732[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:42.733[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:42.734[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:42.734[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:45.307[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:45.308[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:46.491[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:46.491[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:46.528[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:46.529[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:49.199[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:49.199[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:49.204[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:49.204[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:49.300[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:49.303[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:49.298[0m [1;31mERROR[m [90m[PredictionWebResource][0m Error processing prediction
+java.util.ConcurrentModificationException
+	at java.base/java.util.ArrayList$ArrayListSpliterator.tryAdvance(ArrayList.java:1634)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:278)
+	at java.base/java.util.concurrent.ConcurrentHashMap$ValueSpliterator.tryAdvance(ConcurrentHashMap.java:3613)
+	at java.base/java.util.stream.ReferencePipeline.forEachWithCancel(ReferencePipeline.java:127)
+	at java.base/java.util.stream.AbstractPipeline.copyIntoWithCancel(AbstractPipeline.java:502)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:488)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:474)
+	at java.base/java.util.stream.MatchOps$MatchOp.evaluateSequential(MatchOps.java:230)
+	at java.base/java.util.stream.MatchOps$MatchOp.evaluateSequential(MatchOps.java:196)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.anyMatch(ReferencePipeline.java:528)
+	at org.sdnsentinel.security.impl.PredictionHistoryRepositoryImpl.hasPrediction(PredictionHistoryRepositoryImpl.java:76)
+	at org.sdnsentinel.security.validation.PredictionValidatorImpl.validate(PredictionValidatorImpl.java:75)
+	at org.sdnsentinel.security.rest.PredictionWebResource.ingestPrediction(PredictionWebResource.java:52)
+	at jdk.internal.reflect.GeneratedMethodAccessor221.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.glassfish.jersey.server.model.internal.ResourceMethodInvocationHandlerFactory.lambda$static$0(ResourceMethodInvocationHandlerFactory.java:76)
+	at org.glassfish.jersey.server.model.internal.AbstractJavaResourceMethodDispatcher$1.run(AbstractJavaResourceMethodDispatcher.java:148)
+	at org.glassfish.jersey.server.model.internal.AbstractJavaResourceMethodDispatcher.invoke(AbstractJavaResourceMethodDispatcher.java:191)
+	at org.glassfish.jersey.server.model.internal.JavaResourceMethodDispatcherProvider$ResponseOutInvoker.doDispatch(JavaResourceMethodDispatcherProvider.java:200)
+	at org.glassfish.jersey.server.model.internal.AbstractJavaResourceMethodDispatcher.dispatch(AbstractJavaResourceMethodDispatcher.java:103)
+	at org.glassfish.jersey.server.model.ResourceMethodInvoker.invoke(ResourceMethodInvoker.java:493)
+	at org.glassfish.jersey.server.model.ResourceMethodInvoker.apply(ResourceMethodInvoker.java:415)
+	at org.glassfish.jersey.server.model.ResourceMethodInvoker.apply(ResourceMethodInvoker.java:104)
+	at org.glassfish.jersey.server.ServerRuntime$1.run(ServerRuntime.java:277)
+	at org.glassfish.jersey.internal.Errors$1.call(Errors.java:272)
+	at org.glassfish.jersey.internal.Errors$1.call(Errors.java:268)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:316)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:298)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:268)
+	at org.glassfish.jersey.process.internal.RequestScope.runInScope(RequestScope.java:289)
+	at org.glassfish.jersey.server.ServerRuntime.process(ServerRuntime.java:256)
+	at org.glassfish.jersey.server.ApplicationHandler.handle(ApplicationHandler.java:703)
+	at org.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:416)
+	at org.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:370)
+	at org.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:389)
+	at org.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:342)
+	at org.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:229)
+	at org.eclipse.jetty.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1450)
+	at org.eclipse.jetty.servlet.ServletHolder.handle(ServletHolder.java:799)
+	at org.eclipse.jetty.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1626)
+	at org.eclipse.jetty.websocket.server.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:228)
+	at org.eclipse.jetty.servlet.FilterHolder.doFilter(FilterHolder.java:193)
+	at org.eclipse.jetty.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1601)
+	at org.eclipse.jetty.servlet.ServletHandler.doHandle(ServletHandler.java:548)
+	at org.ops4j.pax.web.service.jetty.internal.HttpServiceServletHandler.doHandle(HttpServiceServletHandler.java:71)
+	at org.eclipse.jetty.server.handler.ScopedHandler.handle(ScopedHandler.java:143)
+	at org.eclipse.jetty.security.SecurityHandler.handle(SecurityHandler.java:602)
+	at org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:235)
+	at org.eclipse.jetty.server.session.SessionHandler.doHandle(SessionHandler.java:1624)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:233)
+	at org.eclipse.jetty.server.handler.ContextHandler.doHandle(ContextHandler.java:1434)
+	at org.ops4j.pax.web.service.jetty.internal.HttpServiceContext.doHandle(HttpServiceContext.java:298)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:188)
+	at org.eclipse.jetty.servlet.ServletHandler.doScope(ServletHandler.java:501)
+	at org.eclipse.jetty.server.session.SessionHandler.doScope(SessionHandler.java:1594)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:186)
+	at org.eclipse.jetty.server.handler.ContextHandler.doScope(ContextHandler.java:1349)
+	at org.eclipse.jetty.server.handler.ScopedHandler.handle(ScopedHandler.java:141)
+	at org.ops4j.pax.web.service.jetty.internal.JettyServerHandlerCollection.handle(JettyServerHandlerCollection.java:82)
+	at org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127)
+	at org.eclipse.jetty.server.Server.handle(Server.java:516)
+	at org.eclipse.jetty.server.HttpChannel.lambda$handle$1(HttpChannel.java:388)
+	at org.eclipse.jetty.server.HttpChannel.dispatch(HttpChannel.java:633)
+	at org.eclipse.jetty.server.HttpChannel.handle(HttpChannel.java:380)
+	at org.eclipse.jetty.server.HttpConnection.onFillable(HttpConnection.java:277)
+	at org.eclipse.jetty.io.AbstractConnection$ReadCallback.succeeded(AbstractConnection.java:311)
+	at org.eclipse.jetty.io.FillInterest.fillable(FillInterest.java:105)
+	at org.eclipse.jetty.io.ChannelEndPoint$1.run(ChannelEndPoint.java:104)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.runTask(EatWhatYouKill.java:338)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.doProduce(EatWhatYouKill.java:315)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.tryProduce(EatWhatYouKill.java:173)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.run(EatWhatYouKill.java:131)
+	at org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.run(ReservedThreadExecutor.java:386)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:883)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1034)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+[90m12:10:49.396[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:49.397[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:49.398[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:49.398[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:49.437[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:49.438[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:53.318[0m [1;32mINFO [m [90m[RecoveryCoordinatorImpl][0m [Recovery] Performing background stale flow and orphan meter cleanup...
+[90m12:10:55.407[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:55.407[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:55.446[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:55.446[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:10:55.449[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:10:55.449[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:00.401[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:00.402[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:00.403[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:00.403[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:02.638[0m [1;33mWARN [m [90m[PredictionValidatorImpl][0m Prediction rejected: Duplicate sequence number for collector: telemetry-service-1 seq: 1785672662634
+[90m12:11:02.641[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:02.641[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:02.742[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:02.742[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:02.749[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:02.750[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:02.857[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:02.857[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:02.876[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:02.877[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:02.900[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:02.900[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:03.665[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:03.666[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:03.669[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:03.670[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:03.767[0m [1;33mWARN [m [90m[PredictionValidatorImpl][0m Prediction rejected: Duplicate sequence number for collector: telemetry-service-1 seq: 1785672663762
+[90m12:11:03.767[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:03.768[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:03.828[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:03.828[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:05.722[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:05.722[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:05.731[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:05.732[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:05.780[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:05.781[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:07.862[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:07.862[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:07.880[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:07.880[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:08.119[0m [1;33mWARN [m [90m[PredictionValidatorImpl][0m Prediction rejected: Duplicate sequence number for collector: telemetry-service-1 seq: 1785672668114
+[90m12:11:08.120[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:08.121[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:08.281[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:08.281[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:08.297[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:08.298[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:08.356[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:08.357[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:09.021[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:09.022[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:09.024[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:09.025[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:11.239[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:11.239[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:12.372[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:12.373[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:12.381[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:12.381[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:12.473[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:12.473[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:12.474[0m [1;33mWARN [m [90m[PredictionValidatorImpl][0m Prediction rejected: Duplicate sequence number for collector: telemetry-service-1 seq: 1785672672467
+[90m12:11:13.959[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:13.959[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:15.230[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:15.231[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:15.249[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:15.249[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:17.185[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:17.186[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:17.188[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:17.189[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:18.157[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:18.157[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:18.170[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:18.171[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:20.222[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:20.222[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:20.227[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:20.227[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:25.518[0m [1;33mWARN [m [90m[PredictionValidatorImpl][0m Prediction rejected: Duplicate sequence number for collector: telemetry-service-1 seq: 1785672685515
+[90m12:11:25.520[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:25.520[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:28.674[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:28.675[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:31.036[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:31.037[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:33.490[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:33.490[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:35.409[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:35.409[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:36.859[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:36.860[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:38.762[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:38.762[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:40.498[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:40.499[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:40.507[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:40.507[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:40.586[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:40.587[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:40.618[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:40.618[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:40.643[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:40.644[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:43.052[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:43.052[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:43.052[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:43.053[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:44.115[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:44.115[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:44.129[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:44.129[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:44.165[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:44.165[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:45.995[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:45.995[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:47.253[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:47.253[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:47.254[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:47.254[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:51.261[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:51.261[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:51.261[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:51.262[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:51.351[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:51.353[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:51.354[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:51.356[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:53.318[0m [1;32mINFO [m [90m[RecoveryCoordinatorImpl][0m [Recovery] Performing background stale flow and orphan meter cleanup...
+[90m12:11:54.272[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:54.273[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:56.065[0m [1;33mWARN [m [90m[PredictionValidatorImpl][0m Prediction rejected: Duplicate sequence number for collector: telemetry-service-1 seq: 1785672716061
+[90m12:11:56.066[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:56.067[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:57.405[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:57.405[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:57.407[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:57.408[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:58.494[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:58.495[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:58.509[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:58.509[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:58.535[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:58.535[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:59.780[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:59.780[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:59.784[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:59.785[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:59.888[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:59.889[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:11:59.889[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:11:59.889[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:03.617[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:03.617[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:03.617[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:03.617[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:03.662[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:03.662[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:06.071[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:06.071[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:07.300[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:07.301[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:07.303[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:07.303[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:07.404[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:07.405[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:07.405[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:07.405[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:07.493[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:07.494[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:07.518[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:07.519[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:07.561[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:07.561[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:07.600[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:07.600[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:07.614[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:07.614[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:07.657[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:07.658[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:09.829[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:09.829[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:09.830[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:09.830[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:09.923[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:09.923[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:09.923[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:09.923[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:09.966[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:09.966[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:11.391[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:11.391[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:11.426[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:11.427[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:16.011[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:16.011[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:16.050[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:16.051[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:16.051[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:16.051[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:16.089[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:16.090[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:19.107[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:19.107[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:19.108[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:19.108[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:19.147[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:19.148[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:20.673[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:20.673[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:20.723[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:20.724[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:20.732[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:20.732[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:23.425[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:23.425[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:23.467[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:23.467[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:23.473[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:23.473[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:23.508[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:23.509[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:25.111[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:25.111[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:25.112[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:25.112[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:27.258[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:27.258[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:27.259[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:27.261[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:27.385[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:27.386[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:27.427[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:27.427[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:30.921[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:30.922[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:30.921[0m [1;31mERROR[m [90m[PredictionWebResource][0m Error processing prediction
+java.util.ConcurrentModificationException
+	at java.base/java.util.ArrayList$ArrayListSpliterator.tryAdvance(ArrayList.java:1634)
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:278)
+	at java.base/java.util.concurrent.ConcurrentHashMap$ValueSpliterator.tryAdvance(ConcurrentHashMap.java:3613)
+	at java.base/java.util.stream.ReferencePipeline.forEachWithCancel(ReferencePipeline.java:127)
+	at java.base/java.util.stream.AbstractPipeline.copyIntoWithCancel(AbstractPipeline.java:502)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:488)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:474)
+	at java.base/java.util.stream.MatchOps$MatchOp.evaluateSequential(MatchOps.java:230)
+	at java.base/java.util.stream.MatchOps$MatchOp.evaluateSequential(MatchOps.java:196)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.anyMatch(ReferencePipeline.java:528)
+	at org.sdnsentinel.security.impl.PredictionHistoryRepositoryImpl.hasSequence(PredictionHistoryRepositoryImpl.java:84)
+	at org.sdnsentinel.security.validation.PredictionValidatorImpl.validate(PredictionValidatorImpl.java:79)
+	at org.sdnsentinel.security.rest.PredictionWebResource.ingestPrediction(PredictionWebResource.java:52)
+	at jdk.internal.reflect.GeneratedMethodAccessor221.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at org.glassfish.jersey.server.model.internal.ResourceMethodInvocationHandlerFactory.lambda$static$0(ResourceMethodInvocationHandlerFactory.java:76)
+	at org.glassfish.jersey.server.model.internal.AbstractJavaResourceMethodDispatcher$1.run(AbstractJavaResourceMethodDispatcher.java:148)
+	at org.glassfish.jersey.server.model.internal.AbstractJavaResourceMethodDispatcher.invoke(AbstractJavaResourceMethodDispatcher.java:191)
+	at org.glassfish.jersey.server.model.internal.JavaResourceMethodDispatcherProvider$ResponseOutInvoker.doDispatch(JavaResourceMethodDispatcherProvider.java:200)
+	at org.glassfish.jersey.server.model.internal.AbstractJavaResourceMethodDispatcher.dispatch(AbstractJavaResourceMethodDispatcher.java:103)
+	at org.glassfish.jersey.server.model.ResourceMethodInvoker.invoke(ResourceMethodInvoker.java:493)
+	at org.glassfish.jersey.server.model.ResourceMethodInvoker.apply(ResourceMethodInvoker.java:415)
+	at org.glassfish.jersey.server.model.ResourceMethodInvoker.apply(ResourceMethodInvoker.java:104)
+	at org.glassfish.jersey.server.ServerRuntime$1.run(ServerRuntime.java:277)
+	at org.glassfish.jersey.internal.Errors$1.call(Errors.java:272)
+	at org.glassfish.jersey.internal.Errors$1.call(Errors.java:268)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:316)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:298)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:268)
+	at org.glassfish.jersey.process.internal.RequestScope.runInScope(RequestScope.java:289)
+	at org.glassfish.jersey.server.ServerRuntime.process(ServerRuntime.java:256)
+	at org.glassfish.jersey.server.ApplicationHandler.handle(ApplicationHandler.java:703)
+	at org.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:416)
+	at org.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:370)
+	at org.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:389)
+	at org.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:342)
+	at org.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:229)
+	at org.eclipse.jetty.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1450)
+	at org.eclipse.jetty.servlet.ServletHolder.handle(ServletHolder.java:799)
+	at org.eclipse.jetty.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1626)
+	at org.eclipse.jetty.websocket.server.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:228)
+	at org.eclipse.jetty.servlet.FilterHolder.doFilter(FilterHolder.java:193)
+	at org.eclipse.jetty.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1601)
+	at org.eclipse.jetty.servlet.ServletHandler.doHandle(ServletHandler.java:548)
+	at org.ops4j.pax.web.service.jetty.internal.HttpServiceServletHandler.doHandle(HttpServiceServletHandler.java:71)
+	at org.eclipse.jetty.server.handler.ScopedHandler.handle(ScopedHandler.java:143)
+	at org.eclipse.jetty.security.SecurityHandler.handle(SecurityHandler.java:602)
+	at org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:235)
+	at org.eclipse.jetty.server.session.SessionHandler.doHandle(SessionHandler.java:1624)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:233)
+	at org.eclipse.jetty.server.handler.ContextHandler.doHandle(ContextHandler.java:1434)
+	at org.ops4j.pax.web.service.jetty.internal.HttpServiceContext.doHandle(HttpServiceContext.java:298)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:188)
+	at org.eclipse.jetty.servlet.ServletHandler.doScope(ServletHandler.java:501)
+	at org.eclipse.jetty.server.session.SessionHandler.doScope(SessionHandler.java:1594)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:186)
+	at org.eclipse.jetty.server.handler.ContextHandler.doScope(ContextHandler.java:1349)
+	at org.eclipse.jetty.server.handler.ScopedHandler.handle(ScopedHandler.java:141)
+	at org.ops4j.pax.web.service.jetty.internal.JettyServerHandlerCollection.handle(JettyServerHandlerCollection.java:82)
+	at org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127)
+	at org.eclipse.jetty.server.Server.handle(Server.java:516)
+	at org.eclipse.jetty.server.HttpChannel.lambda$handle$1(HttpChannel.java:388)
+	at org.eclipse.jetty.server.HttpChannel.dispatch(HttpChannel.java:633)
+	at org.eclipse.jetty.server.HttpChannel.handle(HttpChannel.java:380)
+	at org.eclipse.jetty.server.HttpConnection.onFillable(HttpConnection.java:277)
+	at org.eclipse.jetty.io.AbstractConnection$ReadCallback.succeeded(AbstractConnection.java:311)
+	at org.eclipse.jetty.io.FillInterest.fillable(FillInterest.java:105)
+	at org.eclipse.jetty.io.ChannelEndPoint$1.run(ChannelEndPoint.java:104)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.runTask(EatWhatYouKill.java:338)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.doProduce(EatWhatYouKill.java:315)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.tryProduce(EatWhatYouKill.java:173)
+	at org.eclipse.jetty.util.thread.strategy.EatWhatYouKill.run(EatWhatYouKill.java:131)
+	at org.eclipse.jetty.util.thread.ReservedThreadExecutor$ReservedThread.run(ReservedThreadExecutor.java:386)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:883)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1034)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+[90m12:12:31.014[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:31.016[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:31.029[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:31.030[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:32.181[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:32.182[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:34.604[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:34.604[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:34.606[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:34.606[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:37.303[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:37.303[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:37.321[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:37.321[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:40.691[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:40.692[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:40.692[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:40.693[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:40.782[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:40.783[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:43.923[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:43.923[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:43.926[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:43.926[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:45.394[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:45.395[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:48.506[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:48.506[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:48.512[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:48.512[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:50.111[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:50.112[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:50.136[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:50.136[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:50.187[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:50.188[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED
+[90m12:12:50.200[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Trust Before: 100.0 -> Trust After: 100.0
+[90m12:12:50.200[0m [1;32mINFO [m [90m[TrustManagerImpl][0m [PIPELINE_TRACE] Policy Before: MONITORED -> Policy After: MONITORED

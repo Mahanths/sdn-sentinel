@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "description": "SDN Sentinel Protected Infrastructure Assets Registry Configuration",
+  "assets": [
+    {
+      "assetId": "GATEWAY-01",
+      "type": "GATEWAY_MAC",
+      "macAddress": "6E:8C:20:2A:6F:11",
+      "ipAddress": "10.10.10.1",
+      "vlanId": "None",
+      "immutable": true,
+      "policyId": "POLICY_INFRA_TRUSTED",
+      "description": "Core Router Default Gateway (ovs-router 10.10.10.1)"
+    },
+    {
+      "assetId": "DHCP-SRV-01",
+      "type": "DHCP_SERVER",
+      "macAddress": "00:00:00:00:00:02",
+      "ipAddress": "10.0.0.2",
+      "vlanId": "VLAN-1",
+      "immutable": true,
+      "policyId": "POLICY_INFRA_TRUSTED",
+      "description": "Enterprise DHCP Server"
+    },
+    {
+      "assetId": "DNS-SRV-01",
+      "type": "DNS_SERVER",
+      "macAddress": "00:00:00:00:00:03",
+      "ipAddress": "10.0.0.3",
+      "vlanId": "VLAN-1",
+      "immutable": true,
+      "policyId": "POLICY_INFRA_TRUSTED",
+      "description": "Primary Enterprise DNS Server"
+    },
+    {
+      "assetId": "CONTROLLER-IFACE",
+      "type": "CONTROLLER_IFACE",
+      "macAddress": "00:00:00:00:00:FE",
+      "ipAddress": "10.10.10.254",
+      "vlanId": "None",
+      "immutable": true,
+      "policyId": "POLICY_INFRA_TRUSTED",
+      "description": "ONOS Controller Management Interface"
+    }
+  ]
+}

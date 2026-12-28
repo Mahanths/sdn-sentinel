@@ -1,0 +1,33 @@
+========================================================================
+  SDN SENTINEL — Phase 5A: Feature Vector Verification
+  Evidence ID: EVID-20260706-162426460142
+  Report: /home/mahanth-s/sdnproject/verification/reports/2026-07-06_16-24_feature_vector.txt
+========================================================================
+
+  ── feature_list_v2.json readable ── ✅ PASS
+  Expected   : 40 feature names
+  Observed   : count=40, first=['Flow Duration', 'Tot Fwd Pkts', 'Tot Bwd Pkts'], last=['Pkt Len Min', 'Pkt Len Max', 'Pkt Len Mean']
+  Conclusion : Model expects 40 features in this exact order: ['Flow Duration', 'Tot Fwd Pkts', 'Tot Bwd Pkts', 'TotLen Fwd Pkts', 'TotLen Bwd Pkts']...
+  Next Stage : ML Inference
+
+  ── Model artifact files present ── ✅ PASS
+  Expected   : All 5 model files exist in models_v2/
+  Observed   : {'isolation_forest_v2.pkl': 'OK (2020KB)', 'xgboost_model_v2.pkl': 'OK (7918KB)', 'scaler_v2.pkl': 'OK (2KB)', 'label_encoder_v2.pkl': 'OK (0KB)', 'feature_list_v2.json': 'OK (0KB)'}
+  Conclusion : All model files present.
+  Next Stage : ML Inference
+
+  ── Feature vector construction (synthetic DoS flow) ── ✅ PASS
+  Expected   : 40 features, non_zero >= 3, passes FlowValidator
+  Observed   : feature_count=40 non_zero=22 flow_pkts_s=200 flow_byts_s=12800 fv_pass=True missing=[] extra=[]
+  Conclusion : Synthetic DoS flow generates 40 features with 22 non-zero values. FlowValidator would ACCEPT this flow. Flow Pkts/s=200 (high = DoS indicator). Tot Bwd Pkts=0 (no response = SYN flood indicator). Missing features from model list: []. 
+  Next Stage : ML Inference
+
+  ── API /batch_predict with synthetic DoS vector ── ❌ FAIL
+  Expected   : Prediction returned: prediction_label != 'Benign' for DoS features
+  Observed   : HTTP 200 but ALL FLOWS REJECTED (rejected_count=1)
+  Conclusion : FLOW REJECTED BY DEVICE GATING: The API rejected the flow because the test IP/MAC (10.10.10.201 / de:ad:be:ef:99:01) is not in soc_store.devices. This is the Traffic Agent Gating check (api_server.py line 6446). Real traffic from unknown/new SDN hosts would also be silently rejected if they haven't been registered via /register_observation first.
+  Next Stage : Device Registration (/register_observation) → then ML Inference
+
+========================================================================
+  Overall: PASS=3 FAIL=1
+========================================================================

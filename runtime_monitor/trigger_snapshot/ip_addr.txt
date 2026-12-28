@@ -1,0 +1,51 @@
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: ens33: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 00:0c:29:b0:76:6c brd ff:ff:ff:ff:ff:ff
+    altname enp2s1
+    inet 192.168.29.98/24 brd 192.168.29.255 scope global dynamic noprefixroute ens33
+       valid_lft 75696sec preferred_lft 75696sec
+    inet6 2405:201:d01d:de:9c3c:cfce:7bbb:bf3b/64 scope global temporary dynamic 
+       valid_lft 3584sec preferred_lft 3584sec
+    inet6 2405:201:d01d:de:5987:a5f5:4a95:5265/64 scope global dynamic mngtmpaddr noprefixroute 
+       valid_lft 3584sec preferred_lft 3584sec
+    inet6 fe80::2b58:eb97:51a3:1223/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+6: docker0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default 
+    link/ether 7a:c9:35:fb:ed:46 brd ff:ff:ff:ff:ff:ff
+    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::78c9:35ff:fefb:ed46/64 scope link 
+       valid_lft forever preferred_lft forever
+7: veth8abb05e@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master docker0 state UP group default 
+    link/ether 22:23:a1:5e:fe:3c brd ff:ff:ff:ff:ff:ff link-netnsid 0
+    inet6 fe80::2023:a1ff:fe5e:fe3c/64 scope link 
+       valid_lft forever preferred_lft forever
+8: ovs-router@ovs-wan: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether 6e:8c:20:2a:6f:11 brd ff:ff:ff:ff:ff:ff
+    inet 10.10.10.1/24 scope global ovs-router
+       valid_lft forever preferred_lft forever
+    inet6 fe80::6c8c:20ff:fe2a:6f11/64 scope link 
+       valid_lft forever preferred_lft forever
+9: ovs-wan@ovs-router: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master ovs-system state UP group default qlen 1000
+    link/ether 02:e4:ae:d7:25:b0 brd ff:ff:ff:ff:ff:ff
+    inet6 fe80::e4:aeff:fed7:25b0/64 scope link 
+       valid_lft forever preferred_lft forever
+10: enx00e04c3a1890: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel master ovs-system state UP group default qlen 1000
+    link/ether 00:e0:4c:3a:18:90 brd ff:ff:ff:ff:ff:ff
+    inet6 fe80::e17d:776f:40c3:59d9/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+54: ovs-system: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN group default qlen 1000
+    link/ether fa:e3:aa:1b:f9:44 brd ff:ff:ff:ff:ff:ff
+55: s1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/ether 00:e0:4c:3a:18:90 brd ff:ff:ff:ff:ff:ff
+    inet6 fe80::1460:afff:feab:4d44/64 scope link 
+       valid_lft forever preferred_lft forever
+56: mirror0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/ether 02:85:55:26:7f:39 brd ff:ff:ff:ff:ff:ff
+    inet6 fe80::85:55ff:fe26:7f39/64 scope link 
+       valid_lft forever preferred_lft forever

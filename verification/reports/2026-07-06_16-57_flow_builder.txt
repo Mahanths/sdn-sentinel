@@ -1,0 +1,47 @@
+========================================================================
+  SDN SENTINEL — Phase 5A: Flow Builder Verification
+  Evidence ID: EVID-20260706-165738191996
+  Report: /home/mahanth-s/sdnproject/verification/reports/2026-07-06_16-57_flow_builder.txt
+========================================================================
+
+  ── Flow Builder: flows exported > 0 ── ✅ PASS
+  Expected   : exported_flows > 0
+  Observed   : packets_captured=568336 ignored=571079 flows_exported=558 (ratio=0.1%) stats_age=7.9s
+  Raw        : {"packets_captured": 568336, "packets_ignored": 571079, "flows_exported": 558, "capture_interface": "enx00e04c3a1890", "monitored_subnets": ["10.10.10.0/24"], "last_flow_timestamp": 1783337250.2600248}
+  Conclusion : FlowAggregator has exported 558 flows from 568336 packets (0.1% flow rate). 571079 packets were ignored (non-monitored or IPv6). A very low flow rate may indicate the finalization rules are filtering out short/fast flows.
+  Next Stage : Feature Extraction
+
+  ── Flow Builder: Dual-direction subnet filter analysis ── ✅ PASS
+  Expected   : Attack traffic scenarios pass the filter to reach ML inference
+  Observed   : external_traffic_dropped=False monitored_subnets=['10.10.10.0/24']
+  Raw        : [{"scenario": "SDN host to SDN host", "src": "10.10.10.2", "dst": "10.10.10.3", "src_monitored": true, "dst_monitored": true, "flow_reaches_api": true}, {"scenario": "SDN host to gateway", "src": "10.10.10.2", "dst": "10.10.10.1", "src_monitored": true, "dst_monitored": true, "flow_reaches_api": tru
+  Conclusion : DUAL FILTER ANALYSIS:
+  [✅] SDN host to SDN host: 10.10.10.2→10.10.10.3 → reaches API
+  [✅] SDN host to gateway: 10.10.10.2→10.10.10.1 → reaches API
+  [✅] SDN host to Internet (DNS/HTTP attack target): 10.10.10.2→8.8.8.8 → reaches API
+  [✅] SDN host to external LAN: 10.10.10.2→192.168.1.1 → reaches API
+  Next Stage : Feature Extraction (for traffic that passes the filter)
+
+  ── Flow Builder: Finalization rules vs. attack patterns ── ✅ PASS
+  Expected   : Common attack patterns (nmap, hping3, DoS) produce finalized flows
+  Observed   : 2 finalized, 3 dropped/buffered
+  Raw        : [{"name": "Nmap SYN scan probe", "total_pkts": 1, "duration_s": 0.001, "terminated": false, "expected_result": "DROPPED", "reason": "1 packet < 2 minimum && duration<0.5s \u2192 Mandatory Buffering rule", "actual": "DROPPED_BUFFER", "match": true}, {"name": "hping3 flood (20 pkts, 1s)", "total_pkts"
+  Conclusion : FINALIZATION RULE SIMULATION:
+  [✅] Nmap SYN scan probe: DROPPED_BUFFER
+  [✅] hping3 flood (20 pkts, 1s): FINALIZED
+  [✅] hping3 short burst (5 pkts, 0.2s): BUFFERED_WAITING
+  [✅] Short TCP connection (3 pkts, FIN): FINALIZED
+  [✅] Single ICMP ping (2 pkts, 0.01s): DROPPED_BUFFER
+  ⚠️ 3 scenario(s) produce no detection event due to finalization rules.
+  Next Stage : Feature Extraction (for flows that are finalized)
+
+  ── Flow Builder: API submission log (last 100 lines) ── ✅ PASS
+  Expected   : Successful batch submissions, no PIPELINE FAILURE
+  Observed   : pre_send_entries=6 responses=6 successes=6 failures=0 batch_lines=6
+  Raw        : {"last_pre_send": "[TELEMETRY PIPELINE - PRE-SEND]", "last_response": "[TELEMETRY PIPELINE - RESPONSE]", "last_failure": "none", "batch_sizes": ["Batch size: 2 flows", "Batch size: 3 flows", "Batch size: 1 flows"]}
+  Conclusion : Flow Builder is successfully submitting to /batch_predict API.
+  Next Stage : ML Inference (via batch_predict API)
+
+========================================================================
+  Overall: PASS=4 FAIL=0
+========================================================================

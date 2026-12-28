@@ -1,0 +1,23 @@
+Column Fingerprint (SHA256)
+
+67e944d9c499e199b800a1d3f7b6d1a0f0e14db442a2d404ccd653218b1ebc1a
+
+Unnamed: 0
+timestamp
+switch_id
+table_id
+cookie
+priority
+in_port
+eth_src
+eth_dst
+out_port
+packet_count
+byte_count
+duration_sec
+duration_nsec
+avg_pkt_size
+pkt_rate
+byte_rate
+Label_multi
+Label_binary

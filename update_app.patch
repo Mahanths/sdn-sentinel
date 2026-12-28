@@ -1,0 +1,14 @@
+--- dashboard/src/App.jsx
++++ dashboard/src/App.jsx
+@@ -115,7 +115,12 @@
+     sdnFlows: health?.sdn_flows || 0,
+     connectionStatus: connectionStatus,
+     backendState: health?.backend_state || onosStatus.state,
+-    isSDNReady: backendHealth.status === 'READY'
++    isSDNReady: backendHealth.status === 'READY',
++    dropRules: health?.drop_rules ?? '—',
++    meterRules: health?.meter_rules ?? '—',
++    mirrorRules: health?.mirror_rules ?? '—',
++    verificationSuccess: health?.verification_success ?? '—',
++    verificationFailed: health?.verification_failed ?? '—'
+   };

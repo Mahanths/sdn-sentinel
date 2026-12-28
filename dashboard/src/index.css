@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 222.2 84% 4.9%;
+  --foreground: 210 40% 98%;
+  
+  --card: 222.2 84% 7%;
+  --card-foreground: 210 40% 98%;
+ 
+  --brand: 190 100% 50%; /* #00D4FF */
+  --brand-foreground: 0 0% 10%;
+ 
+  --trust-high: 142 71% 45%;
+  --trust-med: 48 96% 53%;
+  --trust-low: 346 84% 61%;
+  
+  --attack: 0 84% 60%;
+  
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    border-color: rgba(255, 255, 255, 0.12);
+  }
+  body {
+    @apply bg-[#14263A] text-[#D3E3F1] antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    background-image: 
+      radial-gradient(at 0% 0%, hsla(190, 100%, 50%, 0.08) 0, transparent 40%),
+      radial-gradient(at 100% 0%, hsla(346, 84%, 61%, 0.06) 0, transparent 40%),
+      radial-gradient(at 50% 50%, hsla(211, 47%, 15%, 1) 0, transparent 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    font-size: 16px;
+  }
+
+  h1, h2, h3, h4, h5 {
+    color: #EAF4FF !important;
+  }
+  h1 { font-size: 1.75rem !important; }
+  h2 { font-size: 1.5rem !important; }
+  h3 { font-size: 1.25rem !important; }
+  h4, h5 { font-size: 1.1rem !important; }
+
+  /* Boost small labels so they survive IEEE compression */
+  .text-\[9px\], .text-\[10px\], .text-\[8px\] {
+    font-size: 12px !important;
+    letter-spacing: 0.05em !important;
+  }
+  .text-xs {
+    font-size: 13px !important;
+  }
+  .text-sm {
+    font-size: 15px !important;
+  }
+
+  /* Stronger text contrast for dark backgrounds */
+  .text-white { color: #EAF4FF !important; }
+  .text-slate-400 { color: #9AB2C8 !important; }
+  .text-slate-500 { color: #7B95AE !important; }
+  .text-slate-300 { color: #D3E3F1 !important; }
+  .text-white\/40 { color: rgba(211,227,241,0.6) !important; }
+
+  /* Table rows — taller for readability */
+  tr { min-height: 48px; }
+  td, th { padding-top: 10px !important; padding-bottom: 10px !important; }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-[#1B3148]/90 backdrop-blur-xl border border-white/10 rounded-2xl transition-all duration-300;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25), 0 0 1px rgba(255,255,255,0.08);
+  }
+  
+  .glass-panel {
+    @apply bg-[#1B3148]/80 backdrop-blur-2xl border border-white/10;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+  }
+
+  .soc-header {
+    @apply bg-[#14263A]/95 backdrop-blur-md border-b border-white/10 sticky top-0 z-50;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  }
+
+  .neon-border-blue {
+    @apply border-brand/50 shadow-[0_0_15px_rgba(56,189,248,0.3)];
+  }
+
+  .neon-border-red {
+    @apply border-red-500/50 shadow-[0_0_15px_rgba(239,68,68,0.3)];
+  }
+
+  .pulse-cyan {
+    animation: pulse-cyan 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  @keyframes pulse-cyan {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.6; transform: scale(0.95); }
+  }
+
+  .btn-primary {
+    @apply bg-brand text-white px-4 py-2 rounded-xl font-bold transition-all hover:shadow-[0_0_20px_rgba(56,189,248,0.4)] active:scale-95 disabled:opacity-50;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-slate-800 rounded-full hover:bg-slate-700;
+  }
+}
+
+/* Grid Layout Helpers */
+.soc-grid-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+}
+
+@keyframes dash-animation {
+  to {
+    stroke-dashoffset: -20;
+  }
+}
+.animate-flow {
+  animation: dash-animation 1s linear infinite;
+}
+

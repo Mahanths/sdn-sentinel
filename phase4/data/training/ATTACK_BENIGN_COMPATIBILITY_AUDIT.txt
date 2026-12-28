@@ -1,0 +1,63 @@
+ATTACK <-> BENIGN COMPATIBILITY AUDIT
+======================================
+
+1. Structural Compatibility
+---------------------------
+ATTACK Rows: 1000000, BENIGN Rows: 1000000
+ATTACK Cols: 41, BENIGN Cols: 41
+Schema matches canonical perfectly: True
+ATTACK Label=1: True, BENIGN Label=0: True
+ATTACK NaN: 0, Inf: 0
+BENIGN NaN: 0, Inf: 0
+
+5. Protocol Compatibility
+-------------------------
+ATTACK Protocols: {6.0: 638038, 17.0: 210151, 1.0: 151811}
+BENIGN Protocols: {17.0: 570450, 6.0: 427822, 2.0: 742, 1.0: 477, 58.0: 267, 0.0: 242}
+Analysis: Protocol alone does not completely separate the classes, but distribution differences exist.
+
+7. Duplicate Analysis
+---------------------
+ATTACK Duplicates: 381308
+BENIGN Duplicates: 2934
+Cross-class exact duplicate feature vectors: 24
+
+2, 3, 4. Feature Distribution & Overlap
+---------------------------------------
+Top 10 Most Separated Features (by KS-Statistic):
+  VarLen            : KS=0.9843, |Cohen's d|=0.9892
+  MaxIAT            : KS=0.9167, |Cohen's d|=0.8196
+  Bytes             : KS=0.8309, |Cohen's d|=0.9652
+  PktCount          : KS=0.8257, |Cohen's d|=0.9565
+  BwdCount          : KS=0.8229, |Cohen's d|=0.8877
+  FwdCount          : KS=0.8226, |Cohen's d|=0.8250
+  W_FlowDensity     : KS=0.8210, |Cohen's d|=1.0168
+  W_NewFlows        : KS=0.8098, |Cohen's d|=1.2113
+  W_1PktRatio       : KS=0.8025, |Cohen's d|=2.5862
+  Dur               : KS=0.7971, |Cohen's d|=1.0832
+
+Distribution Warnings:
+  - SEVERE SEPARATION: VarLen has KS-statistic > 0.95. Potential environment artifact.
+
+8. Classifier Sanity Test (RF 40-feature)
+-----------------------------------------
+Accuracy : 0.9990
+Precision: 0.9999
+Recall   : 0.9980
+F1 Score : 0.9990
+ROC-AUC  : 1.0000
+
+Top 5 Importances in Sanity Model:
+  VarLen            : 0.2348
+  PktCount          : 0.1054
+  MaxIAT            : 0.0849
+  Bytes             : 0.0719
+  W_NewFlows        : 0.0714
+
+Sanity Analysis:
+  WARNING: Near-perfect separability detected. This could be legitimate due to intense volumetric traffic, but warrants careful review.
+
+9. Final Verdict
+----------------
+ATTACK_BENIGN_COMPATIBILITY = PASS_WITH_WARNINGS
+Reason: Strong separation detected on features highly susceptible to environment bias (e.g., TTL/TCPWin). The dataset is structurally perfect, but the model may learn to detect the 'capture environment' rather than the attack if not careful.

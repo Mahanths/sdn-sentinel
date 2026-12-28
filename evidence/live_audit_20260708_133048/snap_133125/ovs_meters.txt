@@ -1,0 +1,174 @@
+OFPST_METER_CONFIG reply (OF1.3) (xid=0x2):
+meter=8 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=10 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=37 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=58 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=59 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=27 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=25 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=18 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=50 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=35 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=46 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=23 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=47 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=24 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=13 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=5 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=9 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=12 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=33 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=39 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=6 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=34 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=21 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=45 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=40 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=29 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=48 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=49 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=56 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=43 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=53 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=26 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=51 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=36 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=41 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=14 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=30 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=17 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=28 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=57 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=31 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=54 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=38 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=11 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=52 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=32 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=22 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=16 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=55 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=20 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=15 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=42 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=4 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=7 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=44 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=19 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=60 kbps burst bands=
+type=drop rate=1024 burst_size=256
+
+meter=3 kbps burst bands=
+type=drop rate=1024 burst_size=256

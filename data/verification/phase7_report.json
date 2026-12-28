@@ -1,0 +1,18 @@
+{
+  "summary" : {
+    "totalFlows" : 9,
+    "matchedFlows" : 6,
+    "unmatchedLegacy" : 1,
+    "unmatchedTelemetry" : 2,
+    "featureParity" : 1.0,
+    "predictionParity" : 1.0,
+    "trustParity" : 1.0,
+    "enforcementParity" : 1.0,
+    "validationFailures" : 0,
+    "duplicates" : 0,
+    "averageLatencyMs" : 4367,
+    "p95LatencyMs" : 5449,
+    "maxLatencyMs" : 5449
+  },
+  "detailedMismatches" : [ ]
+}

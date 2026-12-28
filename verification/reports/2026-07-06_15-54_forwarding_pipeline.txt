@@ -1,0 +1,37 @@
+======================================================================
+  SDN SENTINEL — Data Plane Forwarding Pipeline Verification
+  Read-only. No side effects. Safe to run repeatedly.
+  Report File: /home/mahanth-s/sdnproject/verification/reports/2026-07-06_15-54_forwarding_pipeline.txt
+======================================================================
+
+  ── Forwarding Chain Verification ──
+
+  OVS bridge s1 exists                           ✅ PASS         rc=0
+  OVS bridge s1 link state UP                    ✅ PASS         operstate=unknown
+  OVS fail-mode (expect: secure)                 ✅ PASS         fail-mode=secure
+  OVS controller is_connected                    ✅ PASS         is_connected=True
+  OpenFlow flow table readable                   ✅ PASS         total_flows=6 normal_flows=1 sentinel_flows=0
+  NORMAL forwarding rule exists                  ✅ PASS         NORMAL action flows=1
+  NORMAL rule packet counter >0                  ✅ PASS         n_packets=137633
+  veth pair ovs-wan/ovs-router                   ✅ PASS         ovs-wan=up; ovs-router=up
+  ovs-wan attached to s1 bridge                  ✅ PASS         ports=enx00e04c3a1890,ovs-wan
+  IP forwarding enabled                          ✅ PASS         ip_forward=1
+  NAT MASQUERADE rule present                    ✅ PASS         MASQUERADE=found
+  iptables FORWARD rules present                 ✅ PASS         FORWARD rules present=yes
+  Gateway 10.10.10.1 reachable                   ✅ PASS         ping 10.10.10.1 via ovs-router: OK (2 packets transmitted, 2 received, 0% packet loss, time 1060ms)
+  DNS resolution via 8.8.8.8                     ✅ PASS         dig @8.8.8.8 google.com: resolved
+  ONOS fwd application ACTIVE                    ✅ PASS         state=ACTIVE
+  Verifier contradiction check                   ✅ PASS         No contradiction (data plane and control plane agree)
+
+  ── Root Cause Summary ──
+  ✅ All checks pass. Forwarding pipeline is healthy.
+
+  OVS fail-mode : secure
+  Total OVS flows: 6
+  NORMAL flows   : 1
+  NORMAL pkt cnt : 137633
+  Controller conn: True
+
+======================================================================
+  Overall: PASS=16 FAIL=0
+======================================================================

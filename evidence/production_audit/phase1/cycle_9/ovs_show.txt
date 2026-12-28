@@ -1,0 +1,13 @@
+7de94b70-95f1-4432-beb0-16565a5d8445
+    Bridge s1
+        Controller "tcp:127.0.0.1:6653"
+            is_connected: true
+        fail_mode: secure
+        Port ovs-wan
+            Interface ovs-wan
+        Port s1
+            Interface s1
+                type: internal
+        Port enx00e04c3a1890
+            Interface enx00e04c3a1890
+    ovs_version: "3.3.4"

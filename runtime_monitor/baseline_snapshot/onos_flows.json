@@ -1,0 +1,173 @@
+{
+  "flows": [
+    {
+      "groupId": 0,
+      "state": "ADDED",
+      "life": 795,
+      "liveType": "UNKNOWN",
+      "lastSeen": 1785672769221,
+      "packets": 82,
+      "bytes": 4308,
+      "id": "281478909873038",
+      "appId": "org.onosproject.core",
+      "priority": 40000,
+      "timeout": 0,
+      "isPermanent": true,
+      "deviceId": "of:0000000000000001",
+      "tableId": 0,
+      "tableName": "0",
+      "treatment": {
+        "instructions": [
+          {
+            "type": "OUTPUT",
+            "port": "CONTROLLER"
+          }
+        ],
+        "clearDeferred": true,
+        "deferred": []
+      },
+      "selector": {
+        "criteria": [
+          {
+            "type": "ETH_TYPE",
+            "ethType": "0x806"
+          }
+        ]
+      }
+    },
+    {
+      "groupId": 0,
+      "state": "ADDED",
+      "life": 794,
+      "liveType": "UNKNOWN",
+      "lastSeen": 1785672769221,
+      "packets": 22879,
+      "bytes": 26393733,
+      "id": "49539599573062300",
+      "appId": "org.sdn.sentinel",
+      "priority": 100,
+      "timeout": 0,
+      "isPermanent": true,
+      "deviceId": "of:0000000000000001",
+      "tableId": 0,
+      "tableName": "0",
+      "treatment": {
+        "instructions": [
+          {
+            "type": "OUTPUT",
+            "port": "NORMAL"
+          }
+        ],
+        "deferred": []
+      },
+      "selector": {
+        "criteria": []
+      }
+    },
+    {
+      "groupId": 0,
+      "state": "ADDED",
+      "life": 795,
+      "liveType": "UNKNOWN",
+      "lastSeen": 1785672769221,
+      "packets": 0,
+      "bytes": 0,
+      "id": "281477466379610",
+      "appId": "org.onosproject.core",
+      "priority": 40000,
+      "timeout": 0,
+      "isPermanent": true,
+      "deviceId": "of:0000000000000001",
+      "tableId": 0,
+      "tableName": "0",
+      "treatment": {
+        "instructions": [
+          {
+            "type": "OUTPUT",
+            "port": "CONTROLLER"
+          }
+        ],
+        "clearDeferred": true,
+        "deferred": []
+      },
+      "selector": {
+        "criteria": [
+          {
+            "type": "ETH_TYPE",
+            "ethType": "0x88cc"
+          }
+        ]
+      }
+    },
+    {
+      "groupId": 0,
+      "state": "ADDED",
+      "life": 795,
+      "liveType": "UNKNOWN",
+      "lastSeen": 1785672769221,
+      "packets": 13,
+      "bytes": 3206,
+      "id": "281475012051420",
+      "appId": "org.onosproject.core",
+      "priority": 5,
+      "timeout": 0,
+      "isPermanent": true,
+      "deviceId": "of:0000000000000001",
+      "tableId": 0,
+      "tableName": "0",
+      "treatment": {
+        "instructions": [
+          {
+            "type": "OUTPUT",
+            "port": "CONTROLLER"
+          }
+        ],
+        "clearDeferred": true,
+        "deferred": []
+      },
+      "selector": {
+        "criteria": [
+          {
+            "type": "ETH_TYPE",
+            "ethType": "0x800"
+          }
+        ]
+      }
+    },
+    {
+      "groupId": 0,
+      "state": "ADDED",
+      "life": 795,
+      "liveType": "UNKNOWN",
+      "lastSeen": 1785672769221,
+      "packets": 0,
+      "bytes": 0,
+      "id": "281477029321583",
+      "appId": "org.onosproject.core",
+      "priority": 40000,
+      "timeout": 0,
+      "isPermanent": true,
+      "deviceId": "of:0000000000000001",
+      "tableId": 0,
+      "tableName": "0",
+      "treatment": {
+        "instructions": [
+          {
+            "type": "OUTPUT",
+            "port": "CONTROLLER"
+          }
+        ],
+        "clearDeferred": true,
+        "deferred": []
+      },
+      "selector": {
+        "criteria": [
+          {
+            "type": "ETH_TYPE",
+            "ethType": "0x8942"
+          }
+        ]
+      }
+    }
+  ]
+}

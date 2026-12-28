@@ -1,0 +1,58 @@
+==========================================================================================
+  SDN SENTINEL — Phase 5C: Feature Distribution Comparison
+  (Training Scaler means vs Runtime DoS sample values)
+==========================================================================================
+
+  Feature                          Training Mean   Runtime Value    % Deviation   Status
+  ------------------------------------------------------------------------------------
+  Flow Duration                      13037278.70       500000.00          96.2%     ✅ OK
+  Tot Fwd Pkts                             93.20         1000.00         972.9%     ✅ OK
+  Tot Bwd Pkts                             14.65            0.00         100.0%     ✅ OK
+  TotLen Fwd Pkts                        3171.00        64000.00        1918.3%     ✅ OK
+  TotLen Bwd Pkts                       24425.26            0.00         100.0%     ✅ OK
+  Fwd Pkt Len Max                         191.93           64.00          66.7%     ✅ OK
+  Fwd Pkt Len Min                          15.66           64.00         308.6%     ✅ OK
+  Fwd Pkt Len Mean                         54.73           64.00          16.9%     ✅ OK
+  Fwd Pkt Len Std                          66.09            0.00         100.0%     ✅ OK
+  Bwd Pkt Len Max                         672.40            0.00         100.0%     ✅ OK
+  Bwd Pkt Len Min                          30.52            0.00         100.0%     ✅ OK
+  Bwd Pkt Len Mean                        228.97            0.00         100.0%     ✅ OK
+  Bwd Pkt Len Std                         266.85            0.00         100.0%     ✅ OK
+  Flow Byts/s                         1092195.79       128000.00          88.3%     ✅ OK
+  Flow Pkts/s                          118438.19         2000.00          98.3%     ✅ OK
+  Flow IAT Mean                       1885549.03            0.00         100.0%     ✅ OK
+  Flow IAT Std                        1993028.45            0.00         100.0%     ✅ OK
+  Flow IAT Max                        6461538.51            0.00         100.0%     ✅ OK
+  Flow IAT Min                         936066.74            0.00         100.0%     ✅ OK
+  Fwd IAT Tot                        12619568.10            0.00         100.0%     ✅ OK
+  Fwd IAT Mean                        2953178.43            0.00         100.0%     ✅ OK
+  Fwd IAT Std                         1643862.62            0.00         100.0%     ✅ OK
+  Fwd IAT Max                         6219541.38            0.00         100.0%     ✅ OK
+  Fwd IAT Min                         2018190.76            0.00         100.0%     ✅ OK
+  Bwd IAT Tot                         9646089.89            0.00         100.0%     ✅ OK
+  Bwd IAT Mean                        1935997.92            0.00         100.0%     ✅ OK
+  Bwd IAT Std                         1081960.30            0.00         100.0%     ✅ OK
+  Bwd IAT Max                         3912440.34            0.00         100.0%     ✅ OK
+  Bwd IAT Min                         1220988.43            0.00         100.0%     ✅ OK
+  Fwd PSH Flags                             0.05            0.00         100.0%     ✅ OK
+  Bwd PSH Flags                             0.00            0.00           0.0%     ✅ OK
+  Fwd URG Flags                             0.00            0.00         100.0%     ✅ OK
+  Bwd URG Flags                             0.00            0.00           0.0%     ✅ OK
+  Fwd Header Len                       -35629.00        20000.00         156.1%     ✅ OK
+  Bwd Header Len                        -3570.55            0.00         100.0%     ✅ OK
+  Fwd Pkts/s                            75846.67         2000.00          97.4%     ✅ OK
+  Bwd Pkts/s                            42632.85            0.00         100.0%     ✅ OK
+  Pkt Len Min                              13.68           64.00         367.8%     ✅ OK
+  Pkt Len Max                             734.21           64.00          91.3%     ✅ OK
+  Pkt Len Mean                            137.70           64.00          53.5%     ✅ OK
+
+==========================================================================================
+  Total Features: 40
+  Large Deviations (z > 3σ): 0
+
+  No large deviations detected.
+
+  ── Interpretation ──
+  If many features deviate by >3σ, the runtime values may use wrong units
+  (e.g., bytes vs bits, seconds vs microseconds) compared to the training data.
+==========================================================================================

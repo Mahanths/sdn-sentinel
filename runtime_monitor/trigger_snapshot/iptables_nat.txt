@@ -1,0 +1,21 @@
+Chain PREROUTING (policy ACCEPT 2738 packets, 666K bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+  136  4267 DOCKER     0    --  *      *       0.0.0.0/0            0.0.0.0/0            ADDRTYPE match dst-type LOCAL
+
+Chain INPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 83665 packets, 4544K bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 DOCKER     0    --  *      *       0.0.0.0/0           !127.0.0.0/8          ADDRTYPE match dst-type LOCAL
+
+Chain POSTROUTING (policy ACCEPT 83665 packets, 4544K bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 MASQUERADE  0    --  *      !docker0  172.17.0.0/16        0.0.0.0/0           
+ 2501  642K MASQUERADE  0    --  *      ens33   10.10.10.0/24        0.0.0.0/0           
+
+Chain DOCKER (2 references)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 DNAT       6    --  !docker0 *       0.0.0.0/0            0.0.0.0/0            tcp dpt:6653 to:172.17.0.2:6653
+    0     0 DNAT       6    --  !docker0 *       0.0.0.0/0            0.0.0.0/0            tcp dpt:8101 to:172.17.0.2:8101
+    0     0 DNAT       6    --  !docker0 *       0.0.0.0/0            0.0.0.0/0            tcp dpt:8181 to:172.17.0.2:8181

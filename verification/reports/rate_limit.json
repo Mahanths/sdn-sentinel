@@ -1,0 +1,48 @@
+{
+  "report_type": "rate_limit",
+  "generated_at": "2026-07-06T09:39:49Z",
+  "summary": {
+    "pass": 2,
+    "fail": 3
+  },
+  "results": [
+    {
+      "check": "OVS dump-meters reachable",
+      "pass": true,
+      "observed": "rc=0",
+      "detail": ""
+    },
+    {
+      "check": "OVS meters present",
+      "pass": false,
+      "observed": "0 meter(s)",
+      "detail": "No meters in OVS \u2014 rate-limit rules will not throttle"
+    },
+    {
+      "check": "ONOS meters present",
+      "pass": false,
+      "observed": "0 meter(s)"
+    },
+    {
+      "check": "OVS flows with METER action exist",
+      "pass": false,
+      "observed": "0 flow(s) with meter action"
+    },
+    {
+      "check": "Backend /hosts reachable",
+      "pass": true,
+      "observed": "0 rate-limited host(s)"
+    }
+  ],
+  "raw_evidence": {
+    "ovs_meter_rc": 0,
+    "ovs_meter_err": "",
+    "ovs_meter_output": "OFPST_METER_CONFIG reply (OF1.3) (xid=0x2):\n",
+    "ovs_meter_count": 0,
+    "onos_meter_count": 0,
+    "onos_meters": [],
+    "ovs_flows_rc": 0,
+    "ovs_meter_flow_count": 0,
+    "rate_limited_host_count": 0
+  }
+}

@@ -1,0 +1,292 @@
+{
+    "feature_list": [
+        "Fwd Packet Length Mean",
+        "Bwd IAT Std",
+        "Flow Bytes/s",
+        "Pkt Len Min",
+        "Pkt Len Var",
+        "Fwd Seg Size Avg",
+        "Fwd IAT Total",
+        "Fwd Seg Size Min",
+        "Fwd IAT Mean",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Std",
+        "Subflow Fwd Packets",
+        "Pkt Len Max",
+        "Fwd IAT Min",
+        "Pkt Size Avg",
+        "Subflow Bwd Bytes",
+        "Fwd IAT Max",
+        "Flow Pkts/s",
+        "Bwd IAT Max",
+        "Packet Length Mean",
+        "Flow IAT Std",
+        "Bwd IAT Tot",
+        "Flow IAT Mean",
+        "Bwd Pkts/s",
+        "Init Bwd Win Byts",
+        "Bwd Packet Length Mean",
+        "Fwd Packets/s",
+        "Bwd IAT Min",
+        "Init Fwd Win Byts",
+        "Packet Length Std",
+        "Bwd Packet Length Std",
+        "Subflow Fwd Bytes",
+        "Fwd IAT Std",
+        "Fwd Header Len",
+        "Bwd IAT Mean",
+        "TotLen Bwd Pkts",
+        "Bwd Seg Size Avg",
+        "Fwd Packet Length Min",
+        "Bwd Pkt Len Max",
+        "Bwd Packet Length Min"
+    ],
+    "scaling_map": {
+        "Fwd Packet Length Max": "RobustScaler",
+        "Fwd Packet Length Min": "StandardScaler",
+        "Fwd Packet Length Mean": "RobustScaler",
+        "Fwd Packet Length Std": "RobustScaler",
+        "Bwd Pkt Len Max": "RobustScaler",
+        "Bwd Packet Length Min": "StandardScaler",
+        "Bwd Packet Length Mean": "RobustScaler",
+        "Bwd Packet Length Std": "RobustScaler",
+        "Flow Bytes/s": "log1p + RobustScaler",
+        "Flow Pkts/s": "log1p + RobustScaler",
+        "Flow IAT Mean": "log1p + RobustScaler",
+        "Flow IAT Std": "log1p + RobustScaler",
+        "Fwd IAT Total": "log1p + RobustScaler",
+        "Fwd IAT Mean": "log1p + RobustScaler",
+        "Fwd IAT Std": "log1p + RobustScaler",
+        "Fwd IAT Max": "log1p + RobustScaler",
+        "Fwd IAT Min": "log1p + RobustScaler",
+        "Bwd IAT Tot": "log1p + RobustScaler",
+        "Bwd IAT Mean": "log1p + RobustScaler",
+        "Bwd IAT Std": "log1p + RobustScaler",
+        "Bwd IAT Max": "log1p + RobustScaler",
+        "Bwd IAT Min": "log1p + RobustScaler",
+        "Fwd Header Len": "log1p + RobustScaler",
+        "Fwd Packets/s": "log1p + RobustScaler",
+        "Bwd Pkts/s": "log1p + RobustScaler",
+        "Packet Length Mean": "RobustScaler",
+        "Packet Length Std": "RobustScaler",
+        "Pkt Len Var": "log1p + RobustScaler",
+        "Subflow Fwd Packets": "log1p + RobustScaler",
+        "Subflow Fwd Bytes": "log1p + RobustScaler",
+        "Subflow Bwd Bytes": "log1p + RobustScaler",
+        "TotLen Bwd Pkts": "log1p + RobustScaler",
+        "Pkt Len Min": "StandardScaler",
+        "Pkt Len Max": "RobustScaler",
+        "Pkt Size Avg": "RobustScaler",
+        "Fwd Seg Size Avg": "RobustScaler",
+        "Bwd Seg Size Avg": "RobustScaler",
+        "Init Fwd Win Byts": "RobustScaler",
+        "Init Bwd Win Byts": "RobustScaler",
+        "Fwd Seg Size Min": "StandardScaler"
+    },
+    "feature_medians": {
+        "Fwd Packet Length Mean": 36.0,
+        "Bwd IAT Std": 0.0,
+        "Flow Bytes/s": 908.4807112820672,
+        "Pkt Len Min": 0.0,
+        "Pkt Len Var": 1008.3333333333331,
+        "Fwd Seg Size Avg": 36.0,
+        "Fwd IAT Total": 1811.0,
+        "Fwd Seg Size Min": 20.0,
+        "Fwd IAT Mean": 1375.375,
+        "Fwd Packet Length Max": 40.0,
+        "Fwd Packet Length Std": 0.0,
+        "Subflow Fwd Packets": 2.0,
+        "Pkt Len Max": 95.0,
+        "Fwd IAT Min": 27.0,
+        "Pkt Size Avg": 72.5,
+        "Subflow Bwd Bytes": 104.0,
+        "Fwd IAT Max": 1728.0,
+        "Flow Pkts/s": 129.18088554585,
+        "Bwd IAT Max": 0.0,
+        "Packet Length Mean": 53.2,
+        "Flow IAT Std": 88.9119414552,
+        "Bwd IAT Tot": 0.0,
+        "Flow IAT Mean": 11654.03125,
+        "Bwd Pkts/s": 4.1285646839486,
+        "Init Bwd Win Byts": -1.0,
+        "Bwd Packet Length Mean": 67.0,
+        "Fwd Packets/s": 69.27633179152087,
+        "Bwd IAT Min": 0.0,
+        "Init Fwd Win Byts": 279.0,
+        "Packet Length Std": 31.75426481,
+        "Bwd Packet Length Std": 0.0,
+        "Subflow Fwd Bytes": 45.0,
+        "Fwd IAT Std": 0.0,
+        "Fwd Header Len": 40.0,
+        "Bwd IAT Mean": 0.0,
+        "TotLen Bwd Pkts": 101.0,
+        "Bwd Seg Size Avg": 66.0,
+        "Fwd Packet Length Min": 0.0,
+        "Bwd Pkt Len Max": 92.0,
+        "Bwd Packet Length Min": 0.0
+    },
+    "robust_scaler": {
+        "Fwd Packet Length Mean": {
+            "center": 36.0,
+            "scale": 61.0
+        },
+        "Bwd IAT Std": {
+            "center": 0.0,
+            "scale": 10.397866881892945
+        },
+        "Flow Bytes/s": {
+            "center": 6.812873789687178,
+            "scale": 11.264658758484142
+        },
+        "Pkt Len Var": {
+            "center": 6.917045325889229,
+            "scale": 11.296873349493534
+        },
+        "Fwd Seg Size Avg": {
+            "center": 36.0,
+            "scale": 53.6666666667
+        },
+        "Fwd IAT Total": {
+            "center": 7.502186486602925,
+            "scale": 14.654797343777954
+        },
+        "Fwd IAT Mean": {
+            "center": 7.227208510433755,
+            "scale": 12.671502026749458
+        },
+        "Fwd Packet Length Max": {
+            "center": 40.0,
+            "scale": 270.0
+        },
+        "Fwd Packet Length Std": {
+            "center": 0.0,
+            "scale": 92.95339333952974
+        },
+        "Subflow Fwd Packets": {
+            "center": 1.0986122886681096,
+            "scale": 1.0986122886681096
+        },
+        "Pkt Len Max": {
+            "center": 95.0,
+            "scale": 935.0
+        },
+        "Fwd IAT Min": {
+            "center": 3.332204510175204,
+            "scale": 5.968707559985366
+        },
+        "Pkt Size Avg": {
+            "center": 72.5,
+            "scale": 130.0
+        },
+        "Subflow Bwd Bytes": {
+            "center": 4.653960350157523,
+            "scale": 6.368187186350492
+        },
+        "Fwd IAT Max": {
+            "center": 7.455298485683291,
+            "scale": 13.977783732265902
+        },
+        "Flow Pkts/s": {
+            "center": 4.86892491059345,
+            "scale": 6.92714029598176
+        },
+        "Bwd IAT Max": {
+            "center": 0.0,
+            "scale": 12.044153536104366
+        },
+        "Packet Length Mean": {
+            "center": 53.2,
+            "scale": 126.72000000000003
+        },
+        "Flow IAT Std": {
+            "center": 4.498830763081312,
+            "scale": 12.41391474441146
+        },
+        "Bwd IAT Tot": {
+            "center": 0.0,
+            "scale": 12.807722493129578
+        },
+        "Flow IAT Mean": {
+            "center": 9.363493232718945,
+            "scale": 6.674469677351949
+        },
+        "Bwd Pkts/s": {
+            "center": 1.6348258313305397,
+            "scale": 6.705817953634773
+        },
+        "Init Bwd Win Byts": {
+            "center": -1.0,
+            "scale": 236.0
+        },
+        "Bwd Packet Length Mean": {
+            "center": 67.0,
+            "scale": 164.5
+        },
+        "Fwd Packets/s": {
+            "center": 4.252435067755265,
+            "scale": 6.913988691878311
+        },
+        "Bwd IAT Min": {
+            "center": 0.0,
+            "scale": 3.8918202981106265
+        },
+        "Init Fwd Win Byts": {
+            "center": 279.0,
+            "scale": 8193.0
+        },
+        "Packet Length Std": {
+            "center": 31.75426481,
+            "scale": 283.8456115018
+        },
+        "Bwd Packet Length Std": {
+            "center": 0.0,
+            "scale": 230.5168107
+        },
+        "Subflow Fwd Bytes": {
+            "center": 3.828641396489095,
+            "scale": 6.073044534100405
+        },
+        "Fwd IAT Std": {
+            "center": 0.0,
+            "scale": 11.853533125121496
+        },
+        "Fwd Header Len": {
+            "center": 3.713572066704308,
+            "scale": 1.8458266904983307
+        },
+        "Bwd IAT Mean": {
+            "center": 0.0,
+            "scale": 11.414228622080115
+        },
+        "TotLen Bwd Pkts": {
+            "center": 4.624972813284271,
+            "scale": 5.8289456176102075
+        },
+        "Bwd Seg Size Avg": {
+            "center": 66.0,
+            "scale": 136.0
+        },
+        "Bwd Pkt Len Max": {
+            "center": 92.0,
+            "scale": 488.0
+        }
+    },
+    "standard_scaler": {
+        "Pkt Len Min": {
+            "mean": 11.78841297667719,
+            "scale": 22.886221884702447
+        },
+        "Fwd Seg Size Min": {
+            "mean": 19.20128998821847,
+            "scale": 8.078700083023081
+        },
+        "Fwd Packet Length Min": {
+            "mean": 12.221111911933335,
+            "scale": 31.82655997051093
+        },
+        "Bwd Packet Length Min": {
+            "mean": 28.729265086494046,
+            "scale": 54.2964044912286
+        }
+    }
+}

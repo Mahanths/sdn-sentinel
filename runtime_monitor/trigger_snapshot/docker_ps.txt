@@ -1,0 +1,2 @@
+CONTAINER ID   IMAGE                         COMMAND                  CREATED       STATUS       PORTS                                                                                                                                                       NAMES
+db0a66f30fc5   onosproject/onos:2.7-latest   "./bin/onos-service …"   3 weeks ago   Up 3 hours   0.0.0.0:6653->6653/tcp, [::]:6653->6653/tcp, 0.0.0.0:8101->8101/tcp, [::]:8101->8101/tcp, 6640/tcp, 9876/tcp, 0.0.0.0:8181->8181/tcp, [::]:8181->8181/tcp   onos

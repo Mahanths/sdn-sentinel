@@ -1,0 +1,326 @@
+# Startup Lifecycle Audit — SDN Sentinel
+
+> [!IMPORTANT]
+> This audit was performed by reading the source code of [api_server.py](file:///home/mahanth-s/sdnproject/brain/api_server.py) without modifying any code. All findings are based on static analysis of the startup sequence, FSM transitions, and thread scheduling.
+
+---
+
+## 1. Exact Startup Timeline
+
+The startup sequence is determined by three code paths that execute in order:
+
+### Phase A — Module-level instantiation (main thread, import time)
+
+| Step | Line | Thread | State Before | State After | Object |
+|------|------|--------|-------------|-------------|--------|
+| `soc_store = SOCStore()` | [L5454](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5454) | MainThread | *(none)* | `BOOTING` | `soc_store` |
+| └─ `__init__` sets `self.state = "BOOTING"` | [L1605](file:///home/mahanth-s/sdnproject/brain/api_server.py#L1605) | MainThread | — | `BOOTING` | — |
+| └─ `hydrate_from_db()` called inside `__init__` | [L1660](file:///home/mahanth-s/sdnproject/brain/api_server.py#L1660) | MainThread | `BOOTING` | `BOOTING` | — |
+| `model_manager = ModelManager()` | [L5455](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5455) | MainThread | `BOOTING` | `BOOTING` | `model_manager` |
+
+### Phase B — `lifespan()` → `BootstrapManager.execute_startup()` (main async thread)
+
+| Step | Line | Thread | State Before | State After |
+|------|------|--------|-------------|-------------|
+| `soc_store.update_state("BOOTING")` | [L5291](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5291) | MainThread | `BOOTING` | **no-op** (same state) |
+| `soc_store.hydrate_from_db()` (2nd call) | [L5294](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5294) | MainThread | `BOOTING` | `BOOTING` |
+| `soc_store.update_state("DISCOVERING")` | [L5299](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5299) | MainThread | `BOOTING` | `DISCOVERING` |
+| `ONOSBootstrap.verify_and_fix_apps()` | [L5305](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5305) | MainThread | `DISCOVERING` | `DISCOVERING` |
+| `reconcile_onos_flows()` | [L5306](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5306) | MainThread | `DISCOVERING` | `DISCOVERING` |
+| `model_manager.load_models()` | [L5310](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5310) | MainThread | `DISCOVERING` | `DISCOVERING` |
+| ⚡ `soc_store.start_workers()` | [L5313](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5313) | MainThread | `DISCOVERING` | `DISCOVERING` |
+| └─ **SOC-Reconcile thread spawned** | [L1680](file:///home/mahanth-s/sdnproject/brain/api_server.py#L1680) | MainThread | `DISCOVERING` | `DISCOVERING` |
+| └─ **SOC-Maintenance thread spawned** | [L1679](file:///home/mahanth-s/sdnproject/brain/api_server.py#L1679) | MainThread | `DISCOVERING` | `DISCOVERING` |
+| └─ **SOC-Policy-Queue-Worker thread spawned** | [L1681](file:///home/mahanth-s/sdnproject/brain/api_server.py#L1681) | MainThread | `DISCOVERING` | `DISCOVERING` |
+| `scanner.start()` | [L5319](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5319) | MainThread | `DISCOVERING` | `DISCOVERING` |
+| `onos_collector.start()` | [L5333](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5333) | MainThread | `DISCOVERING` | `DISCOVERING` |
+| ⚡ `soc_store.update_state("SYNCING")` | [L5340](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5340) | MainThread | `DISCOVERING` | `SYNCING` |
+
+### Phase C — `lifespan()` continues (main async thread)
+
+| Step | Line | Thread | State Before | State After |
+|------|------|--------|-------------|-------------|
+| `start_singleton_async_task("Health-Updater", ...)` | [L5354](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5354) | MainThread | `SYNCING` | `SYNCING` |
+| `yield` (uvicorn starts serving) | [L5356](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5356) | MainThread | `SYNCING` | `SYNCING` |
+
+---
+
+## 2. Concurrent Thread Activity During Startup
+
+> [!CAUTION]
+> **This is where the race condition occurs.** The SOC-Reconcile thread is spawned at [L5313](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5313) while the state is `DISCOVERING`. The thread immediately calls `compute_sdn_ready()`. But `soc_store.update_state("SYNCING")` doesn't happen until [L5340](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5340) — **27 lines and several blocking I/O operations later.**
+
+### Race Timeline (reconstructed)
+
+```
+TIME    MainThread                          SOC-Reconcile Thread
+─────   ──────────────────────────          ──────────────────────────
+T+0     start_workers()
+        state = DISCOVERING
+        
+T+0.01  (spawns threads)                   reconciliation_worker() starts
+                                            → compute_sdn_ready()
+                                              state = DISCOVERING
+                                              healthy = True
+                                              counter = 1
+                                              required = 2  ← NOT SYNCING!
+                                              counter(1) < required(2)
+                                              → ELSE branch
+                                              → state is DISCOVERING
+                                              → update_state("DEGRADED") ← LINE 1879
+
+T+0.02  scanner = NetworkScanner(...)       
+        scanner.start()                     state is now DEGRADED
+                                            
+T+0.5   onos_collector.start()              (sleeping 15s in shutdown_event.wait)
+                                            
+T+1.0   update_state("SYNCING")             
+        ↑ DENIED! old=DEGRADED              
+          valid_transitions[DEGRADED]       
+          = [SYNCING, DISCONNECTED]         
+          ... wait, SYNCING IS valid!       
+          → state = SYNCING                 
+                                            
+T+16    (serving requests)                  Loop iteration 2:
+                                            compute_sdn_ready()
+                                            state = SYNCING
+                                            healthy = True
+                                            counter = 1
+                                            required = 1 (SYNCING path)
+                                            → update_state("READY")
+                                            → state = READY ✅
+```
+
+But wait — **there's a worse scenario**. Let me trace what actually happens:
+
+### The DISCOVERING → DEGRADED Trap (Root Cause)
+
+At [L1878-1879](file:///home/mahanth-s/sdnproject/brain/api_server.py#L1878-L1879), inside `compute_sdn_ready()`:
+
+```python
+elif self.state == "DISCOVERING":
+    self.update_state("DEGRADED")
+```
+
+This executes when `is_healthy=True` but `counter(1) < required(2)`. **Wait — this is inside the `else` block, which only executes when `counter < required_cycles`.** But the counter is `1` and required is `2` (because state is `DISCOVERING`, not `SYNCING`). So it enters the `else` branch.
+
+Inside the `else` branch at [L1873-1879](file:///home/mahanth-s/sdnproject/brain/api_server.py#L1873-L1879):
+
+```python
+else:
+    if not onos_connected or not ovs_connected:
+        if self.state in ["READY", "DEGRADED", "SYNCING", "SAFE_MODE"]:
+            self.update_state("DISCONNECTED")
+        elif self.state == "DISCOVERING":
+            self.update_state("DEGRADED")      # ← THIS
+```
+
+**BUT**: `is_healthy=True` means `onos_connected=True` AND `ovs_connected=True`. So the condition `not onos_connected or not ovs_connected` is **False**, and this path is NOT taken.
+
+So the actual execution path for a **healthy** first check while in `DISCOVERING`:
+
+```
+is_healthy = True
+counter = 0 → 1
+required = 2 (state is DISCOVERING)
+1 < 2 → enters else branch
+  onos_connected = True, ovs_connected = True
+  → condition is False → does nothing
+```
+
+**The first call does nothing.** The counter is at 1 but needs 2.
+
+### What Happens Next?
+
+After the initial `compute_sdn_ready()`, the reconciliation worker enters the `while self.running:` loop and calls `self.shutdown_event.wait(15)`. This blocks for 15 seconds.
+
+**Meanwhile**, the main thread continues:
+- `scanner.start()`
+- `onos_collector.start()`  
+- `soc_store.update_state("SYNCING")` — **state changes to SYNCING**
+
+After 15 seconds, the SOC-Reconcile thread wakes up and calls `compute_sdn_ready()` again:
+
+```
+state = SYNCING (set by main thread at L5340)
+is_healthy = True
+counter = 1 → 2
+required = 1 (because state IS SYNCING now)
+2 >= 1 → enters if branch
+  state != DISCONNECTED
+  state != DEGRADED
+  state != READY
+  → update_state("READY") ✅
+```
+
+**So the system SHOULD reach READY after ~15 seconds.**
+
+> [!WARNING]
+> **But what if the `counter` was reset to `0` between the two calls?**
+
+The `sdn_ready_candidate_counter` is **not protected by any lock**. It is read and written from:
+- SOC-Reconcile thread (`compute_sdn_ready`)
+- Health-Updater async task (does NOT call `compute_sdn_ready`)
+
+There is no other writer. But there IS a problem: **`update_state("SYNCING")` at L5340 does NOT reset the counter**. 
+
+### But Wait — The Logs Say It Never Reaches the Loop
+
+The user's diagnostic logs showed:
+```
+🛡️ [SOC-RECONCILE] Reconciliation worker active.
+```
+But never:
+```
+[RECONCILE-LOOP] entering loop
+```
+
+This means the thread **blocks between the initial `compute_sdn_ready()` and the `while self.running:` loop**.
+
+The only thing between them is `compute_sdn_ready()` itself. If it blocks, it would be inside:
+
+1. `onos_client.test_connection(force=False)` — [L1810](file:///home/mahanth-s/sdnproject/brain/api_server.py#L1810)
+2. `subprocess.run(["ovs-ofctl", ...], timeout=2)` — [L1815](file:///home/mahanth-s/sdnproject/brain/api_server.py#L1815)
+
+Or inside `update_state()`, which takes `HOST_STATE_LOCK` — [L1762](file:///home/mahanth-s/sdnproject/brain/api_server.py#L1762).
+
+> [!CAUTION]
+> **Key finding:** `HOST_STATE_LOCK` is acquired by `SOCStore.__init__()` at [L1595](file:///home/mahanth-s/sdnproject/brain/api_server.py#L1595). But `SOCStore.__init__` completes well before `start_workers()` is called, so that's not the issue.
+>
+> **However**, there is a potential deadlock in `compute_sdn_ready()` at line [L1879](file:///home/mahanth-s/sdnproject/brain/api_server.py#L1879) — `self.update_state("DEGRADED")` acquires `HOST_STATE_LOCK`. But `compute_sdn_ready()` itself does NOT hold `HOST_STATE_LOCK`. So there is no deadlock from this.
+
+---
+
+## 3. Startup Ordering Verification
+
+> **Does `compute_sdn_ready()` execute before `scanner.start()`, `onos_collector.start()`, or `soc_store.update_state("SYNCING")`?**
+
+**YES.** The evidence is definitive:
+
+| Event | Where Called | When |
+|-------|-------------|------|
+| `soc_store.start_workers()` | [L5313](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5313) | After `load_models()` |
+| → SOC-Reconcile thread starts | — | Immediately |
+| → `compute_sdn_ready()` (initial) | [L2541](file:///home/mahanth-s/sdnproject/brain/api_server.py#L2541) | **Immediately** on thread start |
+| `scanner.start()` | [L5319](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5319) | After `start_workers()` |
+| `onos_collector.start()` | [L5333](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5333) | After scanner |
+| `soc_store.update_state("SYNCING")` | [L5340](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5340) | **Last step** |
+
+**`compute_sdn_ready()` runs while state is still `DISCOVERING`.** This is the core ordering problem.
+
+---
+
+## 4. FSM Rollback Detection
+
+### Scenario Analysis
+
+Given the valid transitions:
+```
+BOOTING → DISCOVERING
+DISCOVERING → SYNCING, DEGRADED
+SYNCING → READY, SAFE_MODE
+```
+
+The initial `compute_sdn_ready()` runs in state `DISCOVERING` with `is_healthy=True`:
+
+- Counter goes from `0 → 1`
+- `required_cycles = 2` (because state ≠ SYNCING)
+- `1 < 2` → enters else branch
+- `onos_connected=True, ovs_connected=True` → **no transition happens**
+
+**No backward transition occurs during normal healthy startup.** The FSM is not being rolled back.
+
+The problem is not rollback — it's **stalling**. The state sits at `DISCOVERING` with counter=1, needing one more healthy cycle, but the next cycle won't run for 15 seconds (the `shutdown_event.wait(15)` delay).
+
+---
+
+## 5. Duplicate Startup Detection
+
+| Function | Can Execute More Than Once? | Protection |
+|----------|---------------------------|------------|
+| `BootstrapManager.execute_startup()` | **No runtime guard** — but called only from `lifespan()`, which runs once | No explicit singleton |
+| `start_workers()` | Protected by `self.workers_started` flag under `WORKER_LOCK` | ✅ Safe |
+| `lifespan()` | Called once by uvicorn ASGI lifecycle | ✅ Safe (framework guarantee) |
+| `SOCStore.__init__` | Called once at module level ([L5454](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5454)) | ✅ Safe |
+
+> **Note:** `hydrate_from_db()` is called **twice** — once inside `SOCStore.__init__()` at [L1660](file:///home/mahanth-s/sdnproject/brain/api_server.py#L1660) and again inside `execute_startup()` at [L5294](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5294). This is redundant but not harmful.
+
+---
+
+## 6. Root Cause Analysis and Minimal Fix
+
+### Root Cause: `start_workers()` is called BEFORE `update_state("SYNCING")`
+
+The startup sequence at [L5313-5340](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5313-L5340):
+
+```python
+# 9. Start background threads of SOCStore
+soc_store.start_workers()          # ← spawns SOC-Reconcile thread
+                                   #   thread calls compute_sdn_ready()
+                                   #   state is DISCOVERING
+                                   #   required_cycles = 2 (not SYNCING!)
+                                   #   counter goes 0→1, needs 2
+                                   #   → does nothing
+                                   #   → enters while loop
+                                   #   → sleeps 15 seconds
+
+# 10-11. Start scanner and telemetry
+scanner.start()
+onos_collector.start()
+
+# 12. Transition state to SYNCING
+soc_store.update_state("SYNCING")  # ← too late! Thread is already sleeping
+```
+
+**The reconciliation thread's first `compute_sdn_ready()` call runs while state is `DISCOVERING`.** It needs 2 healthy cycles in `DISCOVERING` but only gets 1. Then it sleeps for 15 seconds. During that sleep, the main thread sets state to `SYNCING`. On the second iteration (15s later), `required_cycles` becomes 1, and the system transitions to `READY`.
+
+**The `/ready` endpoint returns 503 for those 15 seconds** because the state is `SYNCING` (which is not in `["READY", "DEGRADED"]`), and `start_project.sh` may time out.
+
+### Ranking of Causes
+
+| Rank | Cause | Confidence | Evidence |
+|------|-------|-----------|----------|
+| **1** | **Bootstrap sets SYNCING too late** — after `start_workers()` spawns the reconciliation thread | **Highest** | [L5313](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5313) vs [L5340](file:///home/mahanth-s/sdnproject/brain/api_server.py#L5340) |
+| **2** | **`required_cycles` logic penalizes `DISCOVERING` state** — requires 2 cycles when only 1 is available before the 15s sleep | **High** | [L1851](file:///home/mahanth-s/sdnproject/brain/api_server.py#L1851) |
+| 3 | Health updater owns FSM incorrectly | **Not an issue** — it only reads `soc_store.state`, does not call `update_state()` | — |
+| 4 | Bootstrap overwrites FSM after reconciliation | **Not an issue** — `update_state("SYNCING")` is a valid forward transition from `DISCOVERING` | — |
+| 5 | Another caller resets the state | **Not an issue** — no other caller sets state during startup | — |
+
+### Minimal Fix
+
+> [!IMPORTANT]
+> **Option A (smallest patch — move one line):** Move `soc_store.update_state("SYNCING")` to BEFORE `soc_store.start_workers()`.
+
+```diff
+ # In execute_startup(), lines 5312-5340:
+ 
++        # 9. Transition state to SYNCING (MUST happen before workers start)
++        soc_store.update_state("SYNCING")
++
+-        # 9. Start background threads of SOCStore (singleton-protected)
++        # 10. Start background threads of SOCStore (singleton-protected)
+         soc_store.start_workers()
+         
+-        # 10. Start scanner
++        # 11. Start scanner
+         ...
+         
+-        # 11. Start ONOS telemetry
++        # 12. Start ONOS telemetry
+         ...
+         
+-        # 12. Transition state to SYNCING
+-        soc_store.update_state("SYNCING")
+         model_manager.startup_time = time.time()
+         logger.info("🚀 [BOOTSTRAP] Deterministic startup sequencing complete.")
+```
+
+**Effect:** When the SOC-Reconcile thread starts and immediately calls `compute_sdn_ready()`:
+- `state = SYNCING`
+- `required_cycles = 1` (because `self.state == "SYNCING"`)
+- `counter = 0 → 1`
+- `1 >= 1` → `update_state("READY")`
+- **System reaches READY within milliseconds of boot.**
+
+> [!NOTE]
+> **Option B (alternative):** Keep the ordering but change `required_cycles` to `1` when state is `DISCOVERING` as well. This is less architecturally clean because `DISCOVERING` semantically means "not yet confirmed healthy" — but it would also fix the startup delay.

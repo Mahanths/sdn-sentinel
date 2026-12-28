@@ -1,0 +1,8 @@
+{
+    "status": "PASS",
+    "timestamp": "2026-08-05T22:57:15.881232",
+    "evidence": {
+        "message": "Verified version parity (Repository == Projection == DTO == Dashboard) for 1 host(s)."
+    },
+    "failure_reason": []
+}

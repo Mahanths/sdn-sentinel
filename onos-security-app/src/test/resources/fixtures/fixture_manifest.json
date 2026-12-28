@@ -1,0 +1,203 @@
+{
+  "manifestVersion": "1.0",
+  "capturedForTest": "CT-01",
+  "captureScope": "Unmodified V2+WP1.2 and V3 persistence compatibility baseline under ONOS 2.7.0",
+  "runtime": {
+    "onosVersion": "2.7.0",
+    "onosCoreSerializersBundleVersion": "2.7.0",
+    "onlabMiscBundleVersion": "2.7.0",
+    "kryoBundleVersion": "4.0.1",
+    "kryoArtifact": "com.esotericsoftware:kryo:4.0.1",
+    "objenesisArtifact": "org.objenesis:objenesis:2.6",
+    "minlogArtifact": "com.esotericsoftware:minlog:1.3.0",
+    "sourceCompileRelease": "11"
+  },
+  "sourceChecksums": {
+    "v2HostSecurityRecord": {
+      "path": "/home/mahanth-s/sdnproject_wp1_v2_isolated/onos-security-app/src/main/java/org/sdnsentinel/security/model/HostSecurityRecord.java",
+      "sha256": "41e8a5c11ed01bbdbd7ad276fbe29457b57fa81ff04de444fd380f999653c447",
+      "serialVersionUID": 2
+    },
+    "v2SecurityKryoNamespace": {
+      "path": "/home/mahanth-s/sdnproject_wp1_v2_isolated/onos-security-app/src/main/java/org/sdnsentinel/security/util/SecurityKryoNamespace.java",
+      "sha256": "94fccdbb75c142ba3eccf1c8e496ea544bbe5b156c8e4bf885fdcf91423f4eec",
+      "namespace": "SDN-Sentinel-v1"
+    },
+    "v3HostSecurityRecord": {
+      "path": "/home/mahanth-s/sdnproject/onos-security-app/src/main/java/org/sdnsentinel/security/model/HostSecurityRecord.java",
+      "sha256": "a7fa61321350ae9184673f4ffe0c6ffedc26cec947dfc159774cc2bb237b6bc5",
+      "serialVersionUID": 3
+    },
+    "v3SecurityKryoNamespace": {
+      "path": "/home/mahanth-s/sdnproject/onos-security-app/src/main/java/org/sdnsentinel/security/util/SecurityKryoNamespace.java",
+      "sha256": "67f5bade01345edaaa14ead784668dc16649c106897e8072c911753d25ae7673",
+      "namespace": "SDN-Sentinel-v3"
+    }
+  },
+  "fixtures": {
+    "v2": {
+      "kryo": {
+        "binFile": "host_security_record_v2_kryo.bin",
+        "b64File": "host_security_record_v2_kryo.b64",
+        "binSha256": "45077881ee8f2583b09588855a31cc070302b92f9d97274aefd35edbdc3bd025",
+        "b64Sha256": "63e1e4f655b4ec18b371f83892530611312cb6786f236e29c04ca6a3f2e8c565",
+        "bytesLength": 407,
+        "namespace": "SDN-Sentinel-v1",
+        "kryoSize": 397,
+        "registrationRequired": true,
+        "references": true,
+        "hostRecordDefaultSerializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"
+      },
+      "java": {
+        "binFile": "host_security_record_v2_java.bin",
+        "b64File": "host_security_record_v2_java.b64",
+        "binSha256": "0d165abe7ddf032465abff37a8db45a6d0e533995af8130f6653b7809fd5912c",
+        "b64Sha256": "9b761574e07d6feedee187580460c24dacf2dc8870c550e91818cd36948a62bc",
+        "bytesLength": 2985,
+        "serialVersionUID": 2
+      },
+      "expectedPayload": {
+        "mac": "AA:BB:CC:DD:EE:02",
+        "ip": "10.10.10.52",
+        "firstSeen": 1700000000000,
+        "recordVersion": 6,
+        "policyVersion": 42,
+        "trustScore": 64.5,
+        "behaviourScore": 70.0,
+        "riskScore": 35.5,
+        "currentState": "RATE_LIMITED",
+        "assignedPolicyId": "POLICY_RATE_LIMIT_1MBPS",
+        "stateHistorySize": 1,
+        "transitionId": "tx-v2-1",
+        "historicalAttacksSize": 1,
+        "attackType": "PORT_SCAN",
+        "packetsSent": 120,
+        "packetsReceived": 85,
+        "bytesSent": 14400,
+        "bytesReceived": 9800,
+        "enforcementActionsCount": 1,
+        "violationsCount": 1,
+        "statisticsProtocolHistogram": {
+          "TCP": 1,
+          "UDP": 1
+        },
+        "recordProtocolHistogram": {}
+      },
+      "registrations": [
+        {"id": 418, "class": "org.sdnsentinel.security.model.HostKey", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 419, "class": "org.sdnsentinel.security.model.HostLocationContext", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 420, "class": "org.sdnsentinel.security.model.HostSecurityRecord", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 421, "class": "org.sdnsentinel.security.model.Policy", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 422, "class": "org.sdnsentinel.security.model.PolicyCatalog", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 423, "class": "org.sdnsentinel.security.model.PolicyDecision", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 424, "class": "org.sdnsentinel.security.model.SecurityState", "serializer": "com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSerializer"},
+        {"id": 425, "class": "org.sdnsentinel.security.model.StateTransition", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 426, "class": "org.sdnsentinel.security.model.AttackRecord", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 427, "class": "org.sdnsentinel.security.model.HostStatistics", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 428, "class": "org.sdnsentinel.security.model.ActionProfile", "serializer": "com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSerializer"},
+        {"id": 429, "class": "org.sdnsentinel.security.model.MeterProfile", "serializer": "com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSerializer"},
+        {"id": 430, "class": "org.sdnsentinel.security.model.AuditEntry", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 431, "class": "org.sdnsentinel.security.model.EnforcementRequest", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 432, "class": "org.sdnsentinel.security.model.EnforcementResponse", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 433, "class": "org.sdnsentinel.security.model.ExecutionPlan", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 434, "class": "org.sdnsentinel.security.model.ExecutionStep", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 435, "class": "org.sdnsentinel.security.model.SimulationReport", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 436, "class": "org.sdnsentinel.security.model.ProtectedAsset", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 437, "class": "org.sdnsentinel.security.model.AssetType", "serializer": "com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSerializer"},
+        {"id": 438, "class": "org.sdnsentinel.security.model.RegistryState", "serializer": "com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSerializer"},
+        {"id": 439, "class": "org.sdnsentinel.security.model.ReloadResult", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 27, "class": "java.util.ArrayList", "serializer": "com.esotericsoftware.kryo.serializers.CollectionSerializer"},
+        {"id": 24, "class": "java.util.HashMap", "serializer": "com.esotericsoftware.kryo.serializers.MapSerializer"},
+        {"id": 29, "class": "java.util.HashSet", "serializer": "com.esotericsoftware.kryo.serializers.CollectionSerializer"}
+      ]
+    },
+    "v3": {
+      "kryo": {
+        "binFile": "host_security_record_v3_kryo.bin",
+        "b64File": "host_security_record_v3_kryo.b64",
+        "binSha256": "3dc905a75ec2aa48caa5e3c52e19ceecfdfe6c4dd8652eb730bef7f988c98bd4",
+        "b64Sha256": "91d60794a8efee831668545d78f2b7b6c77b88e1516b8780049933a98546c75b",
+        "bytesLength": 467,
+        "namespace": "SDN-Sentinel-v3",
+        "kryoSize": 404,
+        "registrationRequired": true,
+        "references": true,
+        "hostRecordDefaultSerializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"
+      },
+      "java": {
+        "binFile": "host_security_record_v3_java.bin",
+        "b64File": "host_security_record_v3_java.b64",
+        "binSha256": "a6d5327f31282b5feabd0fe83e0c669ec6a8483a6c0fd8b166639f033f42d8d0",
+        "b64Sha256": "b2e6042136e106fde1039a51e7e4f01086d8d83577004aa2a3112e6bca0bec6a",
+        "bytesLength": 3161,
+        "serialVersionUID": 3
+      },
+      "expectedPayload": {
+        "mac": "AA:BB:CC:DD:EE:03",
+        "ip": "10.10.10.53",
+        "firstSeen": 1700000000000,
+        "recordVersion": 7,
+        "policyVersion": 42,
+        "schemaVersion": 1,
+        "trustScore": 64.5,
+        "behaviourScore": 70.0,
+        "riskScore": 35.5,
+        "currentState": "RATE_LIMITED",
+        "assignedPolicyId": "POLICY_RATE_LIMIT_1MBPS",
+        "highestFencingToken": 30064771091,
+        "fencingWorkerId": "onos-node-1",
+        "appliedMutationCorrelationId": "corr-v3-fixture-1",
+        "appliedMutationPayload": "RATE_LIMIT_MEDIUM",
+        "stateHistorySize": 1,
+        "transitionId": "tx-v3-1",
+        "historicalAttacksSize": 1,
+        "attackType": "PORT_SCAN",
+        "packetsSent": 240,
+        "packetsReceived": 180,
+        "bytesSent": 28800,
+        "bytesReceived": 19600,
+        "enforcementActionsCount": 1,
+        "violationsCount": 1,
+        "statisticsProtocolHistogram": {
+          "TCP": 1,
+          "UDP": 1
+        },
+        "recordProtocolHistogram": {}
+      },
+      "registrations": [
+        {"id": 418, "class": "org.sdnsentinel.security.model.HostKey", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 419, "class": "org.sdnsentinel.security.model.HostLocationContext", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 420, "class": "org.sdnsentinel.security.model.HostSecurityRecord", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 421, "class": "org.sdnsentinel.security.model.Policy", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 422, "class": "org.sdnsentinel.security.model.PolicyCatalog", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 423, "class": "org.sdnsentinel.security.model.PolicyDecision", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 424, "class": "org.sdnsentinel.security.model.SecurityState", "serializer": "com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSerializer"},
+        {"id": 425, "class": "org.sdnsentinel.security.model.StateTransition", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 426, "class": "org.sdnsentinel.security.model.AttackRecord", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 427, "class": "org.sdnsentinel.security.model.HostStatistics", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 428, "class": "org.sdnsentinel.security.model.ActionProfile", "serializer": "com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSerializer"},
+        {"id": 429, "class": "org.sdnsentinel.security.model.MeterProfile", "serializer": "com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSerializer"},
+        {"id": 430, "class": "org.sdnsentinel.security.model.AuditEntry", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 431, "class": "org.sdnsentinel.security.model.EnforcementRequest", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 432, "class": "org.sdnsentinel.security.model.EnforcementResponse", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 433, "class": "org.sdnsentinel.security.model.ExecutionPlan", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 434, "class": "org.sdnsentinel.security.model.ExecutionStep", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 435, "class": "org.sdnsentinel.security.model.SimulationReport", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 436, "class": "org.sdnsentinel.security.model.ProtectedAsset", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 437, "class": "org.sdnsentinel.security.model.AssetType", "serializer": "com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSerializer"},
+        {"id": 438, "class": "org.sdnsentinel.security.model.RegistryState", "serializer": "com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSerializer"},
+        {"id": 439, "class": "org.sdnsentinel.security.model.ReloadResult", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 27, "class": "java.util.ArrayList", "serializer": "com.esotericsoftware.kryo.serializers.CollectionSerializer"},
+        {"id": 24, "class": "java.util.HashMap", "serializer": "com.esotericsoftware.kryo.serializers.MapSerializer"},
+        {"id": 29, "class": "java.util.HashSet", "serializer": "com.esotericsoftware.kryo.serializers.CollectionSerializer"},
+        {"id": 16, "class": "[B", "serializer": "com.esotericsoftware.kryo.serializers.DefaultArraySerializers$ByteArraySerializer"},
+        {"id": 444, "class": "org.sdnsentinel.security.model.FencingToken", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 445, "class": "org.sdnsentinel.security.model.LedgerState", "serializer": "com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSerializer"},
+        {"id": 446, "class": "org.sdnsentinel.security.model.ReconciliationResult", "serializer": "com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSerializer"},
+        {"id": 447, "class": "org.sdnsentinel.security.model.MutationLedgerRecord", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 448, "class": "org.sdnsentinel.security.model.MigrationClusterState", "serializer": "com.esotericsoftware.kryo.serializers.FieldSerializer"},
+        {"id": 449, "class": "org.sdnsentinel.security.model.MigrationClusterState$MigrationPhase", "serializer": "com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSerializer"}
+      ]
+    }
+  }
+}

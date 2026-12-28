@@ -1,0 +1,311 @@
+[
+    {
+        "Label": "BENIGN",
+        "Family": "Normal",
+        "Total Flows": 15757805,
+        "Percentage": 82.65875235250937,
+        "Files": [
+            "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv",
+            "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+            "Tuesday-WorkingHours.pcap_ISCX.csv",
+            "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+            "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+            "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv",
+            "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv",
+            "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+            "Monday-WorkingHours.pcap_ISCX.csv",
+            "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv",
+            "Wednesday-workingHours.pcap_ISCX.csv",
+            "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+            "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+            "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+            "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+            "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv",
+            "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+            "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv"
+        ],
+        "Raw Aliases": [
+            "BENIGN",
+            "Benign"
+        ]
+    },
+    {
+        "Label": "DoS Hulk",
+        "Family": "DoS",
+        "Total Flows": 692985,
+        "Percentage": 3.6351049844190677,
+        "Files": [
+            "Wednesday-workingHours.pcap_ISCX.csv",
+            "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv"
+        ],
+        "Raw Aliases": [
+            "DoS attacks-Hulk",
+            "DoS Hulk"
+        ]
+    },
+    {
+        "Label": "DDOS attack-HOIC",
+        "Family": "DDoS",
+        "Total Flows": 686012,
+        "Percentage": 3.598527588001607,
+        "Files": [
+            "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv"
+        ],
+        "Raw Aliases": [
+            "DDOS attack-HOIC"
+        ]
+    },
+    {
+        "Label": "DDoS attacks-LOIC-HTTP",
+        "Family": "DDoS",
+        "Total Flows": 576191,
+        "Percentage": 3.022453265333892,
+        "Files": [
+            "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv"
+        ],
+        "Raw Aliases": [
+            "DDoS attacks-LOIC-HTTP"
+        ]
+    },
+    {
+        "Label": "Bot",
+        "Family": "Botnet",
+        "Total Flows": 288157,
+        "Percentage": 1.511549235546578,
+        "Files": [
+            "Friday-02-03-2018_TrafficForML_CICFlowMeter.csv",
+            "Friday-WorkingHours-Morning.pcap_ISCX.csv"
+        ],
+        "Raw Aliases": [
+            "Bot"
+        ]
+    },
+    {
+        "Label": "FTP-BruteForce",
+        "Family": "Brute Force",
+        "Total Flows": 193360,
+        "Percentage": 1.0142844358640821,
+        "Files": [
+            "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv"
+        ],
+        "Raw Aliases": [
+            "FTP-BruteForce"
+        ]
+    },
+    {
+        "Label": "SSH-Bruteforce",
+        "Family": "Brute Force",
+        "Total Flows": 187589,
+        "Percentage": 0.984012220931461,
+        "Files": [
+            "Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv"
+        ],
+        "Raw Aliases": [
+            "SSH-Bruteforce"
+        ]
+    },
+    {
+        "Label": "Infiltration",
+        "Family": "Infiltration",
+        "Total Flows": 161970,
+        "Percentage": 0.8496258278698043,
+        "Files": [
+            "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+            "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv",
+            "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv"
+        ],
+        "Raw Aliases": [
+            "Infiltration",
+            "Infilteration"
+        ]
+    },
+    {
+        "Label": "PortScan",
+        "Family": "Reconnaissance",
+        "Total Flows": 158930,
+        "Percentage": 0.8336792790229549,
+        "Files": [
+            "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+        ],
+        "Raw Aliases": [
+            "PortScan"
+        ]
+    },
+    {
+        "Label": "DoS SlowHTTPTest",
+        "Family": "DoS",
+        "Total Flows": 145389,
+        "Percentage": 0.7626489441758535,
+        "Files": [
+            "Wednesday-workingHours.pcap_ISCX.csv",
+            "Friday-16-02-2018_TrafficForML_CICFlowMeter.csv"
+        ],
+        "Raw Aliases": [
+            "DoS attacks-SlowHTTPTest",
+            "DoS Slowhttptest"
+        ]
+    },
+    {
+        "Label": "DDoS",
+        "Family": "DDoS",
+        "Total Flows": 128027,
+        "Percentage": 0.6715752661893403,
+        "Files": [
+            "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv"
+        ],
+        "Raw Aliases": [
+            "DDoS"
+        ]
+    },
+    {
+        "Label": "DoS GoldenEye",
+        "Family": "DoS",
+        "Total Flows": 51801,
+        "Percentage": 0.27172604500514747,
+        "Files": [
+            "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+            "Wednesday-workingHours.pcap_ISCX.csv"
+        ],
+        "Raw Aliases": [
+            "DoS attacks-GoldenEye",
+            "DoS GoldenEye"
+        ]
+    },
+    {
+        "Label": "DoS Slowloris",
+        "Family": "DoS",
+        "Total Flows": 16786,
+        "Percentage": 0.08805222662605752,
+        "Files": [
+            "Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv",
+            "Wednesday-workingHours.pcap_ISCX.csv"
+        ],
+        "Raw Aliases": [
+            "DoS attacks-Slowloris",
+            "DoS slowloris"
+        ]
+    },
+    {
+        "Label": "FTP-Patator",
+        "Family": "Brute Force",
+        "Total Flows": 7938,
+        "Percentage": 0.04163937656127991,
+        "Files": [
+            "Tuesday-WorkingHours.pcap_ISCX.csv"
+        ],
+        "Raw Aliases": [
+            "FTP-Patator"
+        ]
+    },
+    {
+        "Label": "SSH-Patator",
+        "Family": "Brute Force",
+        "Total Flows": 5897,
+        "Percentage": 0.030933157417720795,
+        "Files": [
+            "Tuesday-WorkingHours.pcap_ISCX.csv"
+        ],
+        "Raw Aliases": [
+            "SSH-Patator"
+        ]
+    },
+    {
+        "Label": "DDOS attack-LOIC-UDP",
+        "Family": "DDoS",
+        "Total Flows": 1730,
+        "Percentage": 0.009074845231924193,
+        "Files": [
+            "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv"
+        ],
+        "Raw Aliases": [
+            "DDOS attack-LOIC-UDP"
+        ]
+    },
+    {
+        "Label": "Web Attack - Brute Force",
+        "Family": "Web Attack",
+        "Total Flows": 1507,
+        "Percentage": 0.00790508194480333,
+        "Files": [
+            "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv"
+        ],
+        "Raw Aliases": [
+            "Web Attack \ufffd Brute Force"
+        ]
+    },
+    {
+        "Label": "Web Attack - XSS",
+        "Family": "Web Attack",
+        "Total Flows": 652,
+        "Percentage": 0.0034201150816269214,
+        "Files": [
+            "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv"
+        ],
+        "Raw Aliases": [
+            "Web Attack \ufffd XSS"
+        ]
+    },
+    {
+        "Label": "Brute Force -Web",
+        "Family": "Web Attack",
+        "Total Flows": 611,
+        "Percentage": 0.003205046495205597,
+        "Files": [
+            "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+            "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv"
+        ],
+        "Raw Aliases": [
+            "Brute Force -Web"
+        ]
+    },
+    {
+        "Label": "Brute Force -XSS",
+        "Family": "Web Attack",
+        "Total Flows": 230,
+        "Percentage": 0.0012064823140708466,
+        "Files": [
+            "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+            "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv"
+        ],
+        "Raw Aliases": [
+            "Brute Force -XSS"
+        ]
+    },
+    {
+        "Label": "SQL Injection",
+        "Family": "Web Attack",
+        "Total Flows": 87,
+        "Percentage": 0.0004563650492354941,
+        "Files": [
+            "Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv",
+            "Friday-23-02-2018_TrafficForML_CICFlowMeter.csv"
+        ],
+        "Raw Aliases": [
+            "SQL Injection"
+        ]
+    },
+    {
+        "Label": "Web Attack - Sql Injection",
+        "Family": "Web Attack",
+        "Total Flows": 21,
+        "Percentage": 0.00011015708084994686,
+        "Files": [
+            "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv"
+        ],
+        "Raw Aliases": [
+            "Web Attack \ufffd Sql Injection"
+        ]
+    },
+    {
+        "Label": "Heartbleed",
+        "Family": "Exploit",
+        "Total Flows": 11,
+        "Percentage": 5.7701328064257884e-05,
+        "Files": [
+            "Wednesday-workingHours.pcap_ISCX.csv"
+        ],
+        "Raw Aliases": [
+            "Heartbleed"
+        ]
+    }
+]

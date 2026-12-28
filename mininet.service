@@ -1,0 +1,10 @@
+[Unit]
+Description=Mininet Background
+
+[Service]
+ExecStart=/usr/bin/python3 /home/mahanth-s/sdnproject/brain/mininet_bg.py
+User=root
+Restart=no
+
+[Install]
+WantedBy=multi-user.target

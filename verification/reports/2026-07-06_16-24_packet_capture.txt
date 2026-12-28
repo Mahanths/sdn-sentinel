@@ -1,0 +1,45 @@
+========================================================================
+  SDN SENTINEL — Phase 5A: Packet Capture Verification
+  Evidence ID: EVID-20260706-162410966689
+  Report: /home/mahanth-s/sdnproject/verification/reports/2026-07-06_16-24_packet_capture.txt
+========================================================================
+
+  ── Traffic Agent process alive ── ✅ PASS
+  Expected   : pgrep returns PID(s)
+  Observed   : PIDs: 17748,17749,17750
+  Conclusion : Agent is running and capturing
+  Next Stage : Flow Builder (flows can only exist if packets are captured)
+
+  ── Capture interface enx00e04c3a1890 exists and is receiving ── ✅ PASS
+  Expected   : Interface UP, rx_packets incrementing
+  Observed   : exists=True operstate=up rx_t1=300904 rx_t2=301662 incrementing=True
+  Conclusion : Interface is up and receiving packets. Scapy will capture live traffic.
+  Next Stage : Flow Builder
+
+  ── Agent stats: packets captured > 0 ── ✅ PASS
+  Expected   : packets_captured > 0, stats updated within 30s
+  Observed   : packets_captured=365454 ignored=367618 flows_exported=338 age=0.4s interface=enx00e04c3a1890
+  Conclusion : Agent has captured 365454 packets, ignored 367618 (non-monitored/IPv6). Exported 338 flows to API. Stats are recent. Monitored subnets: ['10.10.10.0/24'].
+  Next Stage : Flow Builder
+
+  ── Monitored subnet filter configured ── ✅ PASS
+  Expected   : Valid subnet(s) covering SDN hosts (10.10.10.0/24)
+  Observed   : subnets=['10.10.10.0/24']
+  Conclusion : Subnet filter active: ['10.10.10.0/24']. Only packets with BOTH src AND dst in these subnets will be processed. Traffic from SDN hosts to the Internet (e.g., 8.8.8.8) will be IGNORED because dst (8.8.8.8) is NOT in the monitored subnet.
+  Next Stage : Flow Builder
+
+  ── SDN_SENTINEL iptables chain exists (PolicyEnforcer alive) ── ✅ PASS
+  Expected   : Chain exists with 0+ rules
+  Observed   : Chain exists=True, rules=1
+  Conclusion : PolicyEnforcer initialized (agent ran). Current DROP rules: 0.
+  Next Stage : Flow Builder
+
+  ── Agent log: recent TELEMETRY PIPELINE entries ── ✅ PASS
+  Expected   : Recent pipeline send attempts in last 50 log lines
+  Observed   : pipeline_entries=True flow_finalized=True pipeline_failure=False log_age=10.4s
+  Conclusion : Pipeline is sending flows to API.
+  Next Stage : API server /batch_predict (if pipeline is sending)
+
+========================================================================
+  Overall: PASS=6 FAIL=0
+========================================================================

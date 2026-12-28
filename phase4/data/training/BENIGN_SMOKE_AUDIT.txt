@@ -1,0 +1,23 @@
+BENIGN ORGANIC SMOKE TEST - DIVERSITY & QUALITY AUDIT
+=====================================================
+
+1. DATA QUALITY (CONTRACT)
+  Rows                  : 50000
+  Columns               : 41
+  Exact Schema Match    : True
+  All Labels = 0        : True
+  NaN Count             : 0
+  Inf Count             : 0
+
+2. DIVERSITY
+  protocol_distribution: {'6.0': 43710, '17.0': 6249, '0.0': 19, '58.0': 19, '2.0': 3}
+  ttl_distribution: {'64.0': 16934, '55.0': 16211, '128.0': 6026, '240.0': 3027, '230.0': 2494, '239.0': 1156, '42.0': 1040, '242.0': 925, '116.0': 645, '53.0': 590, '255.0': 414, '81.0': 176, '115.0': 130, '52.0': 88, '111.0': 40, '1.0': 28, '105.0': 19, '98.0': 16, '104.0': 13, '49.0': 11, '47.0': 11, '48.0': 4, '101.0': 2}
+  top_tcp_windows: {'16384.0': 10745, '0.0': 6330, '1389.0': 3716, '16366.0': 3503, '1371.0': 3009, '1406.0': 2627, '145.0': 2436, '1377.0': 2153, '1383.0': 1426, '1394.0': 1271}
+  avg_unique_src_ips: 1.71688
+  max_unique_src_ips: 23.0
+  avg_unique_dst_ports: 2.449
+  max_unique_dst_ports: 35.0
+  mean_flow_duration: 78.4826825871992
+  mean_bytes: 17494849.38266
+  mean_pkt_len: 1466.05076
+  is_dominated_by_one_protocol: False

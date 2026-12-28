@@ -1,0 +1,18 @@
+{
+  "experiment_id": "LIVE-003-BASELINE",
+  "traffic_type": "external benign baseline phone 10.10.10.103",
+  "start_time": "2026-09-05T15:14:51.835460",
+  "interface": "enx00e04c3a1890",
+  "total_packets_observed": 8268,
+  "total_bytes_observed": 7539077,
+  "total_inference_windows": 8238,
+  "windows_classified_ATTACK": 0,
+  "windows_classified_BENIGN": 8238,
+  "min_if_score": -0.10521880555135665,
+  "max_if_score": 0.15951661891395352,
+  "min_xgb_prob": 1.6910025806282647e-05,
+  "max_xgb_prob": 0.6234631538391113,
+  "end_time": "2026-09-05T15:15:51.844361",
+  "median_latency_ms": 4.823207855224609,
+  "max_latency_ms": 69.03886795043945
+}

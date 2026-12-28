@@ -1,0 +1,17 @@
+{
+  "dataset": "DS-0026",
+  "required_actions": [
+    {
+      "feature": "Fwd Header Length",
+      "operation": "clean",
+      "rule": "drop_negative",
+      "reason": "Negative values detected in strictly positive feature"
+    },
+    {
+      "feature": "Bwd Header Length",
+      "operation": "clean",
+      "rule": "drop_negative",
+      "reason": "Negative values detected in strictly positive feature"
+    }
+  ]
+}

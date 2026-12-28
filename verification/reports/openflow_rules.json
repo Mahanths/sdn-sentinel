@@ -1,0 +1,74 @@
+{
+  "report_type": "openflow_rules",
+  "generated_at": "2026-07-06T09:39:49Z",
+  "summary": {
+    "pass": 3,
+    "fail": 2
+  },
+  "results": [
+    {
+      "check": "OVS dump-flows reachable",
+      "pass": true,
+      "observed": "rc=0",
+      "expected": "rc=0",
+      "error": null
+    },
+    {
+      "check": "Sentinel-cookie flows in OVS",
+      "pass": true,
+      "observed": 4,
+      "expected": ">0"
+    },
+    {
+      "check": "DROP rules exist in OVS",
+      "pass": false,
+      "observed": 0,
+      "expected": ">0 when hosts are blocked"
+    },
+    {
+      "check": "No NORMAL rule priority conflict (>= 50000)",
+      "pass": true,
+      "observed": 0,
+      "expected": "0",
+      "conflicts": []
+    },
+    {
+      "check": "ONOS sentinel flows exist",
+      "pass": false,
+      "observed": 0,
+      "expected": ">0 when hosts are blocked/rate-limited"
+    }
+  ],
+  "raw_evidence": {
+    "resolved_device_id": "of:0000000000000001",
+    "ovs_dump_rc": 0,
+    "ovs_dump_stderr": "",
+    "ovs_dump_lines": [
+      "cookie=0x100007a585b6f, duration=16.513s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40000,dl_type=0x8942 actions=CONTROLLER:65535,clear_actions",
+      "cookie=0x100009465555a, duration=16.513s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40000,dl_type=0x88cc actions=CONTROLLER:65535,clear_actions",
+      "cookie=0x10000021b41dc, duration=16.513s, table=0, n_packets=2, n_bytes=128, send_flow_rem priority=5,ip actions=CONTROLLER:65535,clear_actions",
+      "cookie=0x10000ea6f4b8e, duration=16.512s, table=0, n_packets=3, n_bytes=144, send_flow_rem priority=40000,arp actions=CONTROLLER:65535,clear_actions",
+      "cookie=0x4700001e6f626e, duration=16.512s, table=0, n_packets=66, n_bytes=20462, send_flow_rem priority=10,in_port=2,dl_src=24:6a:0e:dd:dd:d1,dl_dst=6e:8c:20:2a:6f:11 actions=output:1",
+      "cookie=0x470000d2147809, duration=16.512s, table=0, n_packets=319, n_bytes=216536, send_flow_rem priority=10,in_port=1,dl_src=6e:8c:20:2a:6f:11,dl_dst=ea:56:04:c1:31:3b actions=output:4",
+      "cookie=0x4700008b03f291, duration=16.512s, table=0, n_packets=66, n_bytes=9380, send_flow_rem priority=10,in_port=1,dl_src=6e:8c:20:2a:6f:11,dl_dst=24:6a:0e:dd:dd:d1 actions=output:2",
+      "cookie=0x47000072388f69, duration=16.512s, table=0, n_packets=132, n_bytes=56639, send_flow_rem priority=10,in_port=2,dl_src=ea:56:04:c1:31:3b,dl_dst=6e:8c:20:2a:6f:11 actions=output:1"
+    ],
+    "sentinel_flow_count": 4,
+    "sentinel_flows": [
+      "cookie=0x4700001e6f626e, duration=16.512s, table=0, n_packets=66, n_bytes=20462, send_flow_rem priority=10,in_port=2,dl_src=24:6a:0e:dd:dd:d1,dl_dst=6e:8c:20:2a:6f:11 actions=output:1",
+      "cookie=0x470000d2147809, duration=16.512s, table=0, n_packets=319, n_bytes=216536, send_flow_rem priority=10,in_port=1,dl_src=6e:8c:20:2a:6f:11,dl_dst=ea:56:04:c1:31:3b actions=output:4",
+      "cookie=0x4700008b03f291, duration=16.512s, table=0, n_packets=66, n_bytes=9380, send_flow_rem priority=10,in_port=1,dl_src=6e:8c:20:2a:6f:11,dl_dst=24:6a:0e:dd:dd:d1 actions=output:2",
+      "cookie=0x47000072388f69, duration=16.512s, table=0, n_packets=132, n_bytes=56639, send_flow_rem priority=10,in_port=2,dl_src=ea:56:04:c1:31:3b,dl_dst=6e:8c:20:2a:6f:11 actions=output:1"
+    ],
+    "drop_rules": [],
+    "meter_rules": [],
+    "normal_rules": [],
+    "backend_host_count": 16,
+    "blocked_hosts": [],
+    "blocked_hosts_detail": [],
+    "forwarding_priority_conflicts": [],
+    "onos_sentinel_flow_count": 0,
+    "onos_all_flow_count": 8,
+    "onos_sentinel_flows": []
+  }
+}

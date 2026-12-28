@@ -1,0 +1,17 @@
+====================================================================
+  SDN SENTINEL — Phase 5B: Bidirectional Block Completeness
+  Read-only. No side effects. Safe to run repeatedly.
+  Report File: /home/mahanth-s/sdnproject/verification/reports/2026-07-06_15-09_bidirectional_block.txt
+====================================================================
+
+  ── Verification Results ──
+  OVS dump-flows reachable                             ✅ PASS         rc=0
+  Backend /hosts reachable                             ✅ PASS         0 blocked host(s)
+  Bidirectional block audit                            ✅ PASS         No blocked hosts — nothing to audit
+
+  ── Per-Host Bidirectional Audit ──
+  (no blocked hosts to audit)
+
+====================================================================
+  Overall: PASS=3 FAIL=0
+====================================================================

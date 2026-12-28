@@ -1,0 +1,2 @@
+ cookie=0xae00000ce8c41b, duration=10.922s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=22000,dl_src=ea:56:04:c1:31:3b actions=meter:4,NORMAL
+ cookie=0xae0000f8437854, duration=10.913s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=22000,dl_dst=ea:56:04:c1:31:3b actions=meter:5,NORMAL

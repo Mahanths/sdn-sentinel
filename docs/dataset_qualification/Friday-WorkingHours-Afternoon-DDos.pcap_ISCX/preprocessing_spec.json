@@ -1,0 +1,11 @@
+{
+  "dataset": "DS-0004",
+  "required_actions": [
+    {
+      "feature": "Flow IAT Min",
+      "operation": "clean",
+      "rule": "drop_negative",
+      "reason": "Negative values detected in strictly positive feature"
+    }
+  ]
+}

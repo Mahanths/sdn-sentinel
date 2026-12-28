@@ -1,0 +1,14 @@
+[Unit]
+Description=SDN Sentinel Network Topology and Controller Service
+After=docker.service openvswitch-switch.service
+Requires=docker.service openvswitch-switch.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+WorkingDirectory=/home/mahanth-s/sdnproject
+ExecStart=/home/mahanth-s/sdnproject/scripts/start_sdn.sh
+ExecStop=/home/mahanth-s/sdnproject/scripts/stop_sdn.sh
+
+[Install]
+WantedBy=multi-user.target

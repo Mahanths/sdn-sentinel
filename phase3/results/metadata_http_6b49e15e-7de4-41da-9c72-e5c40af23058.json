@@ -1,0 +1,20 @@
+{
+  "experiment_id": "6b49e15e-7de4-41da-9c72-e5c40af23058",
+  "experiment_type": "http",
+  "start_time": "2026-08-15T18:16:22.063030+00:00",
+  "end_time": "2026-08-15T18:17:24.286519+00:00",
+  "duration": 60,
+  "git_commit": "abf5c16ccca3402f54f7396b045df388c357d615",
+  "telemetry_service_build_version": "1.0-SNAPSHOT",
+  "volumetric_component_version": "1.0.0",
+  "capture_interface": "mirror0",
+  "target_ip": "10.0.0.2",
+  "target_port": "80/53/all",
+  "traffic_generator": "curl/bash",
+  "generator_command": "sudo -n ip netns exec h1 timeout 60 bash -c 'while true; do curl -s http://10.0.0.2 > /dev/null; sleep 0.1; done'",
+  "observation_mode": "LIVE_CAPTURE",
+  "enforcement_enabled": false,
+  "queue_capacity": 4096,
+  "source_ip_capacity": 1000,
+  "destination_port_capacity": 100
+}

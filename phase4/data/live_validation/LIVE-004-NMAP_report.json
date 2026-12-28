@@ -1,0 +1,18 @@
+{
+  "experiment_id": "LIVE-004-NMAP",
+  "traffic_type": "controlled Nmap port-scan validation Ubuntu 10.10.10.1 to phone 10.10.10.103",
+  "start_time": "2026-09-05T15:39:01.375469",
+  "interface": "enx00e04c3a1890",
+  "total_packets_observed": 2167,
+  "total_bytes_observed": 1994252,
+  "total_inference_windows": 2125,
+  "windows_classified_ATTACK": 164,
+  "windows_classified_BENIGN": 1961,
+  "min_if_score": -0.15281686416508355,
+  "max_if_score": 0.1556178836010964,
+  "min_xgb_prob": 2.5200581148965284e-05,
+  "max_xgb_prob": 0.9999752044677734,
+  "end_time": "2026-09-05T15:40:01.384582",
+  "median_latency_ms": 5.37419319152832,
+  "max_latency_ms": 65.01007080078125
+}

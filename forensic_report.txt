@@ -1,0 +1,34 @@
+FORENSIC RECOVERY REPORT - api_server.py
+======================================
+[*] Searching working directories...
+Found: /home/mahanth-s/.gemini/antigravity-ide.working_backup/brain/25ebd12f-c4f1-44bc-bf2b-d932572f4b84/scratch/update_api_server.py
+Size: 9255 bytes | Modified: 2026-07-06 09:25:38.001056840 +0530
+2a0f6c06986bb28f8967e0bd93b60388290772dc97e91f6ba3f1cd3e4d52e443  /home/mahanth-s/.gemini/antigravity-ide.working_backup/brain/25ebd12f-c4f1-44bc-bf2b-d932572f4b84/scratch/update_api_server.py
+---
+Found: /home/mahanth-s/.gemini/antigravity-backup/brain/25ebd12f-c4f1-44bc-bf2b-d932572f4b84/scratch/update_api_server.py
+Size: 9255 bytes | Modified: 2026-07-06 09:23:53.382092348 +0530
+2a0f6c06986bb28f8967e0bd93b60388290772dc97e91f6ba3f1cd3e4d52e443  /home/mahanth-s/.gemini/antigravity-backup/brain/25ebd12f-c4f1-44bc-bf2b-d932572f4b84/scratch/update_api_server.py
+---
+Found: /home/mahanth-s/.gemini/antigravity-ide/brain/25ebd12f-c4f1-44bc-bf2b-d932572f4b84/scratch/update_api_server.py
+Size: 9255 bytes | Modified: 2026-07-06 09:25:38.001056840 +0530
+2a0f6c06986bb28f8967e0bd93b60388290772dc97e91f6ba3f1cd3e4d52e443  /home/mahanth-s/.gemini/antigravity-ide/brain/25ebd12f-c4f1-44bc-bf2b-d932572f4b84/scratch/update_api_server.py
+---
+Found: /home/mahanth-s/.gemini/antigravity/brain/25ebd12f-c4f1-44bc-bf2b-d932572f4b84/scratch/update_api_server.py
+Size: 9255 bytes | Modified: 2026-05-12 00:51:02.123703196 +0530
+2a0f6c06986bb28f8967e0bd93b60388290772dc97e91f6ba3f1cd3e4d52e443  /home/mahanth-s/.gemini/antigravity/brain/25ebd12f-c4f1-44bc-bf2b-d932572f4b84/scratch/update_api_server.py
+---
+Found: /home/mahanth-s/.gemini/antigravity-ide.backup/brain/25ebd12f-c4f1-44bc-bf2b-d932572f4b84/scratch/update_api_server.py
+Size: 9255 bytes | Modified: 2026-07-06 09:25:38.001056840 +0530
+2a0f6c06986bb28f8967e0bd93b60388290772dc97e91f6ba3f1cd3e4d52e443  /home/mahanth-s/.gemini/antigravity-ide.backup/brain/25ebd12f-c4f1-44bc-bf2b-d932572f4b84/scratch/update_api_server.py
+---
+[*] Searching VS Code History...
+No matches found in VS Code history.
+---
+[*] Git Forensic Analysis...
+Running git log --all...
+No matches in git log.
+Running git fsck...
+---
+[*] Searching temporary files in repo...
+---
+Scan complete.

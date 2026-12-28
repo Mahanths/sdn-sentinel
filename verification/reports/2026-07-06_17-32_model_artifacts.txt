@@ -1,0 +1,36 @@
+========================================================================
+  SDN SENTINEL — Phase 5C: Model Artifact Verification
+========================================================================
+
+  ── Artifact Files Present ── ✅ PASS
+  artifacts                          : {'isolation_forest_v2.pkl': {'exists': True, 'size_kb': 2020, 'modified': '2026-04-28T20:21:55.553032', 'sha256': '63d60d4baadcfb56...'}, 'xgboost_model_v2.pkl': {'exists': True, 'size_kb': 7918, 'modified': '2026-04-28T20:21:55.584938', 'sha256': 'b4fe8673170ed75e...'}, 'scaler_v2.pkl': {'exists': True, 'size_kb': 2, 'modified': '2026-04-28T20:21:55.562747', 'sha256': 'd76a4e5e0b2e39f8...'}, 'label_encoder_v2.pkl': {'exists': True, 'size_kb': 0, 'modified': '2026-04-28T20:21:55.562212', 'sha256': '5780d88326ced669...'}, 'feature_list_v2.json': {'exists': True, 'size_kb': 0, 'modified': '2026-04-28T20:21:55.543916', 'sha256': 'a663f3d7126f1a1d...'}}
+
+  ── Scaler Feature Dimension ── ✅ PASS
+  scaler_n_features                  : 40
+  expected_n_features                : 40
+  has_feature_names                  : True
+  feature_names_sample               : ['Flow Duration', 'Tot Fwd Pkts', 'Tot Bwd Pkts', 'TotLen Fwd Pkts', 'TotLen Bwd Pkts']
+  conclusion                         : Scaler was fitted on 40 features. ✅ Matches runtime expectation of 40.
+
+  ── Isolation Forest Feature Dimension ── ✅ PASS
+  iso_n_features                     : 40
+  expected                           : 40
+  has_feature_names                  : True
+  conclusion                         : Isolation Forest fitted on 40 features. ✅ Match.
+
+  ── XGBoost Feature Dimension (should be 41 = 40 + IF score) ── ✅ PASS
+  xgb_n_features                     : 41
+  expected                           : 41
+  classes                            : [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)]
+  conclusion                         : XGBoost expects 41 features. ✅ Correct (40 raw + 1 IF score). Classes: [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5)]
+
+  ── Label Encoder Classes ── ✅ PASS
+  classes                            : ['Benign', 'DoS/DDoS', 'Infiltration', 'Other', 'Probe', 'Web Attack']
+  n_classes                          : 6
+  conclusion                         : Encoder supports 6 classes: ['Benign', 'DoS/DDoS', 'Infiltration', 'Other', 'Probe', 'Web Attack']. Benign present.
+
+  ── Training Metrics (metrics_v2.json) ── ✅ PASS
+  metrics                            : {'accuracy': 0.8549047250209293, 'precision': 0.9883311070727517, 'recall': 0.8549047250209293, 'f1_score': 0.9094686148685635, 'latency_per_sample_ms': 0.005712124541685203, 'test_samples': 990239, 'class_report': {'Benign': {'precision': 0.9979310563749793, 'recall': 0.789536587816077, 'f1-score': 0.8815858386992744, 'support': 676892.0}, 'DoS/DDoS': {'precision': 0.9993626295594444, 'recall': 0.9998416509387531, 'f1-score': 0.9996020828608959, 'support': 233661.0}, 'Infiltration': {'precision': 0.061657733157967784, 'recall': 0.9109461966604824, 'f1-score': 0.11549794483236765, 'support': 10241.0}, 'Other': {'precision': 0.9966589224471734, 'recall': 0.9944146411462128, 'f1-score': 0.9955355169517748, 'support': 45297.0}, 'Probe': {'precision': 0.9942367926498226, 'recall': 0.9994122832794593, 'f1-score': 0.9968178202068417, 'support': 23821.0}, 'Web Attack': {'precision': 0.6714876033057852, 'recall': 0.9938837920489296, 'f1-score': 0.8014796547472256, 'support': 327.0}, 'accuracy': 0.8549047250209293, 'macro avg': {'precision': 0.786889122915862, 'recall': 0.9480058586483192, 'f1-score': 0.7984198097163966, 'support': 990239.0}, 'weighted avg': {'precision': 0.9883311070727517, 'recall': 0.8549047250209293, 'f1-score': 0.9094686148685635, 'support': 990239.0}}}
+  conclusion                         : {'accuracy': 0.8549047250209293, 'precision': 0.9883311070727517, 'recall': 0.8549047250209293, 'f1_score': 0.9094686148685635, 'latency_per_sample_ms': 0.005712124541685203, 'test_samples': 990239, 'class_report': {'Benign': {'precision': 0.9979310563749793, 'recall': 0.789536587816077, 'f1-score': 0.8815858386992744, 'support': 676892.0}, 'DoS/DDoS': {'precision': 0.9993626295594444, 'recall': 0.9998416509387531, 'f1-score': 0.9996020828608959, 'support': 233661.0}, 'Infiltration': {'precision': 0.061657733157967784, 'recall': 0.9109461966604824, 'f1-score': 0.11549794483236765, 'support': 10241.0}, 'Other': {'precision': 0.9966589224471734, 'recall': 0.9944146411462128, 'f1-score': 0.9955355169517748, 'support': 45297.0}, 'Probe': {'precision': 0.9942367926498226, 'recall': 0.9994122832794593, 'f1-score': 0.9968178202068417, 'support': 23821.0}, 'Web Attack': {'precision': 0.6714876033057852, 'recall': 0.9938837920489296, 'f1-score': 0.8014796547472256, 'support': 327.0}, 'accuracy': 0.8549047250209293, 'macro avg': {'precision': 0.786889122915862, 'recall': 0.9480058586483192, 'f1-score': 0.7984198097163966, 'support': 990239.0}, 'weighted avg': {'precision': 0.9883311070727517, 'recall': 0.8549047250209293, 'f1-score': 0.9094686148685635, 'support': 990239.0}}}
+
+========================================================================

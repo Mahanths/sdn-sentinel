@@ -1,0 +1,371 @@
+
+======================================================================
+  1. ACTIVE RUNTIME MODEL PATH TRACE
+======================================================================
+
+V3 dir exists: True
+V2 dir exists: True
+MODEL_DIR_V2 definition: MODEL_DIR_V2 = BASE_DIR / "models_v2"
+
+Engine loading code (api_server.py ~line 4855-4864):
+  1. Checks if ml_training_v2/ exists
+  2. Imports SentinelInferenceEngine from brain.inference_engine
+  3. Creates SentinelInferenceEngine(base_dir='ml_training_v2')
+  4. Calls load_models()
+  5. Sets self.use_v2 = True
+
+CONCLUSION: Active runtime engine = SentinelInferenceEngine (V3 pipeline)
+  Models from: ml_training_v2/models/
+  Preprocessor from: ml_training_v2/preprocessor/
+  Feature list: feature_list_v3.json (40 features)
+
+V2InferenceEngine (v2_pipeline/inference_v2.py):
+  Status: IMPORTED but NOT USED at runtime
+  Models: models_v2/ (separate artifacts)
+  Classification: 5-class multiclass
+  VERDICT: LEGACY — still importable but not the active engine
+
+======================================================================
+  2. MODEL INPUT DIMENSION VALIDATION
+======================================================================
+
+=== V3 PIPELINE (ACTIVE) ===
+Preprocessor feature count: 40
+Preprocessor version: v3
+IF input dimension: 40
+IF n_estimators: 100
+IF contamination: 0.1
+XGBoost input dimension: 41
+XGBoost classes: [0, 1]
+XGBoost objective: binary:logistic
+XGBoost n_estimators: None
+XGBoost max_depth: None
+
+40→41 AUGMENTATION VERIFIED:
+  IF expects 40 features (40)
+  XGBoost expects 41 features (41 = 40 + IF score)
+  MATCH: YES
+
+IF Score Scaler: MinMaxScaler
+  data_min_: [0.37685742]
+  data_max_: [0.70257311]
+  scale_: [3.07016223]
+
+IF score normalization in training (phase8_training.py):
+  score_scaler = MinMaxScaler()
+  norm_train_scores = score_scaler.fit_transform(raw_train_scores)
+  norm_test_scores = score_scaler.transform(raw_test_scores)
+
+IF score normalization in inference (inference_engine.py):
+  raw_score = -self.iso_forest.score_samples(X)
+  norm_score = self.score_scaler.transform(raw_score.reshape(-1, 1))
+  SAME SCALER OBJECT: YES (loaded from same iso_score_scaler.pkl)
+  SAME NORMALIZATION: YES (MinMaxScaler transform)
+
+=== V2 PIPELINE (LEGACY) ===
+Feature count: 40
+Scaler type: StandardScaler
+Scaler input dimension: 40
+IF input dimension: 40
+XGBoost input dimension: 41
+XGBoost classes: [0, 1, 2, 3, 4]
+XGBoost objective: multi:softprob
+Label encoder classes: ['Benign', 'DoS/DDoS', 'Infiltration', 'Probe', 'Web Attack']
+
+======================================================================
+  3. LABEL MAPPING VALIDATION
+======================================================================
+
+V3 (active) label encoder: {'BENIGN': 0, 'ATTACK': 1}
+V3 encoding: BENIGN=0, ATTACK=1 (binary)
+V3 XGBoost classes: [0, 1]
+V3 consistent: YES
+
+V2 (legacy) label encoder classes: ['Benign', 'DoS/DDoS', 'Infiltration', 'Probe', 'Web Attack']
+V2 encoding: 5-class multiclass
+V2 XGBoost classes: [0, 1, 2, 3, 4]
+
+Training label mapping (phase8_training.py line 121):
+  y = label.upper().apply(lambda x: 0 if x == 'BENIGN' else 1)
+  All non-BENIGN labels → ATTACK (1)
+  This includes: DoS/DDoS, Infiltration, Web Attack, etc.
+
+======================================================================
+  4. COMPLETE 40-FEATURE CONTRACT VERIFICATION
+======================================================================
+
+Python FeatureExtractor.FEATURE_SCHEMA vs V3 preprocessor feature_order:
+  Python schema count: 40
+  V3 preprocessor count: 40
+   0: ✅ Python='Fwd Packet Length Mean' | V3='Fwd Packet Length Mean'
+   1: ✅ Python='Bwd IAT Std' | V3='Bwd IAT Std'
+   2: ✅ Python='Flow Bytes/s' | V3='Flow Bytes/s'
+   3: ✅ Python='Pkt Len Min' | V3='Pkt Len Min'
+   4: ✅ Python='Pkt Len Var' | V3='Pkt Len Var'
+   5: ✅ Python='Fwd Seg Size Avg' | V3='Fwd Seg Size Avg'
+   6: ✅ Python='Fwd IAT Total' | V3='Fwd IAT Total'
+   7: ✅ Python='Fwd Seg Size Min' | V3='Fwd Seg Size Min'
+   8: ✅ Python='Fwd IAT Mean' | V3='Fwd IAT Mean'
+   9: ✅ Python='Fwd Packet Length Max' | V3='Fwd Packet Length Max'
+  10: ✅ Python='Fwd Packet Length Std' | V3='Fwd Packet Length Std'
+  11: ✅ Python='Subflow Fwd Packets' | V3='Subflow Fwd Packets'
+  12: ✅ Python='Pkt Len Max' | V3='Pkt Len Max'
+  13: ✅ Python='Fwd IAT Min' | V3='Fwd IAT Min'
+  14: ✅ Python='Pkt Size Avg' | V3='Pkt Size Avg'
+  15: ✅ Python='Subflow Bwd Bytes' | V3='Subflow Bwd Bytes'
+  16: ✅ Python='Fwd IAT Max' | V3='Fwd IAT Max'
+  17: ✅ Python='Flow Pkts/s' | V3='Flow Pkts/s'
+  18: ✅ Python='Bwd IAT Max' | V3='Bwd IAT Max'
+  19: ✅ Python='Packet Length Mean' | V3='Packet Length Mean'
+  20: ✅ Python='Flow IAT Std' | V3='Flow IAT Std'
+  21: ✅ Python='Bwd IAT Tot' | V3='Bwd IAT Tot'
+  22: ✅ Python='Flow IAT Mean' | V3='Flow IAT Mean'
+  23: ✅ Python='Bwd Pkts/s' | V3='Bwd Pkts/s'
+  24: ✅ Python='Init Bwd Win Byts' | V3='Init Bwd Win Byts'
+  25: ✅ Python='Bwd Packet Length Mean' | V3='Bwd Packet Length Mean'
+  26: ✅ Python='Fwd Packets/s' | V3='Fwd Packets/s'
+  27: ✅ Python='Bwd IAT Min' | V3='Bwd IAT Min'
+  28: ✅ Python='Init Fwd Win Byts' | V3='Init Fwd Win Byts'
+  29: ✅ Python='Packet Length Std' | V3='Packet Length Std'
+  30: ✅ Python='Bwd Packet Length Std' | V3='Bwd Packet Length Std'
+  31: ✅ Python='Subflow Fwd Bytes' | V3='Subflow Fwd Bytes'
+  32: ✅ Python='Fwd IAT Std' | V3='Fwd IAT Std'
+  33: ✅ Python='Fwd Header Len' | V3='Fwd Header Len'
+  34: ✅ Python='Bwd IAT Mean' | V3='Bwd IAT Mean'
+  35: ✅ Python='TotLen Bwd Pkts' | V3='TotLen Bwd Pkts'
+  36: ✅ Python='Bwd Seg Size Avg' | V3='Bwd Seg Size Avg'
+  37: ✅ Python='Fwd Packet Length Min' | V3='Fwd Packet Length Min'
+  38: ✅ Python='Bwd Pkt Len Max' | V3='Bwd Pkt Len Max'
+  39: ✅ Python='Bwd Packet Length Min' | V3='Bwd Packet Length Min'
+
+  EXACT ORDER MATCH: YES
+
+V2 feature_list_v2.json (DIFFERENT features and ordering):
+  V2 count: 40
+
+V2→V3 mapping for each V3 feature:
+   0: V3='Fwd Packet Length Mean' ← V2='Fwd Pkt Len Mean' ✅
+   1: V3='Bwd IAT Std' ← V2='Bwd IAT Std' ✅
+   2: V3='Flow Bytes/s' ← V2='Flow Byts/s' ✅
+   3: V3='Pkt Len Min' ← V2='Pkt Len Min' ✅
+   4: V3='Pkt Len Var' ← V2='None' ❌ NOT IN V2
+   5: V3='Fwd Seg Size Avg' ← V2='None' ❌ NOT IN V2
+   6: V3='Fwd IAT Total' ← V2='Fwd IAT Tot' ✅
+   7: V3='Fwd Seg Size Min' ← V2='None' ❌ NOT IN V2
+   8: V3='Fwd IAT Mean' ← V2='Fwd IAT Mean' ✅
+   9: V3='Fwd Packet Length Max' ← V2='Fwd Pkt Len Max' ✅
+  10: V3='Fwd Packet Length Std' ← V2='Fwd Pkt Len Std' ✅
+  11: V3='Subflow Fwd Packets' ← V2='None' ❌ NOT IN V2
+  12: V3='Pkt Len Max' ← V2='Pkt Len Max' ✅
+  13: V3='Fwd IAT Min' ← V2='Fwd IAT Min' ✅
+  14: V3='Pkt Size Avg' ← V2='None' ❌ NOT IN V2
+  15: V3='Subflow Bwd Bytes' ← V2='None' ❌ NOT IN V2
+  16: V3='Fwd IAT Max' ← V2='Fwd IAT Max' ✅
+  17: V3='Flow Pkts/s' ← V2='Flow Pkts/s' ✅
+  18: V3='Bwd IAT Max' ← V2='Bwd IAT Max' ✅
+  19: V3='Packet Length Mean' ← V2='Pkt Len Mean' ✅
+  20: V3='Flow IAT Std' ← V2='Flow IAT Std' ✅
+  21: V3='Bwd IAT Tot' ← V2='Bwd IAT Tot' ✅
+  22: V3='Flow IAT Mean' ← V2='Flow IAT Mean' ✅
+  23: V3='Bwd Pkts/s' ← V2='Bwd Pkts/s' ✅
+  24: V3='Init Bwd Win Byts' ← V2='None' ❌ NOT IN V2
+  25: V3='Bwd Packet Length Mean' ← V2='Bwd Pkt Len Mean' ✅
+  26: V3='Fwd Packets/s' ← V2='Fwd Pkts/s' ✅
+  27: V3='Bwd IAT Min' ← V2='Bwd IAT Min' ✅
+  28: V3='Init Fwd Win Byts' ← V2='None' ❌ NOT IN V2
+  29: V3='Packet Length Std' ← V2='None' ❌ NOT IN V2
+  30: V3='Bwd Packet Length Std' ← V2='Bwd Pkt Len Std' ✅
+  31: V3='Subflow Fwd Bytes' ← V2='None' ❌ NOT IN V2
+  32: V3='Fwd IAT Std' ← V2='Fwd IAT Std' ✅
+  33: V3='Fwd Header Len' ← V2='Fwd Header Len' ✅
+  34: V3='Bwd IAT Mean' ← V2='Bwd IAT Mean' ✅
+  35: V3='TotLen Bwd Pkts' ← V2='TotLen Bwd Pkts' ✅
+  36: V3='Bwd Seg Size Avg' ← V2='None' ❌ NOT IN V2
+  37: V3='Fwd Packet Length Min' ← V2='Fwd Pkt Len Min' ✅
+  38: V3='Bwd Pkt Len Max' ← V2='Bwd Pkt Len Max' ✅
+  39: V3='Bwd Packet Length Min' ← V2='Bwd Pkt Len Min' ✅
+
+======================================================================
+  5. CICIDS RAW COLUMN → V3 FEATURE MAPPING
+======================================================================
+
+CICIDS2018 new format columns: 84
+V3 features: 40
+
+Mapping chain for each V3 feature:
+  # | V3 Feature                     | CICIDS Column                       | Status
+----+--------------------------------+-------------------------------------+-----------
+  0 | Fwd Packet Length Mean         | Fwd Pkt Len Mean                    | ✅ MAPPED
+  1 | Bwd IAT Std                    | Bwd IAT Std                         | ✅ MAPPED
+  2 | Flow Bytes/s                   | Flow Byts/s                         | ✅ MAPPED
+  3 | Pkt Len Min                    | Pkt Len Min                         | ✅ MAPPED
+  4 | Pkt Len Var                    | Pkt Len Var                         | ✅ MAPPED
+  5 | Fwd Seg Size Avg               | Fwd Seg Size Avg                    | ✅ MAPPED
+  6 | Fwd IAT Total                  | Fwd IAT Tot                         | ✅ MAPPED
+  7 | Fwd Seg Size Min               | Fwd Seg Size Min                    | ✅ MAPPED
+  8 | Fwd IAT Mean                   | Fwd IAT Mean                        | ✅ MAPPED
+  9 | Fwd Packet Length Max          | Fwd Pkt Len Max                     | ✅ MAPPED
+ 10 | Fwd Packet Length Std          | Fwd Pkt Len Std                     | ✅ MAPPED
+ 11 | Subflow Fwd Packets            | Subflow Fwd Pkts                    | ✅ MAPPED
+ 12 | Pkt Len Max                    | Pkt Len Max                         | ✅ MAPPED
+ 13 | Fwd IAT Min                    | Fwd IAT Min                         | ✅ MAPPED
+ 14 | Pkt Size Avg                   | Pkt Size Avg                        | ✅ MAPPED
+ 15 | Subflow Bwd Bytes              | Subflow Bwd Byts                    | ✅ MAPPED
+ 16 | Fwd IAT Max                    | Fwd IAT Max                         | ✅ MAPPED
+ 17 | Flow Pkts/s                    | Flow Pkts/s                         | ✅ MAPPED
+ 18 | Bwd IAT Max                    | Bwd IAT Max                         | ✅ MAPPED
+ 19 | Packet Length Mean             | Pkt Len Mean                        | ✅ MAPPED
+ 20 | Flow IAT Std                   | Flow IAT Std                        | ✅ MAPPED
+ 21 | Bwd IAT Tot                    | Bwd IAT Tot                         | ✅ MAPPED
+ 22 | Flow IAT Mean                  | Flow IAT Mean                       | ✅ MAPPED
+ 23 | Bwd Pkts/s                     | Bwd Pkts/s                          | ✅ MAPPED
+ 24 | Init Bwd Win Byts              | Init Bwd Win Byts                   | ✅ MAPPED
+ 25 | Bwd Packet Length Mean         | Bwd Pkt Len Mean                    | ✅ MAPPED
+ 26 | Fwd Packets/s                  | Fwd Pkts/s                          | ✅ MAPPED
+ 27 | Bwd IAT Min                    | Bwd IAT Min                         | ✅ MAPPED
+ 28 | Init Fwd Win Byts              | Init Fwd Win Byts                   | ✅ MAPPED
+ 29 | Packet Length Std              | Pkt Len Std                         | ✅ MAPPED
+ 30 | Bwd Packet Length Std          | Bwd Pkt Len Std                     | ✅ MAPPED
+ 31 | Subflow Fwd Bytes              | Subflow Fwd Byts                    | ✅ MAPPED
+ 32 | Fwd IAT Std                    | Fwd IAT Std                         | ✅ MAPPED
+ 33 | Fwd Header Len                 | Fwd Header Len                      | ✅ MAPPED
+ 34 | Bwd IAT Mean                   | Bwd IAT Mean                        | ✅ MAPPED
+ 35 | TotLen Bwd Pkts                | TotLen Bwd Pkts                     | ✅ MAPPED
+ 36 | Bwd Seg Size Avg               | Bwd Seg Size Avg                    | ✅ MAPPED
+ 37 | Fwd Packet Length Min          | Fwd Pkt Len Min                     | ✅ MAPPED
+ 38 | Bwd Pkt Len Max                | Bwd Pkt Len Max                     | ✅ MAPPED
+ 39 | Bwd Packet Length Min          | Bwd Pkt Len Min                     | ✅ MAPPED
+
+======================================================================
+  6. MODEL PERFORMANCE (FROM TRAINING METADATA)
+======================================================================
+
+Training timestamp: 2026-07-22T17:50:40.013567Z
+Training samples: 762549
+Test samples: 190638
+Preprocessing version: v3
+
+Confusion Matrix:
+  TN:  157,495  FP:     95
+  FN:    1,668  TP: 31,380
+
+Precision: 0.996982
+Recall:    0.949528
+F1:        0.972676
+ROC-AUC:   0.991590
+PR-AUC:    0.983585
+FPR:       0.000603 (95 / 157590)
+FNR:       0.050472 (1668 / 33048)
+
+Top-10 Feature Importance:
+  0.3369  Fwd Packet Length Max
+  0.0953  Fwd Seg Size Min
+  0.0900  Init Bwd Win Byts
+  0.0744  Bwd Packet Length Std
+  0.0574  TotLen Bwd Pkts
+  0.0502  Fwd Packet Length Std
+  0.0483  Pkt Len Var
+  0.0390  Fwd Packets/s
+  0.0322  Init Fwd Win Byts
+  0.0208  Fwd Header Len
+
+=== V2 PIPELINE METRICS (LEGACY) ===
+Overall Accuracy: 0.8549
+Per-class performance:
+  Benign         : P=0.9979 R=0.7895 F1=0.8816 Support=676,892
+  DoS/DDoS       : P=0.9994 R=0.9998 F1=0.9996 Support=233,661
+  Infiltration   : P=0.0617 R=0.9109 F1=0.1155 Support=10,241
+  Other          : P=0.9967 R=0.9944 F1=0.9955 Support=45,297
+  Probe          : P=0.9942 R=0.9994 F1=0.9968 Support=23,821
+  Web Attack     : P=0.6715 R=0.9939 F1=0.8015 Support=327
+  macro avg      : P=0.7869 R=0.9480 F1=0.7984 Support=990,239
+  weighted avg   : P=0.9883 R=0.8549 F1=0.9095 Support=990,239
+
+======================================================================
+  7. PREPROCESSING PIPELINE VALIDATION
+======================================================================
+
+V3 Preprocessing (SDNPreprocessor):
+  Version: v3
+  NaN policy: impute_fitted_median
+  Inf policy: replace_nan_then_impute_fitted_median
+  log1p negative: clip_to_zero_for_non_negative_features
+  Checksum: d46168c1325ca867...
+
+  Scaling distribution:
+    RobustScaler: 14 features
+    StandardScaler: 4 features
+    log1p + RobustScaler: 22 features
+
+  Robust Scaler fitted: True
+  Standard Scaler fitted: True
+
+V2 Preprocessing:
+  Scaler: StandardScaler (single scaler for all 40 features)
+  V2 uses simple MinMaxScaler — DIFFERENT from V3's mixed RobustScaler+StandardScaler+log1p
+
+======================================================================
+  8. IF SCORE NORMALIZATION: TRAINING vs INFERENCE
+======================================================================
+
+Training (phase8_training.py):
+  1. raw_scores = -iso_forest.score_samples(X_train)
+  2. score_scaler = MinMaxScaler()
+  3. score_scaler.fit_transform(raw_train_scores)
+  4. X_train = hstack([X_train_base, norm_train_scores])
+  5. XGBoost.fit(X_train, y_train)  # 41 features
+
+Inference (inference_engine.py):
+  1. raw_score = -self.iso_forest.score_samples(X)
+  2. norm_score = self.score_scaler.transform(raw_score)
+  3. X_aug = hstack([X, [[norm_score]]])
+  4. XGBoost.predict_proba(X_aug)  # 41 features
+
+SAME SCALER OBJECT: YES (iso_score_scaler.pkl)
+SAME raw_score COMPUTATION: YES (-score_samples)
+SAME AUGMENTATION: YES (hstack at position 41)
+PARITY: ✅ VERIFIED
+
+======================================================================
+  9. FLOW/ROW SEMANTICS
+======================================================================
+
+CICIDS2018 CSV row = one bidirectional flow record
+  Identified by: 5-tuple (src_ip, dst_ip, src_port, dst_port, protocol)
+  Direction: Forward = first packet direction, Backward = reverse
+  Duration: From first to last packet in the flow
+  Aggregation: Per-flow statistics (mean, std, min, max, total)
+
+Java FlowAssembler row = one bidirectional flow
+  Flow key: 5-tuple + MAC
+  Forward: determined by first-packet source
+  Duration: From flow start to idle timeout
+  Observation: matched to CICIDS semantics by Phase 4A verification
+
+Python FeatureExtractor row = one bidirectional flow
+  Same semantics as Java (verified in Phase 4A/4B)
+  FEATURE_SCHEMA matches V3 preprocessor feature_order exactly
+
+CONCLUSION: 1 row = 1 bidirectional flow across all representations
+
+======================================================================
+  10. V2 LEGACY REFERENCES AUDIT
+======================================================================
+
+Files still referencing V2 pipeline: 16
+  /home/mahanth-s/sdnproject/brain/inference_engine.py:38:        This allows drop-in replacement for V2InferenceEngine.
+  /home/mahanth-s/sdnproject/brain/inference_engine.py:84:        Builds the 1-row DataFrame strictly using feature_list_v
+  /home/mahanth-s/sdnproject/brain/api_server.py:1030:    from v2_pipeline.inference_v2 import V2InferenceEngine
+  /home/mahanth-s/sdnproject/brain/api_server.py:1033:    logger.error("❌ Failed to import v2_pipeline. Check structure.")
+  /home/mahanth-s/sdnproject/brain/api_server.py:1054:MODEL_DIR_V2 = BASE_DIR / "models_v2"
+  /home/mahanth-s/sdnproject/v2_pipeline/inference_v2.py:13:class V2InferenceEngine:
+  /home/mahanth-s/sdnproject/v2_pipeline/inference_v2.py:19:    def __init__(self, models_dir: str = "models_v2"):
+  /home/mahanth-s/sdnproject/v2_pipeline/inference_v2.py:30:        with open(self.models_dir / "feature_list_v2.json", "r
+  /home/mahanth-s/sdnproject/v2_pipeline/inference_v2.py:34:        self.scaler = joblib.load(self.models_dir / "scaler_v2
+  /home/mahanth-s/sdnproject/v2_pipeline/inference_v2.py:40:        self.xgb_classifier = joblib.load(self.models_dir / "x
+  /home/mahanth-s/sdnproject/v2_pipeline/anomaly_model_v2.py:26:    def train(self, X_train_scaled: np.ndarray, y_train: p
+  /home/mahanth-s/sdnproject/v2_pipeline/split_and_scale_v2.py:12:def split_and_scale_v2(X: pd.DataFrame, y: pd.Series, ou
+  /home/mahanth-s/sdnproject/v2_pipeline/split_and_scale_v2.py:44:    scaler_path = Path(output_dir) / "scaler_v2.pkl"
+  /home/mahanth-s/sdnproject/v2_pipeline/classifier_model_v2.py:32:    def train(self, X_train_combined: np.ndarray, y_tra
+  /home/mahanth-s/sdnproject/v2_pipeline/classifier_model_v2.py:68:        model_path = output_path / "xgboost_model_v2.pk
+  /home/mahanth-s/sdnproject/v2_pipeline/preprocessing_v2.py:5:from v2_pipeline.utils.label_mapping import normalize_label

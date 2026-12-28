@@ -1,0 +1,11 @@
+{
+  "dataset_id": "DS-0019",
+  "required_features": 40,
+  "mapped_features": 40,
+  "exact_matches": 40,
+  "synonym_matches": 0,
+  "derived_features": 0,
+  "missing_features": [],
+  "semantic_conflicts": [],
+  "compatibility": "Fully Compatible"
+}

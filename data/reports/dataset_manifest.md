@@ -1,0 +1,32 @@
+# Dataset Master Manifest (Phase 0)
+
+Generated at: 2026-07-24 00:52:00
+
+| Absolute Path | Filename | Size (MB) | SHA-256 | Modified | Delimiter | Encoding | Estimated Rows | Columns |
+|---|---|---|---|---|---|---|---|---|
+| /home/mahanth-s/CICIDS2018_ML/Tuesday-WorkingHours.pcap_ISCX.csv | Tuesday-WorkingHours.pcap_ISCX.csv | 128.82 | 52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851 | 2018-06-07 23:01:11 | ',' | utf-8 | 445910 | 79 |
+| /home/mahanth-s/CICIDS2018_ML/Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv | Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv | 199.56 | f15e2a12304446058a0186c8ad67de2bd15735a9ba5c70c9a1f4c4242ab06771 | 2018-10-11 21:40:33 | ',' | utf-8 | 613105 | 80 |
+| /home/mahanth-s/CICIDS2018_ML/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv | Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv | 73.34 | ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b | 2018-06-07 22:12:28 | ',' | utf-8 | 286468 | 79 |
+| /home/mahanth-s/CICIDS2018_ML/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv | Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv | 79.25 | 6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5 | 2018-06-07 22:49:24 | ',' | utf-8 | 288603 | 79 |
+| /home/mahanth-s/CICIDS2018_ML/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv | Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv | 3867.08 | 7287a4d7740a1dddbf330ceb2beb6a4889d33ba63674558a68b5eb50d16711df | 2018-10-11 21:33:59 | ',' | utf-8 | 7948749 | 84 |
+| /home/mahanth-s/CICIDS2018_ML/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv | Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv | 102.85 | b0534c5d7d8b41e03df71c6966c995d116a8ed28e61f377c8b14cdf5d28f4edf | 2018-10-11 21:38:38 | ',' | utf-8 | 331126 | 80 |
+| /home/mahanth-s/CICIDS2018_ML/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv | Friday-02-03-2018_TrafficForML_CICFlowMeter.csv | 336.04 | d96f38e7496aba83475031e6fb8c6fdf1abf6aa1b71325a917798f3c7de93de1 | 2018-10-11 21:32:49 | ',' | utf-8 | 1048576 | 80 |
+| /home/mahanth-s/CICIDS2018_ML/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv | Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv | 364.91 | da33c927018274f9d49b145baa00e4ce0526c25b3b890b34c489e247b5e24544 | 2018-10-11 21:39:20 | ',' | utf-8 | 1048576 | 80 |
+| /home/mahanth-s/CICIDS2018_ML/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv | Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv | 313.66 | a5f4a1c2689e0aa6566c03a58466de9c407c0be0cbd3cc69306544026611be04 | 2018-10-11 21:40:12 | ',' | utf-8 | 1048576 | 80 |
+| /home/mahanth-s/CICIDS2018_ML/Monday-WorkingHours.pcap_ISCX.csv | Monday-WorkingHours.pcap_ISCX.csv | 168.73 | 852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34 | 2018-06-07 22:43:43 | ',' | utf-8 | 529919 | 79 |
+| /home/mahanth-s/CICIDS2018_ML/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv | Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv | 49.61 | d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d | 2018-06-07 22:52:45 | ',' | utf-8 | 170367 | 79 |
+| /home/mahanth-s/CICIDS2018_ML/Friday-WorkingHours-Morning.pcap_ISCX.csv | Friday-WorkingHours-Morning.pcap_ISCX.csv | 55.62 | 53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000 | 2018-06-07 22:21:45 | ',' | utf-8 | 191034 | 79 |
+| /home/mahanth-s/CICIDS2018_ML/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv | Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv | 73.55 | 6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee | 2018-06-07 22:07:00 | ',' | utf-8 | 225746 | 79 |
+| /home/mahanth-s/CICIDS2018_ML/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv | Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv | 358.53 | fa2947a8256d81ee9103ae16139d62d0e17aa23e696ee80d9e76fb51c01c9c4b | 2018-10-11 21:38:48 | ',' | utf-8 | 1048576 | 80 |
+| /home/mahanth-s/CICIDS2018_ML/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv | Friday-23-02-2018_TrafficForML_CICFlowMeter.csv | 365.11 | d0a7f5059d9823b6e9b392b759e306481a3502d190dea7a1b5502ae079ea069b | 2018-10-11 21:33:33 | ',' | utf-8 | 1048576 | 80 |
+| /home/mahanth-s/CICIDS2018_ML/Friday-16-02-2018_TrafficForML_CICFlowMeter.csv | Friday-16-02-2018_TrafficForML_CICFlowMeter.csv | 318.26 | 1a4919faa0c49c7af97230b0c2d076eba23ee6dd81103a3801d51ac316355d8b | 2018-10-11 21:33:10 | ',' | utf-8 | 1048576 | 80 |
+| /home/mahanth-s/CICIDS2018_ML/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv | Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv | 341.63 | acff8bc61376ee031d80878ee6099e0b1a87a1bd711d8068298421418c9f8147 | 2018-10-11 21:39:44 | ',' | utf-8 | 1048576 | 80 |
+| /home/mahanth-s/CICIDS2018_ML/Wednesday-workingHours.pcap_ISCX.csv | Wednesday-workingHours.pcap_ISCX.csv | 214.74 | 893c27dc968bf7a8adef1689f90be55ca4a4dc3088fb63d6ff247ac56856df2a | 2018-06-08 00:56:39 | ',' | utf-8 | 692704 | 79 |
+| /home/mahanth-s/datasets/cic.csv | cic.csv | 341.63 | acff8bc61376ee031d80878ee6099e0b1a87a1bd711d8068298421418c9f8147 | 2026-05-16 09:31:28 | ',' | utf-8 | 1048576 | 80 |
+| /home/mahanth-s/datasets/adddosdn_flow_dataset.csv | adddosdn_flow_dataset.csv | 181.12 | 82ca3e41fb9e63405536c4d04a6f3b3842bf16633e78f36e9c1ec05239911542 | 2026-07-21 08:10:16 | ',' | utf-8 | 1559779 | 19 |
+| /home/mahanth-s/datasets/TEST-DATA.csv | TEST-DATA.csv | 16.24 | 97adb8262f73f8fe15cdeee699cd38afecd11f5789bdf03b73c4a3545e47776e | 2026-05-16 09:32:14 | ',' | utf-8 | 180001 | 26 |
+| /home/mahanth-s/datasets/TRAIN-DATA.csv | TRAIN-DATA.csv | 37.90 | 8844708a4e72f9daba58cd6b0bdd12dd86104bf65079e6625125dfc98b355e7f | 2026-05-16 09:32:52 | ',' | utf-8 | 420001 | 26 |
+| /home/mahanth-s/datasets/adddosdn_cicflow_dataset.csv | adddosdn_cicflow_dataset.csv | 117.53 | d64efd73fbc1b2cc2d2508f52c664cf87b99823ecdfe4c027d8551a3e41195e7 | 2026-07-21 08:04:46 | ',' | utf-8 | 268888 | 86 |
+| /home/mahanth-s/datasets/cicddos2019_dataset.csv | cicddos2019_dataset.csv | 147.50 | 97af3b16e45f5309a6492cc16d947a74fdc135267f03756b8cea2eb13f4b2379 | 2026-05-16 09:15:48 | ',' | utf-8 | 431372 | 80 |
+| /home/mahanth-s/datasets/adddosdn_packet_dataset.csv | adddosdn_packet_dataset.csv | 227.14 | 5609ab7faf6e4ea7e4189a9891a8639e0cf86c8ee3b23173a874405a9e85f930 | 2026-07-21 08:13:58 | ',' | utf-8 | 1685939 | 33 |
+| /home/mahanth-s/datasets/SDN_Intrusion.csv | SDN_Intrusion.csv | 407.08 | 38e35fe08ab9179c15d383b01a878fc90c7dbc40d86ad0a5ec06d8e68d07fcf8 | 2026-05-16 09:38:34 | ',' | utf-8 | 1188334 | 80 |

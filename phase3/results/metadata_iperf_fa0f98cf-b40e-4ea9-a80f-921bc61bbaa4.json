@@ -1,0 +1,20 @@
+{
+  "experiment_id": "fa0f98cf-b40e-4ea9-a80f-921bc61bbaa4",
+  "experiment_type": "iperf",
+  "start_time": "2026-08-15T18:08:07.137419+00:00",
+  "end_time": "2026-08-15T18:09:13.754023+00:00",
+  "duration": 60,
+  "git_commit": "abf5c16ccca3402f54f7396b045df388c357d615",
+  "telemetry_service_build_version": "1.0-SNAPSHOT",
+  "volumetric_component_version": "1.0.0",
+  "capture_interface": "mirror0",
+  "target_ip": "10.0.0.2",
+  "target_port": "80/53/all",
+  "traffic_generator": "iperf3",
+  "generator_command": "sudo -n ip netns exec h1 iperf3 -c 10.0.0.2 -t 60",
+  "observation_mode": "LIVE_CAPTURE",
+  "enforcement_enabled": false,
+  "queue_capacity": 4096,
+  "source_ip_capacity": 1000,
+  "destination_port_capacity": 100
+}

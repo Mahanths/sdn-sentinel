@@ -1,0 +1,11 @@
+{
+  "dataset": "DS-0008",
+  "required_actions": [
+    {
+      "feature": "Bwd IAT Min",
+      "operation": "multiply",
+      "value": 1000,
+      "reason": "Likely in milliseconds (Fallback statistical inference)"
+    }
+  ]
+}

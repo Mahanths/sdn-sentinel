@@ -1,0 +1,45 @@
+{
+  "dataset_id": "DS-0013",
+  "dataset_name": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX",
+  "provenance": {
+    "source_name": "/home/mahanth-s/CICIDS2018_ML",
+    "source_directory": "/home/mahanth-s/CICIDS2018_ML",
+    "discovery_timestamp": "2026-07-23T19:10:14.695027",
+    "original_filename": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "copied_filename": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "sha256": "d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d",
+    "size_bytes": 52023263,
+    "audit_version": "1.1"
+  },
+  "rows": 170366,
+  "columns": 79,
+  "representation": "Flow-level, CICFlowMeter-derived",
+  "label_metadata": {
+    "total_unique": 4,
+    "type": "Multiclass",
+    "suspected_benign": [
+      "BENIGN"
+    ],
+    "suspected_attack": [
+      "Web Attack \ufffd Brute Force",
+      "Web Attack \ufffd XSS",
+      "Web Attack \ufffd Sql Injection"
+    ],
+    "suspected_unknown": [],
+    "label_column": " Label"
+  },
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "qualified": "Pending",
+  "parsing_statistics": {
+    "parsing_time_sec": 1.2,
+    "hashing_time_sec": 0.07,
+    "rows_per_sec": 141538
+  },
+  "quality_score_informational": {
+    "Integrity": "20/20",
+    "Completeness": "16/20",
+    "Documentation": "10/10",
+    "Parse Success": "20/20"
+  }
+}

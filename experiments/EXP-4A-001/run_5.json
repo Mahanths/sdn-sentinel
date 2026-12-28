@@ -1,0 +1,19 @@
+{
+  "experiment": "EXP-4A-001",
+  "run": 5,
+  "created": 519,
+  "completed": 514,
+  "active": 5,
+  "requested": 514,
+  "generated": 514,
+  "features_failed": 0,
+  "sent": 514,
+  "returned": 514,
+  "ml_failed": 0,
+  "published": 506,
+  "publish_failures": 8,
+  "attempted": 514,
+  "pipeline_conservation": true,
+  "counter_integrity": true,
+  "timestamp": "2026-08-02T09:41:56.555395+00:00"
+}

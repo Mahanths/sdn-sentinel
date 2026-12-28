@@ -1,0 +1,324 @@
+[
+  {
+    "id": "ea9a1fc8-2939-4f64-9b10-2eab3c27a222",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "Enforcement Success",
+    "severity": "INFO",
+    "message": "Action 'unblock' verified in datapath",
+    "timestamp": 1783159432.6414974,
+    "tx_id": "evt-manual-625dfc55-be8a-4f22-9e23-a8f89d94425e",
+    "action": "unblock",
+    "status": "SUCCESS",
+    "resolved": 1,
+    "verification_stage": "SUCCESS",
+    "created_at": 1783159432.1241968,
+    "updated_at": 1783159432.6414974,
+    "completed_at": 1783159432.6414974
+  },
+  {
+    "id": "c9aae80e-3ffe-4b82-a985-ff7ef1fe460a",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "Enforcement Success",
+    "severity": "INFO",
+    "message": "Action 'isolate' verified in datapath",
+    "timestamp": 1783159641.0697863,
+    "tx_id": "evt-manual-2714046f-1127-4b9b-accf-ea3668d3e451",
+    "action": "isolate",
+    "status": "SUCCESS",
+    "resolved": 1,
+    "verification_stage": "SUCCESS",
+    "created_at": 1783159640.1846058,
+    "updated_at": 1783159641.0697863,
+    "completed_at": 1783159641.0697863
+  },
+  {
+    "id": "7ce55d99-d41f-40d9-8ad2-81eeab13122c",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "Enforcement Success",
+    "severity": "INFO",
+    "message": "Action 'rate_limit' verified in datapath",
+    "timestamp": 1783159639.141139,
+    "tx_id": "evt-manual-15a2aa11-1337-4673-adce-002784b297ba",
+    "action": "rate_limit",
+    "status": "SUCCESS",
+    "resolved": 1,
+    "verification_stage": "SUCCESS",
+    "created_at": 1783159637.4781935,
+    "updated_at": 1783159639.141139,
+    "completed_at": 1783159639.141139
+  },
+  {
+    "id": "21e939a1-f7ac-4e4e-ad95-f10a1f5a7091",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "Enforcement Success",
+    "severity": "INFO",
+    "message": "Action 'unblock' verified in datapath",
+    "timestamp": 1783159643.38858,
+    "tx_id": "evt-manual-bbc5e0ee-af32-469f-955e-603455c0348b",
+    "action": "unblock",
+    "status": "SUCCESS",
+    "resolved": 1,
+    "verification_stage": "SUCCESS",
+    "created_at": 1783159642.102629,
+    "updated_at": 1783159643.38858,
+    "completed_at": 1783159643.38858
+  },
+  {
+    "id": "15a222a8-7047-435b-91ba-c378ddaadfdb",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "Enforcement Success",
+    "severity": "INFO",
+    "message": "Action 'block' verified in datapath",
+    "timestamp": 1783159636.444196,
+    "tx_id": "evt-manual-841357ed-20c3-41d9-9fd4-0d817fbee0de",
+    "action": "block",
+    "status": "SUCCESS",
+    "resolved": 1,
+    "verification_stage": "SUCCESS",
+    "created_at": 1783159635.4614513,
+    "updated_at": 1783159636.444196,
+    "completed_at": 1783159636.444196
+  },
+  {
+    "id": "ecc3b0d1-5dfb-44ee-8370-eca772c10ea5",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "FLOW VERIFIED",
+    "severity": "INFO",
+    "message": "Action: unblock | Details: Flow rules for MAC: 00:00:00:00:00:88 verified in OVS datapath | IP: 10.10.10.88 | User: system",
+    "timestamp": 1783159643.392188
+  },
+  {
+    "id": "6b417b6b-44b5-4a24-884d-df0c7e6bd91e",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "ACTION INSTALLED",
+    "severity": "INFO",
+    "message": "Action: unblock | Details: Manual unblock action successfully installed in ONOS controller for MAC: 00:00:00:00:00:88 | IP: 10.10.10.88 | User: system",
+    "timestamp": 1783159642.8712718
+  },
+  {
+    "id": "174d419c-13a6-4627-ba3a-2b8bffdb8e0c",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "ACTION RECEIVED",
+    "severity": "INFO",
+    "message": "Action: unblock | Details: Manual unblock action received for MAC: 00:00:00:00:00:88 | IP: 10.10.10.88 | User: admin",
+    "timestamp": 1783159642.0998142
+  },
+  {
+    "id": "5c6d8b2d-54ae-4f64-b163-5a232a587000",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "FLOW VERIFIED",
+    "severity": "INFO",
+    "message": "Action: isolate | Details: Flow rules for MAC: 00:00:00:00:00:88 verified in OVS datapath | IP: 10.10.10.88 | User: system",
+    "timestamp": 1783159641.0724485
+  },
+  {
+    "id": "aa9313fe-a321-4969-86a5-3e76b4111b91",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "ACTION INSTALLED",
+    "severity": "INFO",
+    "message": "Action: isolate | Details: Manual isolate action successfully installed in ONOS controller for MAC: 00:00:00:00:00:88 | IP: 10.10.10.88 | User: system",
+    "timestamp": 1783159640.5482655
+  },
+  {
+    "id": "c720ae3e-9abd-4aa8-b29c-c45615856c03",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "ACTION RECEIVED",
+    "severity": "INFO",
+    "message": "Action: isolate | Details: Manual isolate action received for MAC: 00:00:00:00:00:88 | IP: 10.10.10.88 | User: admin",
+    "timestamp": 1783159640.180949
+  },
+  {
+    "id": "87299746-6721-4798-9876-b920f29ae8b9",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "FLOW VERIFIED",
+    "severity": "INFO",
+    "message": "Action: rate_limit | Details: Flow rules for MAC: 00:00:00:00:00:88 verified in OVS datapath | IP: 10.10.10.88 | User: system",
+    "timestamp": 1783159639.143963
+  },
+  {
+    "id": "3191c1f6-5d85-4f76-9b77-5be2e1aadae1",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "ACTION INSTALLED",
+    "severity": "INFO",
+    "message": "Action: rate_limit | Details: Manual rate_limit action successfully installed in ONOS controller for MAC: 00:00:00:00:00:88 | IP: 10.10.10.88 | User: system",
+    "timestamp": 1783159638.6229122
+  },
+  {
+    "id": "7e40938e-147d-48f8-9dae-49a922a162c4",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "ACTION RECEIVED",
+    "severity": "INFO",
+    "message": "Action: rate_limit | Details: Manual rate_limit action received for MAC: 00:00:00:00:00:88 | IP: 10.10.10.88 | User: admin",
+    "timestamp": 1783159637.4757283
+  },
+  {
+    "id": "c17fe82a-6a5f-421e-80b6-dd148cb4f475",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "FLOW VERIFIED",
+    "severity": "INFO",
+    "message": "Action: block | Details: Flow rules for MAC: 00:00:00:00:00:88 verified in OVS datapath | IP: 10.10.10.88 | User: system",
+    "timestamp": 1783159636.449277
+  },
+  {
+    "timestamp": "2026-07-04T09:56:59Z",
+    "tx_id": "evt-manual-cd3e6983-a82e-4147-b89b-cfcbcd637bf5",
+    "mac": "00:00:00:00:00:88",
+    "ip": null,
+    "action": "block",
+    "status": "pending",
+    "details": "Manual block action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:00:21Z",
+    "tx_id": "evt-manual-8dad702c-55c2-41bd-8a17-8862873d57c6",
+    "mac": "00:00:00:00:00:88",
+    "ip": null,
+    "action": "block",
+    "status": "pending",
+    "details": "Manual block action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:47Z",
+    "tx_id": "evt-manual-f42974df-91dc-479c-8c39-9d18164b576a",
+    "mac": "00:00:00:00:00:88",
+    "ip": null,
+    "action": "block",
+    "status": "pending",
+    "details": "Manual block action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:47Z",
+    "tx_id": "evt-manual-f42974df-91dc-479c-8c39-9d18164b576a",
+    "mac": "00:00:00:00:00:88",
+    "ip": "",
+    "action": "block",
+    "status": "failed",
+    "details": "Manual block action failed verification in OVS datapath, rolled back"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:49Z",
+    "tx_id": "evt-manual-42e4cf83-3c67-4efc-90a4-a8369601f491",
+    "mac": "00:00:00:00:00:88",
+    "ip": null,
+    "action": "rate_limit",
+    "status": "pending",
+    "details": "Manual rate_limit action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:49Z",
+    "tx_id": "evt-manual-42e4cf83-3c67-4efc-90a4-a8369601f491",
+    "mac": "00:00:00:00:00:88",
+    "ip": "",
+    "action": "rate_limit",
+    "status": "failed",
+    "details": "Manual rate_limit action failed verification in OVS datapath, rolled back"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:50Z",
+    "tx_id": "evt-manual-670c86bb-5a79-4365-b94b-c0b0511b88de",
+    "mac": "00:00:00:00:00:88",
+    "ip": null,
+    "action": "isolate",
+    "status": "pending",
+    "details": "Manual isolate action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:51Z",
+    "tx_id": "evt-manual-670c86bb-5a79-4365-b94b-c0b0511b88de",
+    "mac": "00:00:00:00:00:88",
+    "ip": "",
+    "action": "isolate",
+    "status": "failed",
+    "details": "Manual isolate action failed verification in OVS datapath, rolled back"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:52Z",
+    "tx_id": "evt-manual-625dfc55-be8a-4f22-9e23-a8f89d94425e",
+    "mac": "00:00:00:00:00:88",
+    "ip": null,
+    "action": "unblock",
+    "status": "pending",
+    "details": "Manual unblock action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:52Z",
+    "tx_id": "evt-manual-625dfc55-be8a-4f22-9e23-a8f89d94425e",
+    "mac": "00:00:00:00:00:88",
+    "ip": "",
+    "action": "unblock",
+    "status": "success",
+    "details": "Manual unblock action verified in OVS datapath"
+  },
+  {
+    "timestamp": "2026-07-04T10:07:15Z",
+    "tx_id": "evt-manual-841357ed-20c3-41d9-9fd4-0d817fbee0de",
+    "mac": "00:00:00:00:00:88",
+    "ip": "10.10.10.88",
+    "action": "block",
+    "status": "pending",
+    "details": "Manual block action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:07:16Z",
+    "tx_id": "evt-manual-841357ed-20c3-41d9-9fd4-0d817fbee0de",
+    "mac": "00:00:00:00:00:88",
+    "ip": "10.10.10.88",
+    "action": "block",
+    "status": "success",
+    "details": "Manual block action verified in OVS datapath"
+  },
+  {
+    "timestamp": "2026-07-04T10:07:17Z",
+    "tx_id": "evt-manual-15a2aa11-1337-4673-adce-002784b297ba",
+    "mac": "00:00:00:00:00:88",
+    "ip": "10.10.10.88",
+    "action": "rate_limit",
+    "status": "pending",
+    "details": "Manual rate_limit action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:07:19Z",
+    "tx_id": "evt-manual-15a2aa11-1337-4673-adce-002784b297ba",
+    "mac": "00:00:00:00:00:88",
+    "ip": "10.10.10.88",
+    "action": "rate_limit",
+    "status": "success",
+    "details": "Manual rate_limit action verified in OVS datapath"
+  },
+  {
+    "timestamp": "2026-07-04T10:07:20Z",
+    "tx_id": "evt-manual-2714046f-1127-4b9b-accf-ea3668d3e451",
+    "mac": "00:00:00:00:00:88",
+    "ip": "10.10.10.88",
+    "action": "isolate",
+    "status": "pending",
+    "details": "Manual isolate action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:07:21Z",
+    "tx_id": "evt-manual-2714046f-1127-4b9b-accf-ea3668d3e451",
+    "mac": "00:00:00:00:00:88",
+    "ip": "10.10.10.88",
+    "action": "isolate",
+    "status": "success",
+    "details": "Manual isolate action verified in OVS datapath"
+  },
+  {
+    "timestamp": "2026-07-04T10:07:22Z",
+    "tx_id": "evt-manual-bbc5e0ee-af32-469f-955e-603455c0348b",
+    "mac": "00:00:00:00:00:88",
+    "ip": "10.10.10.88",
+    "action": "unblock",
+    "status": "pending",
+    "details": "Manual unblock action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:07:23Z",
+    "tx_id": "evt-manual-bbc5e0ee-af32-469f-955e-603455c0348b",
+    "mac": "00:00:00:00:00:88",
+    "ip": "10.10.10.88",
+    "action": "unblock",
+    "status": "success",
+    "details": "Manual unblock action verified in OVS datapath"
+  }
+]

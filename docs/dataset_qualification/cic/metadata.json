@@ -1,0 +1,44 @@
+{
+  "dataset_id": "DS-0025",
+  "dataset_name": "cic",
+  "provenance": {
+    "source_name": "/home/mahanth-s/datasets",
+    "source_directory": "/home/mahanth-s/datasets",
+    "discovery_timestamp": "2026-07-23T19:12:04.213330",
+    "original_filename": "cic.csv",
+    "copied_filename": "cic.csv",
+    "sha256": "acff8bc61376ee031d80878ee6099e0b1a87a1bd711d8068298421418c9f8147",
+    "size_bytes": 358223333,
+    "audit_version": "1.1"
+  },
+  "rows": 1048575,
+  "columns": 80,
+  "representation": "Flow-level, CICFlowMeter-derived",
+  "label_metadata": {
+    "total_unique": 3,
+    "type": "Multiclass",
+    "suspected_benign": [
+      "Benign"
+    ],
+    "suspected_attack": [
+      "FTP-BruteForce",
+      "SSH-Bruteforce"
+    ],
+    "suspected_unknown": [],
+    "label_column": "Label"
+  },
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "qualified": "Pending",
+  "parsing_statistics": {
+    "parsing_time_sec": 9.25,
+    "hashing_time_sec": 0.38,
+    "rows_per_sec": 113397
+  },
+  "quality_score_informational": {
+    "Integrity": "20/20",
+    "Completeness": "16/20",
+    "Documentation": "10/10",
+    "Parse Success": "20/20"
+  }
+}

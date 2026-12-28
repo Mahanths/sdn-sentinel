@@ -1,0 +1,21 @@
+====================================================================
+  SDN SENTINEL — Phase 1: Runtime Consistency Verification
+  Read-only. No side effects. Safe to run repeatedly.
+  Report File: verification/reports/2026-07-06_11-57_runtime.txt
+====================================================================
+
+  ── Consistency Analysis ──
+
+  ── Verification Results ──
+  Bootstrap Manifest ........................ ✅ PASS     status=READY score=100.0
+  Backend /ready Probe ...................... ✅ PASS     HTTP 200 | status=DEGRADED state=DEGRADED
+  Backend /health Probe ..................... ⚠️ WARNING  HTTP 200 | status=DEGRADED score=55.0
+  Control Plane Health ...................... ✅ PASS     status=READY score=100.0
+  Data Plane Health ......................... ⚠️ WARNING  status=NOT_READY score=10.0
+  Status Consistency (/ready vs /health) .... ✅ PASS     Both report 'DEGRADED'
+  State Consistency (/ready.state vs /health.status)  ✅ PASS     Both report 'DEGRADED'
+
+====================================================================
+  Overall Summary: PASS : 5 | WARNING : 2 | FAIL : 0 | UNKNOWN : 0
+====================================================================
+

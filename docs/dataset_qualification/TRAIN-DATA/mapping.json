@@ -1,0 +1,245 @@
+[
+  {
+    "Feature": "Flow Duration",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Total Fwd Packets",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Total Backward Packets",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Total Length of Fwd Packets",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Total Length of Bwd Packets",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Fwd Packet Length Max",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Fwd Packet Length Min",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Fwd Packet Length Mean",
+    "Dataset Column": "Derived",
+    "Mapping Type": "Derived",
+    "Confidence": "80%",
+    "Derivation": "division"
+  },
+  {
+    "Feature": "Fwd Packet Length Std",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Bwd Packet Length Max",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Bwd Packet Length Min",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Bwd Packet Length Mean",
+    "Dataset Column": "Derived",
+    "Mapping Type": "Derived",
+    "Confidence": "80%",
+    "Derivation": "division"
+  },
+  {
+    "Feature": "Bwd Packet Length Std",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Flow Bytes/s",
+    "Dataset Column": "Derived",
+    "Mapping Type": "Derived",
+    "Confidence": "80%",
+    "Derivation": "sum_and_divide"
+  },
+  {
+    "Feature": "Flow Packets/s",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Flow IAT Mean",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Flow IAT Std",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Flow IAT Max",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Flow IAT Min",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Fwd IAT Total",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Fwd IAT Mean",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Fwd IAT Std",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Fwd IAT Max",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Fwd IAT Min",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Bwd IAT Total",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Bwd IAT Mean",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Bwd IAT Std",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Bwd IAT Max",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Bwd IAT Min",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Fwd PSH Flags",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Bwd PSH Flags",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Fwd URG Flags",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Bwd URG Flags",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Fwd Header Length",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Bwd Header Length",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Fwd Packets/s",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Bwd Packets/s",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Min Packet Length",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Max Packet Length",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Packet Length Mean",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  }
+]

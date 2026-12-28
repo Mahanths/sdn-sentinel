@@ -1,0 +1,169 @@
+========== ACTION: block ==========
+HTTP Result: {"ok":true,"status":"Blocked","mac":"ea:56:04:c1:31:3b","device_id":"ea:56:04:c1:31:3b","trust":0.0,"trust_score":0.0,"manual_action":"blocked","verified":true}
+ONOS API Flows:
+{
+  "id": "48976647042810114",
+  "priority": 40000,
+  "treatment": {
+    "instructions": [
+      {
+        "type": "NOACTION"
+      }
+    ],
+    "deferred": []
+  }
+}
+{
+  "id": "48976646937943365",
+  "priority": 40005,
+  "treatment": {
+    "instructions": [
+      {
+        "type": "OUTPUT",
+        "port": "CONTROLLER"
+      }
+    ],
+    "deferred": []
+  }
+}
+{
+  "id": "48976649104604265",
+  "priority": 40000,
+  "treatment": {
+    "instructions": [
+      {
+        "type": "NOACTION"
+      }
+    ],
+    "deferred": []
+  }
+}
+OVS Flows:
+ cookie=0xae00003b069d45, duration=4.191s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40005,arp,dl_src=ea:56:04:c1:31:3b actions=CONTROLLER:65535
+ cookie=0xae00004146c102, duration=4.191s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40000,dl_dst=ea:56:04:c1:31:3b actions=drop
+ cookie=0xae0000bc2b3c69, duration=4.191s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40000,dl_src=ea:56:04:c1:31:3b actions=drop
+-----------------------------------
+========== ACTION: restore ==========
+HTTP Result: {"ok":true,"status":"Normal","mac":"ea:56:04:c1:31:3b","device_id":"ea:56:04:c1:31:3b","trust":70.0,"trust_score":70.0,"manual_action":null,"verified":true}
+ONOS API Flows:
+OVS Flows:
+-----------------------------------
+========== ACTION: isolate ==========
+HTTP Result: {"ok":true,"status":"Isolate","mac":"ea:56:04:c1:31:3b","device_id":"ea:56:04:c1:31:3b","trust":30.0,"trust_score":30.0,"manual_action":"isolated","verified":true}
+ONOS API Flows:
+{
+  "id": "48976647042810114",
+  "priority": 40000,
+  "treatment": {
+    "instructions": [
+      {
+        "type": "NOACTION"
+      }
+    ],
+    "deferred": []
+  }
+}
+{
+  "id": "48976650086451106",
+  "priority": 40005,
+  "treatment": {
+    "instructions": [
+      {
+        "type": "OUTPUT",
+        "port": "NORMAL"
+      }
+    ],
+    "deferred": []
+  }
+}
+{
+  "id": "48976646937943365",
+  "priority": 40005,
+  "treatment": {
+    "instructions": [
+      {
+        "type": "OUTPUT",
+        "port": "CONTROLLER"
+      }
+    ],
+    "deferred": []
+  }
+}
+{
+  "id": "48976648556894174",
+  "priority": 40005,
+  "treatment": {
+    "instructions": [
+      {
+        "type": "OUTPUT",
+        "port": "NORMAL"
+      }
+    ],
+    "deferred": []
+  }
+}
+{
+  "id": "48976649104604265",
+  "priority": 40000,
+  "treatment": {
+    "instructions": [
+      {
+        "type": "NOACTION"
+      }
+    ],
+    "deferred": []
+  }
+}
+OVS Flows:
+ cookie=0xae00003b069d45, duration=4.063s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40005,arp,dl_src=ea:56:04:c1:31:3b actions=CONTROLLER:65535
+ cookie=0xae0000f6b107a2, duration=4.004s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40005,udp,dl_src=ea:56:04:c1:31:3b,tp_dst=53 actions=NORMAL
+ cookie=0xae00009b85d7de, duration=4.004s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40005,udp,dl_src=ea:56:04:c1:31:3b,tp_src=68,tp_dst=67 actions=NORMAL
+ cookie=0xae0000bc2b3c69, duration=4.071s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40000,dl_src=ea:56:04:c1:31:3b actions=drop
+ cookie=0xae00004146c102, duration=4.064s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=40000,dl_dst=ea:56:04:c1:31:3b actions=drop
+-----------------------------------
+========== ACTION: restore ==========
+HTTP Result: {"ok":true,"status":"Normal","mac":"ea:56:04:c1:31:3b","device_id":"ea:56:04:c1:31:3b","trust":70.0,"trust_score":70.0,"manual_action":null,"verified":true}
+ONOS API Flows:
+OVS Flows:
+-----------------------------------
+========== ACTION: throttle ==========
+HTTP Result: {"ok":true,"status":"Rate_Limit","mac":"ea:56:04:c1:31:3b","device_id":"ea:56:04:c1:31:3b","trust":50.0,"trust_score":50.0,"manual_action":"rate_limit","verified":true}
+ONOS API Flows:
+{
+  "id": "48976646164235291",
+  "priority": 22000,
+  "treatment": {
+    "instructions": [
+      {
+        "type": "OUTPUT",
+        "port": "NORMAL"
+      },
+      {
+        "type": "METER",
+        "meterId": "1"
+      }
+    ],
+    "deferred": []
+  }
+}
+{
+  "id": "48976650112825428",
+  "priority": 22000,
+  "treatment": {
+    "instructions": [
+      {
+        "type": "OUTPUT",
+        "port": "NORMAL"
+      },
+      {
+        "type": "METER",
+        "meterId": "2"
+      }
+    ],
+    "deferred": []
+  }
+}
+OVS Flows:
+ cookie=0xae00000ce8c41b, duration=4.078s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=22000,dl_src=ea:56:04:c1:31:3b actions=meter:1,NORMAL
+ cookie=0xae0000f8437854, duration=4.077s, table=0, n_packets=0, n_bytes=0, send_flow_rem priority=22000,dl_dst=ea:56:04:c1:31:3b actions=meter:2,NORMAL
+-----------------------------------

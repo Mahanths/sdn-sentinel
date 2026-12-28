@@ -1,0 +1,16 @@
+{
+  "priority": 60000,
+  "isPermanent": true,
+  "deviceId": "of:0000000000000001",
+  "treatment": {
+    "instructions": []
+  },
+  "selector": {
+    "criteria": [
+      {
+        "type": "ETH_SRC",
+        "mac": "EA:56:04:C1:31:3B"
+      }
+    ]
+  }
+}

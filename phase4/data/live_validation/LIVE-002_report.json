@@ -1,0 +1,18 @@
+{
+  "experiment_id": "LIVE-002",
+  "traffic_type": "controlled attack-like portscan",
+  "start_time": "2026-09-05T01:46:15.315091",
+  "interface": "ens33",
+  "total_packets_observed": 1251,
+  "total_bytes_observed": 2022033,
+  "total_inference_windows": 1249,
+  "windows_classified_ATTACK": 17,
+  "windows_classified_BENIGN": 1232,
+  "min_if_score": -0.10317997347970609,
+  "max_if_score": 0.10480541201524163,
+  "min_xgb_prob": 0.00026341306511312723,
+  "max_xgb_prob": 0.9953799247741699,
+  "end_time": "2026-09-05T01:46:45.426439",
+  "median_latency_ms": 15.381574630737305,
+  "max_latency_ms": 60.959577560424805
+}

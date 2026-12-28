@@ -1,0 +1,22 @@
+====================================================================
+  SDN SENTINEL — Phase 3: Device Inventory & Filtering Verification
+  Read-only. No side effects. Safe to run repeatedly.
+  Report File: verification/reports/2026-07-06_12-28_devices.txt
+====================================================================
+
+
+  ── Verification Results ──
+  ONOS Host Provider Application ............ ✅ PASS     state=ACTIVE
+  ONOS Discovered Hosts Count ............... ✅ PASS     Discovered 5 unique MAC(s) in ONOS
+  ONOS Known Physical MACs Discovery ........ ⚠️ WARNING  Found 3/4 known MACs (Missing: bc:c7:da:20:25:48)
+  Backend /hosts Endpoint ................... ✅ PASS     Returned 15 total host records (15 unique MACs)
+  Backend /sdn/devices Endpoint ............. ✅ PASS     Returned 1 total switch records
+  ONOS vs Backend Inventory Sync ............ ✅ PASS     All 5 ONOS discovered MACs are registered in Backend API
+  SQLite Database Persistence ............... ✅ PASS     Found 15 rows in 'hosts' table (14 unique MACs in sdnsentinel.db)
+  Memory vs SQL Database Sync ............... ⚠️ WARNING  State Drift: 1 MAC(s) differ between Memory and SQL (24:6a:0e:dd:dd:d1)
+  Host Deduplication Integrity .............. ✅ PASS     0 duplicate MAC addresses in Backend canonical inventory
+
+====================================================================
+  Overall Summary: PASS : 7 | WARNING : 2 | FAIL : 0 | UNKNOWN : 0
+====================================================================
+

@@ -1,0 +1,185 @@
+{
+  "metadata": {
+    "benchmark_id": "PERF-601",
+    "confidence": "MEASURED",
+    "timestamp": "2026-07-15T10:38:21.021172Z"
+  },
+  "topology": {
+    "switches": 7,
+    "hosts": 8
+  },
+  "load": {
+    "rate": 50,
+    "duration": 120
+  },
+  "throughput": {
+    "sent": 6000,
+    "success": 6000,
+    "success_rate_percent": 100.0
+  },
+  "latency": {
+    "min": 2.233698998679756,
+    "median": 27.450587999737763,
+    "avg": 120.30274286133196,
+    "p95": 540.1058917485898,
+    "p99": 2037.5697009502983,
+    "max": 2164.340364999589,
+    "stdev": 351.02948507400384
+  },
+  "resource_telemetry": [
+    {
+      "cpu": {
+        "value": 7.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1071.3447265625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 444,
+        "valid": "VALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 7.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1528.3447265625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 454,
+        "valid": "VALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 7.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1896.3447265625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 454,
+        "valid": "VALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 7.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2297.3447265625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 454,
+        "valid": "VALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 7.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 959.35107421875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 459,
+        "valid": "VALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 7.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1354.35107421875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 459,
+        "valid": "VALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 7.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1755.35107421875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 459,
+        "valid": "VALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 7.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2146.35107421875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 459,
+        "valid": "VALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 7.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 843.353515625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 459,
+        "valid": "VALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 7.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1249.353515625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 458,
+        "valid": "VALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 7.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1667.353515625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 458,
+        "valid": "VALID"
+      }
+    }
+  ]
+}

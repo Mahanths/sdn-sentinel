@@ -1,0 +1,16 @@
+{
+  "structural": {
+    "attack_rows": 1000000,
+    "benign_rows": 1000000,
+    "schema_match": true,
+    "label_valid": true,
+    "nan_inf_zero": true
+  },
+  "duplicates": {
+    "attack": 381308,
+    "benign": 2934,
+    "cross_class": 24
+  },
+  "features": {},
+  "verdict": "PASS_WITH_WARNINGS"
+}

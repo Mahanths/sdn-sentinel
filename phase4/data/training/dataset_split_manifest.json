@@ -1,0 +1,1328 @@
+{
+  "dataset_attack": "ATTACK.csv",
+  "dataset_benign": "BENIGN.csv",
+  "attack_sha256": "aeefa30eb3945089fb80979f73c75a446371ddfbc40cf63b629c395f1da93cab",
+  "benign_sha256": "6d01b87625fe0a119ab69d26dfabbf87f0ceca2a31fb456b4ce7705f988b3b40",
+  "split_method": "deterministic_grouped_provenance",
+  "benign_groups": {
+    "TRAIN": {
+      "sessions": [
+        "BENIGN_SESSION_001",
+        "BENIGN_SESSION_002"
+      ],
+      "row_range": [
+        0,
+        500000
+      ]
+    },
+    "VAL": {
+      "sessions": [
+        "BENIGN_SESSION_003"
+      ],
+      "row_range": [
+        500000,
+        750000
+      ]
+    },
+    "TEST": {
+      "sessions": [
+        "BENIGN_SESSION_004"
+      ],
+      "row_range": [
+        750000,
+        1000000
+      ]
+    }
+  },
+  "attack_groups": {
+    "TRAIN": [
+      {
+        "pcap": "SYN_20260820_233820.pcap",
+        "family": "SYN",
+        "rows_selected": 21204,
+        "row_range": [
+          0,
+          21204
+        ]
+      },
+      {
+        "pcap": "SYN_20260820_233904.pcap",
+        "family": "SYN",
+        "rows_selected": 21204,
+        "row_range": [
+          21204,
+          42408
+        ]
+      },
+      {
+        "pcap": "SYN_20260820_234028.pcap",
+        "family": "SYN",
+        "rows_selected": 21205,
+        "row_range": [
+          42408,
+          63613
+        ]
+      },
+      {
+        "pcap": "SYN_20260820_234223.pcap",
+        "family": "SYN",
+        "rows_selected": 21205,
+        "row_range": [
+          63613,
+          84818
+        ]
+      },
+      {
+        "pcap": "SSDP_20260820_235121.pcap",
+        "family": "SSDP",
+        "rows_selected": 796,
+        "row_range": [
+          169635,
+          170431
+        ]
+      },
+      {
+        "pcap": "SSDP_20260820_235156.pcap",
+        "family": "SSDP",
+        "rows_selected": 1555,
+        "row_range": [
+          170431,
+          171986
+        ]
+      },
+      {
+        "pcap": "SSDP_20260820_235300.pcap",
+        "family": "SSDP",
+        "rows_selected": 2231,
+        "row_range": [
+          171986,
+          174217
+        ]
+      },
+      {
+        "pcap": "SSDP_20260820_235434.pcap",
+        "family": "SSDP",
+        "rows_selected": 3021,
+        "row_range": [
+          174217,
+          177238
+        ]
+      },
+      {
+        "pcap": "TLS_20260821_000154.pcap",
+        "family": "TLS",
+        "rows_selected": 1312,
+        "row_range": [
+          184704,
+          186016
+        ]
+      },
+      {
+        "pcap": "TLS_20260821_000227.pcap",
+        "family": "TLS",
+        "rows_selected": 2756,
+        "row_range": [
+          186016,
+          188772
+        ]
+      },
+      {
+        "pcap": "TLS_20260821_000331.pcap",
+        "family": "TLS",
+        "rows_selected": 4113,
+        "row_range": [
+          188772,
+          192885
+        ]
+      },
+      {
+        "pcap": "TLS_20260821_000504.pcap",
+        "family": "TLS",
+        "rows_selected": 5550,
+        "row_range": [
+          192885,
+          198435
+        ]
+      },
+      {
+        "pcap": "MIRAI_20260821_001222.pcap",
+        "family": "MIRAI",
+        "rows_selected": 2383,
+        "row_range": [
+          211800,
+          214183
+        ]
+      },
+      {
+        "pcap": "MIRAI_20260821_001256.pcap",
+        "family": "MIRAI",
+        "rows_selected": 4854,
+        "row_range": [
+          214183,
+          219037
+        ]
+      },
+      {
+        "pcap": "MIRAI_20260821_001400.pcap",
+        "family": "MIRAI",
+        "rows_selected": 7192,
+        "row_range": [
+          219037,
+          226229
+        ]
+      },
+      {
+        "pcap": "MIRAI_20260821_001534.pcap",
+        "family": "MIRAI",
+        "rows_selected": 9544,
+        "row_range": [
+          226229,
+          235773
+        ]
+      },
+      {
+        "pcap": "NMAP_SCANS_20260821_002254.pcap",
+        "family": "NMAP_SCANS",
+        "rows_selected": 21204,
+        "row_range": [
+          259709,
+          280913
+        ]
+      },
+      {
+        "pcap": "NMAP_SCANS_20260821_002305.pcap",
+        "family": "NMAP_SCANS",
+        "rows_selected": 21204,
+        "row_range": [
+          280913,
+          302117
+        ]
+      },
+      {
+        "pcap": "NMAP_SCANS_20260821_002316.pcap",
+        "family": "NMAP_SCANS",
+        "rows_selected": 21204,
+        "row_range": [
+          302117,
+          323321
+        ]
+      },
+      {
+        "pcap": "NMAP_SCANS_20260821_002326.pcap",
+        "family": "NMAP_SCANS",
+        "rows_selected": 21205,
+        "row_range": [
+          323321,
+          344526
+        ]
+      },
+      {
+        "pcap": "SLOWLORIS_20260821_002414.pcap",
+        "family": "SLOWLORIS",
+        "rows_selected": 400,
+        "row_range": [
+          429344,
+          429744
+        ]
+      },
+      {
+        "pcap": "SLOWLORIS_20260821_002448.pcap",
+        "family": "SLOWLORIS",
+        "rows_selected": 400,
+        "row_range": [
+          429744,
+          430144
+        ]
+      },
+      {
+        "pcap": "SLOWLORIS_20260821_002552.pcap",
+        "family": "SLOWLORIS",
+        "rows_selected": 400,
+        "row_range": [
+          430144,
+          430544
+        ]
+      },
+      {
+        "pcap": "SLOWLORIS_20260821_002726.pcap",
+        "family": "SLOWLORIS",
+        "rows_selected": 400,
+        "row_range": [
+          430544,
+          430944
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_HEADERS_20260821_003447.pcap",
+        "family": "SLOWHTTP_HEADERS",
+        "rows_selected": 1002,
+        "row_range": [
+          432544,
+          433546
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_HEADERS_20260821_003453.pcap",
+        "family": "SLOWHTTP_HEADERS",
+        "rows_selected": 1002,
+        "row_range": [
+          433546,
+          434548
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_HEADERS_20260821_003500.pcap",
+        "family": "SLOWHTTP_HEADERS",
+        "rows_selected": 1003,
+        "row_range": [
+          434548,
+          435551
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_HEADERS_20260821_003507.pcap",
+        "family": "SLOWHTTP_HEADERS",
+        "rows_selected": 1002,
+        "row_range": [
+          435551,
+          436553
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_BODY_20260821_003539.pcap",
+        "family": "SLOWHTTP_BODY",
+        "rows_selected": 1002,
+        "row_range": [
+          440561,
+          441563
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_BODY_20260821_003545.pcap",
+        "family": "SLOWHTTP_BODY",
+        "rows_selected": 1002,
+        "row_range": [
+          441563,
+          442565
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_BODY_20260821_003551.pcap",
+        "family": "SLOWHTTP_BODY",
+        "rows_selected": 1002,
+        "row_range": [
+          442565,
+          443567
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_BODY_20260821_003558.pcap",
+        "family": "SLOWHTTP_BODY",
+        "rows_selected": 1002,
+        "row_range": [
+          443567,
+          444569
+        ]
+      },
+      {
+        "pcap": "HULK_20260821_003630.pcap",
+        "family": "HULK",
+        "rows_selected": 1110,
+        "row_range": [
+          448578,
+          449688
+        ]
+      },
+      {
+        "pcap": "HULK_20260821_003704.pcap",
+        "family": "HULK",
+        "rows_selected": 2144,
+        "row_range": [
+          449688,
+          451832
+        ]
+      },
+      {
+        "pcap": "HULK_20260821_003807.pcap",
+        "family": "HULK",
+        "rows_selected": 3186,
+        "row_range": [
+          451832,
+          455018
+        ]
+      },
+      {
+        "pcap": "HULK_20260821_003941.pcap",
+        "family": "HULK",
+        "rows_selected": 4446,
+        "row_range": [
+          455018,
+          459464
+        ]
+      },
+      {
+        "pcap": "HTTP_FLOOD_20260821_004659.pcap",
+        "family": "HTTP_FLOOD",
+        "rows_selected": 2,
+        "row_range": [
+          470519,
+          470521
+        ]
+      },
+      {
+        "pcap": "HTTP_FLOOD_20260821_004703.pcap",
+        "family": "HTTP_FLOOD",
+        "rows_selected": 2,
+        "row_range": [
+          470521,
+          470523
+        ]
+      },
+      {
+        "pcap": "HTTP_FLOOD_20260821_004706.pcap",
+        "family": "HTTP_FLOOD",
+        "rows_selected": 2,
+        "row_range": [
+          470523,
+          470525
+        ]
+      },
+      {
+        "pcap": "HTTP_FLOOD_20260821_004710.pcap",
+        "family": "HTTP_FLOOD",
+        "rows_selected": 2,
+        "row_range": [
+          470525,
+          470527
+        ]
+      },
+      {
+        "pcap": "UDP_FLOOD_20260821_004728.pcap",
+        "family": "UDP_FLOOD",
+        "rows_selected": 15062,
+        "row_range": [
+          470535,
+          485597
+        ]
+      },
+      {
+        "pcap": "UDP_FLOOD_20260821_004755.pcap",
+        "family": "UDP_FLOOD",
+        "rows_selected": 23260,
+        "row_range": [
+          485597,
+          508857
+        ]
+      },
+      {
+        "pcap": "UDP_FLOOD_20260821_004842.pcap",
+        "family": "UDP_FLOOD",
+        "rows_selected": 23260,
+        "row_range": [
+          508857,
+          532117
+        ]
+      },
+      {
+        "pcap": "UDP_FLOOD_20260821_004951.pcap",
+        "family": "UDP_FLOOD",
+        "rows_selected": 23261,
+        "row_range": [
+          532117,
+          555378
+        ]
+      },
+      {
+        "pcap": "ICMP_FLOOD_20260821_005517.pcap",
+        "family": "ICMP_FLOOD",
+        "rows_selected": 9996,
+        "row_range": [
+          640170,
+          650166
+        ]
+      },
+      {
+        "pcap": "ICMP_FLOOD_20260821_005610.pcap",
+        "family": "ICMP_FLOOD",
+        "rows_selected": 15996,
+        "row_range": [
+          650166,
+          666162
+        ]
+      },
+      {
+        "pcap": "ICMP_FLOOD_20260821_005734.pcap",
+        "family": "ICMP_FLOOD",
+        "rows_selected": 21829,
+        "row_range": [
+          666162,
+          687991
+        ]
+      },
+      {
+        "pcap": "ICMP_FLOOD_20260821_005928.pcap",
+        "family": "ICMP_FLOOD",
+        "rows_selected": 27884,
+        "row_range": [
+          687991,
+          715875
+        ]
+      },
+      {
+        "pcap": "DNS_AMP_20260821_010826.pcap",
+        "family": "DNS_AMP",
+        "rows_selected": 1070,
+        "row_range": [
+          791374,
+          792444
+        ]
+      },
+      {
+        "pcap": "DNS_AMP_20260821_010900.pcap",
+        "family": "DNS_AMP",
+        "rows_selected": 2169,
+        "row_range": [
+          792444,
+          794613
+        ]
+      },
+      {
+        "pcap": "DNS_AMP_20260821_011004.pcap",
+        "family": "DNS_AMP",
+        "rows_selected": 3129,
+        "row_range": [
+          794613,
+          797742
+        ]
+      },
+      {
+        "pcap": "DNS_AMP_20260821_011138.pcap",
+        "family": "DNS_AMP",
+        "rows_selected": 4165,
+        "row_range": [
+          797742,
+          801907
+        ]
+      },
+      {
+        "pcap": "SQLI_20260821_012024.pcap",
+        "family": "SQLI",
+        "rows_selected": 18,
+        "row_range": [
+          812462,
+          812480
+        ]
+      },
+      {
+        "pcap": "SQLI_20260821_012029.pcap",
+        "family": "SQLI",
+        "rows_selected": 16,
+        "row_range": [
+          812480,
+          812496
+        ]
+      },
+      {
+        "pcap": "SQLI_20260821_012033.pcap",
+        "family": "SQLI",
+        "rows_selected": 16,
+        "row_range": [
+          812496,
+          812512
+        ]
+      },
+      {
+        "pcap": "SQLI_20260821_012037.pcap",
+        "family": "SQLI",
+        "rows_selected": 26,
+        "row_range": [
+          812512,
+          812538
+        ]
+      },
+      {
+        "pcap": "XSS_20260821_012057.pcap",
+        "family": "XSS",
+        "rows_selected": 561,
+        "row_range": [
+          812602,
+          813163
+        ]
+      },
+      {
+        "pcap": "XSS_20260821_012131.pcap",
+        "family": "XSS",
+        "rows_selected": 1108,
+        "row_range": [
+          813163,
+          814271
+        ]
+      },
+      {
+        "pcap": "XSS_20260821_012235.pcap",
+        "family": "XSS",
+        "rows_selected": 1728,
+        "row_range": [
+          814271,
+          815999
+        ]
+      },
+      {
+        "pcap": "XSS_20260821_012409.pcap",
+        "family": "XSS",
+        "rows_selected": 2304,
+        "row_range": [
+          815999,
+          818303
+        ]
+      },
+      {
+        "pcap": "FULL_PORTSCAN_20260821_013130.pcap",
+        "family": "FULL_PORTSCAN",
+        "rows_selected": 21204,
+        "row_range": [
+          824015,
+          845219
+        ]
+      },
+      {
+        "pcap": "FULL_PORTSCAN_20260821_013200.pcap",
+        "family": "FULL_PORTSCAN",
+        "rows_selected": 21205,
+        "row_range": [
+          845219,
+          866424
+        ]
+      },
+      {
+        "pcap": "FULL_PORTSCAN_20260821_013232.pcap",
+        "family": "FULL_PORTSCAN",
+        "rows_selected": 21204,
+        "row_range": [
+          866424,
+          887628
+        ]
+      },
+      {
+        "pcap": "FULL_PORTSCAN_20260821_013304.pcap",
+        "family": "FULL_PORTSCAN",
+        "rows_selected": 21205,
+        "row_range": [
+          887628,
+          908833
+        ]
+      },
+      {
+        "pcap": "BOT_C2_20260821_013613.pcap",
+        "family": "BOT_C2",
+        "rows_selected": 453,
+        "row_range": [
+          993651,
+          994104
+        ]
+      },
+      {
+        "pcap": "BOT_C2_20260821_013650.pcap",
+        "family": "BOT_C2",
+        "rows_selected": 690,
+        "row_range": [
+          994104,
+          994794
+        ]
+      },
+      {
+        "pcap": "BOT_C2_20260821_013757.pcap",
+        "family": "BOT_C2",
+        "rows_selected": 966,
+        "row_range": [
+          994794,
+          995760
+        ]
+      },
+      {
+        "pcap": "BOT_C2_20260821_013934.pcap",
+        "family": "BOT_C2",
+        "rows_selected": 1311,
+        "row_range": [
+          995760,
+          997071
+        ]
+      }
+    ],
+    "VAL": [
+      {
+        "pcap": "SYN_20260820_234448.pcap",
+        "family": "SYN",
+        "rows_selected": 21204,
+        "row_range": [
+          84818,
+          106022
+        ]
+      },
+      {
+        "pcap": "SYN_20260820_234535.pcap",
+        "family": "SYN",
+        "rows_selected": 21204,
+        "row_range": [
+          106022,
+          127226
+        ]
+      },
+      {
+        "pcap": "SSDP_20260820_235638.pcap",
+        "family": "SSDP",
+        "rows_selected": 758,
+        "row_range": [
+          177238,
+          177996
+        ]
+      },
+      {
+        "pcap": "SSDP_20260820_235712.pcap",
+        "family": "SSDP",
+        "rows_selected": 1537,
+        "row_range": [
+          177996,
+          179533
+        ]
+      },
+      {
+        "pcap": "TLS_20260821_000708.pcap",
+        "family": "TLS",
+        "rows_selected": 1382,
+        "row_range": [
+          198435,
+          199817
+        ]
+      },
+      {
+        "pcap": "TLS_20260821_000742.pcap",
+        "family": "TLS",
+        "rows_selected": 2648,
+        "row_range": [
+          199817,
+          202465
+        ]
+      },
+      {
+        "pcap": "MIRAI_20260821_001738.pcap",
+        "family": "MIRAI",
+        "rows_selected": 2331,
+        "row_range": [
+          235773,
+          238104
+        ]
+      },
+      {
+        "pcap": "MIRAI_20260821_001812.pcap",
+        "family": "MIRAI",
+        "rows_selected": 4874,
+        "row_range": [
+          238104,
+          242978
+        ]
+      },
+      {
+        "pcap": "NMAP_SCANS_20260821_002335.pcap",
+        "family": "NMAP_SCANS",
+        "rows_selected": 21204,
+        "row_range": [
+          344526,
+          365730
+        ]
+      },
+      {
+        "pcap": "NMAP_SCANS_20260821_002344.pcap",
+        "family": "NMAP_SCANS",
+        "rows_selected": 21204,
+        "row_range": [
+          365730,
+          386934
+        ]
+      },
+      {
+        "pcap": "SLOWLORIS_20260821_002930.pcap",
+        "family": "SLOWLORIS",
+        "rows_selected": 400,
+        "row_range": [
+          430944,
+          431344
+        ]
+      },
+      {
+        "pcap": "SLOWLORIS_20260821_003004.pcap",
+        "family": "SLOWLORIS",
+        "rows_selected": 400,
+        "row_range": [
+          431344,
+          431744
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_HEADERS_20260821_003513.pcap",
+        "family": "SLOWHTTP_HEADERS",
+        "rows_selected": 1002,
+        "row_range": [
+          436553,
+          437555
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_HEADERS_20260821_003519.pcap",
+        "family": "SLOWHTTP_HEADERS",
+        "rows_selected": 1002,
+        "row_range": [
+          437555,
+          438557
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_BODY_20260821_003604.pcap",
+        "family": "SLOWHTTP_BODY",
+        "rows_selected": 1002,
+        "row_range": [
+          444569,
+          445571
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_BODY_20260821_003611.pcap",
+        "family": "SLOWHTTP_BODY",
+        "rows_selected": 1003,
+        "row_range": [
+          445571,
+          446574
+        ]
+      },
+      {
+        "pcap": "HULK_20260821_004144.pcap",
+        "family": "HULK",
+        "rows_selected": 1110,
+        "row_range": [
+          459464,
+          460574
+        ]
+      },
+      {
+        "pcap": "HULK_20260821_004218.pcap",
+        "family": "HULK",
+        "rows_selected": 2230,
+        "row_range": [
+          460574,
+          462804
+        ]
+      },
+      {
+        "pcap": "HTTP_FLOOD_20260821_004714.pcap",
+        "family": "HTTP_FLOOD",
+        "rows_selected": 2,
+        "row_range": [
+          470527,
+          470529
+        ]
+      },
+      {
+        "pcap": "HTTP_FLOOD_20260821_004717.pcap",
+        "family": "HTTP_FLOOD",
+        "rows_selected": 2,
+        "row_range": [
+          470529,
+          470531
+        ]
+      },
+      {
+        "pcap": "UDP_FLOOD_20260821_005119.pcap",
+        "family": "UDP_FLOOD",
+        "rows_selected": 15010,
+        "row_range": [
+          555378,
+          570388
+        ]
+      },
+      {
+        "pcap": "UDP_FLOOD_20260821_005146.pcap",
+        "family": "UDP_FLOOD",
+        "rows_selected": 23260,
+        "row_range": [
+          570388,
+          593648
+        ]
+      },
+      {
+        "pcap": "ICMP_FLOOD_20260821_010151.pcap",
+        "family": "ICMP_FLOOD",
+        "rows_selected": 9926,
+        "row_range": [
+          715875,
+          725801
+        ]
+      },
+      {
+        "pcap": "ICMP_FLOOD_20260821_010245.pcap",
+        "family": "ICMP_FLOOD",
+        "rows_selected": 15926,
+        "row_range": [
+          725801,
+          741727
+        ]
+      },
+      {
+        "pcap": "DNS_AMP_20260821_011342.pcap",
+        "family": "DNS_AMP",
+        "rows_selected": 1042,
+        "row_range": [
+          801907,
+          802949
+        ]
+      },
+      {
+        "pcap": "DNS_AMP_20260821_011416.pcap",
+        "family": "DNS_AMP",
+        "rows_selected": 2102,
+        "row_range": [
+          802949,
+          805051
+        ]
+      },
+      {
+        "pcap": "SQLI_20260821_012041.pcap",
+        "family": "SQLI",
+        "rows_selected": 16,
+        "row_range": [
+          812538,
+          812554
+        ]
+      },
+      {
+        "pcap": "SQLI_20260821_012045.pcap",
+        "family": "SQLI",
+        "rows_selected": 16,
+        "row_range": [
+          812554,
+          812570
+        ]
+      },
+      {
+        "pcap": "XSS_20260821_012613.pcap",
+        "family": "XSS",
+        "rows_selected": 576,
+        "row_range": [
+          818303,
+          818879
+        ]
+      },
+      {
+        "pcap": "XSS_20260821_012647.pcap",
+        "family": "XSS",
+        "rows_selected": 1152,
+        "row_range": [
+          818879,
+          820031
+        ]
+      },
+      {
+        "pcap": "FULL_PORTSCAN_20260821_013343.pcap",
+        "family": "FULL_PORTSCAN",
+        "rows_selected": 21205,
+        "row_range": [
+          908833,
+          930038
+        ]
+      },
+      {
+        "pcap": "FULL_PORTSCAN_20260821_013417.pcap",
+        "family": "FULL_PORTSCAN",
+        "rows_selected": 21204,
+        "row_range": [
+          930038,
+          951242
+        ]
+      },
+      {
+        "pcap": "BOT_C2_20260821_014141.pcap",
+        "family": "BOT_C2",
+        "rows_selected": 322,
+        "row_range": [
+          997071,
+          997393
+        ]
+      },
+      {
+        "pcap": "BOT_C2_20260821_014216.pcap",
+        "family": "BOT_C2",
+        "rows_selected": 561,
+        "row_range": [
+          997393,
+          997954
+        ]
+      }
+    ],
+    "TEST": [
+      {
+        "pcap": "SYN_20260820_234700.pcap",
+        "family": "SYN",
+        "rows_selected": 21204,
+        "row_range": [
+          127226,
+          148430
+        ]
+      },
+      {
+        "pcap": "SYN_20260820_234855.pcap",
+        "family": "SYN",
+        "rows_selected": 21205,
+        "row_range": [
+          148430,
+          169635
+        ]
+      },
+      {
+        "pcap": "SSDP_20260820_235816.pcap",
+        "family": "SSDP",
+        "rows_selected": 2259,
+        "row_range": [
+          179533,
+          181792
+        ]
+      },
+      {
+        "pcap": "SSDP_20260820_235950.pcap",
+        "family": "SSDP",
+        "rows_selected": 2912,
+        "row_range": [
+          181792,
+          184704
+        ]
+      },
+      {
+        "pcap": "TLS_20260821_000845.pcap",
+        "family": "TLS",
+        "rows_selected": 4052,
+        "row_range": [
+          202465,
+          206517
+        ]
+      },
+      {
+        "pcap": "TLS_20260821_001019.pcap",
+        "family": "TLS",
+        "rows_selected": 5283,
+        "row_range": [
+          206517,
+          211800
+        ]
+      },
+      {
+        "pcap": "MIRAI_20260821_001916.pcap",
+        "family": "MIRAI",
+        "rows_selected": 7196,
+        "row_range": [
+          242978,
+          250174
+        ]
+      },
+      {
+        "pcap": "MIRAI_20260821_002050.pcap",
+        "family": "MIRAI",
+        "rows_selected": 9535,
+        "row_range": [
+          250174,
+          259709
+        ]
+      },
+      {
+        "pcap": "NMAP_SCANS_20260821_002354.pcap",
+        "family": "NMAP_SCANS",
+        "rows_selected": 21205,
+        "row_range": [
+          386934,
+          408139
+        ]
+      },
+      {
+        "pcap": "NMAP_SCANS_20260821_002404.pcap",
+        "family": "NMAP_SCANS",
+        "rows_selected": 21205,
+        "row_range": [
+          408139,
+          429344
+        ]
+      },
+      {
+        "pcap": "SLOWLORIS_20260821_003109.pcap",
+        "family": "SLOWLORIS",
+        "rows_selected": 400,
+        "row_range": [
+          431744,
+          432144
+        ]
+      },
+      {
+        "pcap": "SLOWLORIS_20260821_003243.pcap",
+        "family": "SLOWLORIS",
+        "rows_selected": 400,
+        "row_range": [
+          432144,
+          432544
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_HEADERS_20260821_003526.pcap",
+        "family": "SLOWHTTP_HEADERS",
+        "rows_selected": 1002,
+        "row_range": [
+          438557,
+          439559
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_HEADERS_20260821_003532.pcap",
+        "family": "SLOWHTTP_HEADERS",
+        "rows_selected": 1002,
+        "row_range": [
+          439559,
+          440561
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_BODY_20260821_003617.pcap",
+        "family": "SLOWHTTP_BODY",
+        "rows_selected": 1002,
+        "row_range": [
+          446574,
+          447576
+        ]
+      },
+      {
+        "pcap": "SLOWHTTP_BODY_20260821_003624.pcap",
+        "family": "SLOWHTTP_BODY",
+        "rows_selected": 1002,
+        "row_range": [
+          447576,
+          448578
+        ]
+      },
+      {
+        "pcap": "HULK_20260821_004322.pcap",
+        "family": "HULK",
+        "rows_selected": 3266,
+        "row_range": [
+          462804,
+          466070
+        ]
+      },
+      {
+        "pcap": "HULK_20260821_004455.pcap",
+        "family": "HULK",
+        "rows_selected": 4449,
+        "row_range": [
+          466070,
+          470519
+        ]
+      },
+      {
+        "pcap": "HTTP_FLOOD_20260821_004721.pcap",
+        "family": "HTTP_FLOOD",
+        "rows_selected": 2,
+        "row_range": [
+          470531,
+          470533
+        ]
+      },
+      {
+        "pcap": "HTTP_FLOOD_20260821_004725.pcap",
+        "family": "HTTP_FLOOD",
+        "rows_selected": 2,
+        "row_range": [
+          470533,
+          470535
+        ]
+      },
+      {
+        "pcap": "UDP_FLOOD_20260821_005235.pcap",
+        "family": "UDP_FLOOD",
+        "rows_selected": 23261,
+        "row_range": [
+          593648,
+          616909
+        ]
+      },
+      {
+        "pcap": "UDP_FLOOD_20260821_005344.pcap",
+        "family": "UDP_FLOOD",
+        "rows_selected": 23261,
+        "row_range": [
+          616909,
+          640170
+        ]
+      },
+      {
+        "pcap": "ICMP_FLOOD_20260821_010409.pcap",
+        "family": "ICMP_FLOOD",
+        "rows_selected": 21902,
+        "row_range": [
+          741727,
+          763629
+        ]
+      },
+      {
+        "pcap": "ICMP_FLOOD_20260821_010602.pcap",
+        "family": "ICMP_FLOOD",
+        "rows_selected": 27745,
+        "row_range": [
+          763629,
+          791374
+        ]
+      },
+      {
+        "pcap": "DNS_AMP_20260821_011520.pcap",
+        "family": "DNS_AMP",
+        "rows_selected": 3192,
+        "row_range": [
+          805051,
+          808243
+        ]
+      },
+      {
+        "pcap": "DNS_AMP_20260821_011654.pcap",
+        "family": "DNS_AMP",
+        "rows_selected": 4219,
+        "row_range": [
+          808243,
+          812462
+        ]
+      },
+      {
+        "pcap": "SQLI_20260821_012049.pcap",
+        "family": "SQLI",
+        "rows_selected": 16,
+        "row_range": [
+          812570,
+          812586
+        ]
+      },
+      {
+        "pcap": "SQLI_20260821_012053.pcap",
+        "family": "SQLI",
+        "rows_selected": 16,
+        "row_range": [
+          812586,
+          812602
+        ]
+      },
+      {
+        "pcap": "XSS_20260821_012751.pcap",
+        "family": "XSS",
+        "rows_selected": 1680,
+        "row_range": [
+          820031,
+          821711
+        ]
+      },
+      {
+        "pcap": "XSS_20260821_012925.pcap",
+        "family": "XSS",
+        "rows_selected": 2304,
+        "row_range": [
+          821711,
+          824015
+        ]
+      },
+      {
+        "pcap": "FULL_PORTSCAN_20260821_013503.pcap",
+        "family": "FULL_PORTSCAN",
+        "rows_selected": 21205,
+        "row_range": [
+          951242,
+          972447
+        ]
+      },
+      {
+        "pcap": "FULL_PORTSCAN_20260821_013545.pcap",
+        "family": "FULL_PORTSCAN",
+        "rows_selected": 21204,
+        "row_range": [
+          972447,
+          993651
+        ]
+      },
+      {
+        "pcap": "BOT_C2_20260821_014323.pcap",
+        "family": "BOT_C2",
+        "rows_selected": 995,
+        "row_range": [
+          997954,
+          998949
+        ]
+      },
+      {
+        "pcap": "BOT_C2_20260821_014500.pcap",
+        "family": "BOT_C2",
+        "rows_selected": 1051,
+        "row_range": [
+          998949,
+          1000000
+        ]
+      }
+    ]
+  },
+  "attack_family_distribution": {
+    "TRAIN": {
+      "SYN": 84818,
+      "SSDP": 7603,
+      "TLS": 13731,
+      "MIRAI": 23973,
+      "NMAP_SCANS": 84817,
+      "SLOWLORIS": 1600,
+      "SLOWHTTP_HEADERS": 4009,
+      "SLOWHTTP_BODY": 4008,
+      "HULK": 10886,
+      "HTTP_FLOOD": 8,
+      "UDP_FLOOD": 84843,
+      "ICMP_FLOOD": 75705,
+      "DNS_AMP": 10533,
+      "SQLI": 76,
+      "XSS": 5701,
+      "FULL_PORTSCAN": 84818,
+      "BOT_C2": 3420
+    },
+    "VAL": {
+      "SYN": 42408,
+      "SSDP": 2295,
+      "TLS": 4030,
+      "MIRAI": 7205,
+      "NMAP_SCANS": 42408,
+      "SLOWLORIS": 800,
+      "SLOWHTTP_HEADERS": 2004,
+      "SLOWHTTP_BODY": 2005,
+      "HULK": 3340,
+      "HTTP_FLOOD": 4,
+      "UDP_FLOOD": 38270,
+      "ICMP_FLOOD": 25852,
+      "DNS_AMP": 3144,
+      "SQLI": 32,
+      "XSS": 1728,
+      "FULL_PORTSCAN": 42409,
+      "BOT_C2": 883
+    },
+    "TEST": {
+      "SYN": 42409,
+      "SSDP": 5171,
+      "TLS": 9335,
+      "MIRAI": 16731,
+      "NMAP_SCANS": 42410,
+      "SLOWLORIS": 800,
+      "SLOWHTTP_HEADERS": 2004,
+      "SLOWHTTP_BODY": 2004,
+      "HULK": 7715,
+      "HTTP_FLOOD": 4,
+      "UDP_FLOOD": 46522,
+      "ICMP_FLOOD": 49647,
+      "DNS_AMP": 7411,
+      "SQLI": 32,
+      "XSS": 3984,
+      "FULL_PORTSCAN": 42409,
+      "BOT_C2": 2046
+    }
+  }
+}

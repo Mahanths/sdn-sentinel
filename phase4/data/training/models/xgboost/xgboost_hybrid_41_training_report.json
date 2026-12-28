@@ -1,0 +1,375 @@
+{
+  "metrics": {
+    "frozen_threshold": 0.8500000000000002,
+    "accuracy": 0.9989036233754323,
+    "precision": 0.9990672622776174,
+    "recall": 0.9985832910605666,
+    "f1": 0.9988252180431881,
+    "fpr": 0.000816,
+    "fnr": 0.0014167089394334078,
+    "roc_auc": 0.9999862796583447,
+    "pr_auc": 0.9999845837295318,
+    "confusion_matrix": {
+      "tn": 249796,
+      "fp": 204,
+      "fn": 310,
+      "tp": 218507
+    }
+  },
+  "training_time_sec": 35.292072772979736,
+  "inference_latency_val_sec": 0.5006577968597412,
+  "inference_throughput_val_rows_per_sec": 936402.0753108108,
+  "feature_importance": [
+    {
+      "feature": "VarLen",
+      "gain": 63854.8828125,
+      "relative_importance": 0.9446586702483448
+    },
+    {
+      "feature": "W_PktsPerSec",
+      "gain": 1598.2100830078125,
+      "relative_importance": 0.02364365801476518
+    },
+    {
+      "feature": "W_UniqueSrcPort",
+      "gain": 273.234619140625,
+      "relative_importance": 0.00404218817128059
+    },
+    {
+      "feature": "W_Entropy",
+      "gain": 234.6597137451172,
+      "relative_importance": 0.0034715173434462193
+    },
+    {
+      "feature": "MeanLen",
+      "gain": 229.32733154296875,
+      "relative_importance": 0.003392630955147165
+    },
+    {
+      "feature": "MinIAT",
+      "gain": 137.5879669189453,
+      "relative_importance": 0.002035453831361209
+    },
+    {
+      "feature": "IsRST",
+      "gain": 124.00347137451172,
+      "relative_importance": 0.0018344870308319452
+    },
+    {
+      "feature": "F41_IF_Score",
+      "gain": 112.32857513427734,
+      "relative_importance": 0.001661770529417769
+    },
+    {
+      "feature": "W_NewFlows",
+      "gain": 82.66389465332031,
+      "relative_importance": 0.0012229161085464929
+    },
+    {
+      "feature": "W_UniqueDstPort",
+      "gain": 61.09381866455078,
+      "relative_importance": 0.0009038119397934343
+    },
+    {
+      "feature": "BwdCount",
+      "gain": 56.509254455566406,
+      "relative_importance": 0.0008359886483147826
+    },
+    {
+      "feature": "TCPWin",
+      "gain": 56.250911712646484,
+      "relative_importance": 0.0008321667681194709
+    },
+    {
+      "feature": "W_UDPPerSec",
+      "gain": 53.202720642089844,
+      "relative_importance": 0.0007870723290327981
+    },
+    {
+      "feature": "W_FlowDensity",
+      "gain": 52.45315933227539,
+      "relative_importance": 0.0007759834418716064
+    },
+    {
+      "feature": "MinLen",
+      "gain": 43.296085357666016,
+      "relative_importance": 0.0006405151903735883
+    },
+    {
+      "feature": "W_RSTPerSec",
+      "gain": 42.36689376831055,
+      "relative_importance": 0.0006267688822990138
+    },
+    {
+      "feature": "Bytes",
+      "gain": 38.080177307128906,
+      "relative_importance": 0.0005633519015828762
+    },
+    {
+      "feature": "PktCount",
+      "gain": 36.566627502441406,
+      "relative_importance": 0.0005409606938494114
+    },
+    {
+      "feature": "TransHdrLen",
+      "gain": 36.060760498046875,
+      "relative_importance": 0.000533476980300096
+    },
+    {
+      "feature": "W_1PktRatio",
+      "gain": 34.876953125,
+      "relative_importance": 0.0005159639280541723
+    },
+    {
+      "feature": "PktLen",
+      "gain": 34.71952438354492,
+      "relative_importance": 0.0005136349530563087
+    },
+    {
+      "feature": "MaxLen",
+      "gain": 34.49800491333008,
+      "relative_importance": 0.000510357830321909
+    },
+    {
+      "feature": "W_SYNRatio",
+      "gain": 34.3485107421875,
+      "relative_importance": 0.0005081462380567396
+    },
+    {
+      "feature": "W_UniqueSrcIP",
+      "gain": 31.739501953125,
+      "relative_importance": 0.000469548989658696
+    },
+    {
+      "feature": "Dur",
+      "gain": 30.88017463684082,
+      "relative_importance": 0.00045683624218889433
+    },
+    {
+      "feature": "W_ACKPerSec",
+      "gain": 28.2277774810791,
+      "relative_importance": 0.0004175971134054355
+    },
+    {
+      "feature": "W_SYNPerSec",
+      "gain": 27.1351261138916,
+      "relative_importance": 0.0004014326081693485
+    },
+    {
+      "feature": "MaxIAT",
+      "gain": 25.660594940185547,
+      "relative_importance": 0.000379618635667308
+    },
+    {
+      "feature": "BwdPSH",
+      "gain": 25.529752731323242,
+      "relative_importance": 0.00037768297747497906
+    },
+    {
+      "feature": "TTL",
+      "gain": 25.46663475036621,
+      "relative_importance": 0.00037674922040999923
+    },
+    {
+      "feature": "FwdCount",
+      "gain": 25.427621841430664,
+      "relative_importance": 0.00037617206982958415
+    },
+    {
+      "feature": "W_ICMPPerSec",
+      "gain": 25.276569366455078,
+      "relative_importance": 0.0003739374242729216
+    },
+    {
+      "feature": "W_BytesPerSec",
+      "gain": 18.925413131713867,
+      "relative_importance": 0.0002799794599169735
+    },
+    {
+      "feature": "IsACK",
+      "gain": 16.437177658081055,
+      "relative_importance": 0.0002431689121521501
+    },
+    {
+      "feature": "Proto",
+      "gain": 11.550564765930176,
+      "relative_importance": 0.0001708771619617634
+    },
+    {
+      "feature": "IsSYN",
+      "gain": 11.40079402923584,
+      "relative_importance": 0.0001686614782311515
+    },
+    {
+      "feature": "FwdPSH",
+      "gain": 10.767237663269043,
+      "relative_importance": 0.00015928874919555127
+    },
+    {
+      "feature": "IsPSH",
+      "gain": 9.647586822509766,
+      "relative_importance": 0.00014272481817276893
+    },
+    {
+      "feature": "MeanIAT",
+      "gain": 6.9882683753967285,
+      "relative_importance": 0.00010338329693948703
+    },
+    {
+      "feature": "W_ICMPRatio",
+      "gain": 3.437166929244995,
+      "relative_importance": 5.0848884185353994e-05
+    },
+    {
+      "feature": "IPHdrLen",
+      "gain": 0.0,
+      "relative_importance": 0.0
+    }
+  ],
+  "threshold_sweep": [
+    {
+      "threshold": 0.1,
+      "fpr": 0.018008,
+      "fnr": 0.00013710086510645883,
+      "precision": 0.9798377886953679,
+      "recall": 0.9998628991348936,
+      "f1": 0.9897490647039398
+    },
+    {
+      "threshold": 0.15000000000000002,
+      "fpr": 0.015416,
+      "fnr": 0.00018280115347527843,
+      "precision": 0.982688843871698,
+      "recall": 0.9998171988465248,
+      "f1": 0.9911790290136098
+    },
+    {
+      "threshold": 0.20000000000000004,
+      "fpr": 0.014096,
+      "fnr": 0.0002924818455604455,
+      "precision": 0.9841459080336697,
+      "recall": 0.9997075181544396,
+      "f1": 0.9918656794243403
+    },
+    {
+      "threshold": 0.25000000000000006,
+      "fpr": 0.013132,
+      "fnr": 0.00037474236462432077,
+      "precision": 0.985212910664901,
+      "recall": 0.9996252576353757,
+      "f1": 0.9923667585377749
+    },
+    {
+      "threshold": 0.30000000000000004,
+      "fpr": 0.009764,
+      "fnr": 0.00042501268183002235,
+      "precision": 0.9889629914317365,
+      "recall": 0.99957498731817,
+      "f1": 0.994240673482097
+    },
+    {
+      "threshold": 0.3500000000000001,
+      "fpr": 0.009556,
+      "fnr": 0.000461572912525078,
+      "precision": 0.9891951787612221,
+      "recall": 0.9995384270874749,
+      "f1": 0.9943399057105577
+    },
+    {
+      "threshold": 0.40000000000000013,
+      "fpr": 0.009428,
+      "fnr": 0.0005255533162414255,
+      "precision": 0.9893376881285086,
+      "recall": 0.9994744466837586,
+      "f1": 0.9943802344297029
+    },
+    {
+      "threshold": 0.45000000000000007,
+      "fpr": 0.007916,
+      "fnr": 0.000580393662284009,
+      "precision": 0.9910318168841115,
+      "recall": 0.999419606337716,
+      "f1": 0.9952080384813168
+    },
+    {
+      "threshold": 0.5000000000000001,
+      "fpr": 0.006852,
+      "fnr": 0.0006078138353053007,
+      "precision": 0.9922276619010241,
+      "recall": 0.9993921861646947,
+      "f1": 0.9957970374350544
+    },
+    {
+      "threshold": 0.5500000000000002,
+      "fpr": 0.005612,
+      "fnr": 0.0006398040371634744,
+      "precision": 0.9936250454380225,
+      "recall": 0.9993601959628365,
+      "f1": 0.9964843687698937
+    },
+    {
+      "threshold": 0.6000000000000002,
+      "fpr": 0.0046,
+      "fnr": 0.0006672242101847663,
+      "precision": 0.9947684707102598,
+      "recall": 0.9993327757898153,
+      "f1": 0.9970453996233797
+    },
+    {
+      "threshold": 0.6500000000000001,
+      "fpr": 0.004428,
+      "fnr": 0.0008363152771493988,
+      "precision": 0.9949622510136934,
+      "recall": 0.9991636847228506,
+      "f1": 0.9970585418576334
+    },
+    {
+      "threshold": 0.7000000000000002,
+      "fpr": 0.003512,
+      "fnr": 0.0009734161422558577,
+      "precision": 0.9959996719548756,
+      "recall": 0.9990265838577441,
+      "f1": 0.9975108316468895
+    },
+    {
+      "threshold": 0.7500000000000002,
+      "fpr": 0.003288,
+      "fnr": 0.0011013769496885525,
+      "precision": 0.9962533842605675,
+      "recall": 0.9988986230503114,
+      "f1": 0.9975742500827219
+    },
+    {
+      "threshold": 0.8000000000000002,
+      "fpr": 0.001916,
+      "fnr": 0.0012247677282843654,
+      "precision": 0.9978130649962562,
+      "recall": 0.9987752322717156,
+      "f1": 0.99829391679704
+    },
+    {
+      "threshold": 0.8500000000000002,
+      "fpr": 0.000816,
+      "fnr": 0.0014167089394334078,
+      "precision": 0.9990672622776174,
+      "recall": 0.9985832910605666,
+      "f1": 0.9988252180431881
+    },
+    {
+      "threshold": 0.9000000000000002,
+      "fpr": 0.000656,
+      "fnr": 0.0016497804101143878,
+      "precision": 0.9992498399048577,
+      "recall": 0.9983502195898856,
+      "f1": 0.9987998271751132
+    },
+    {
+      "threshold": 0.9500000000000003,
+      "fpr": 0.000504,
+      "fnr": 0.0020245227747387085,
+      "precision": 0.9994233409610984,
+      "recall": 0.9979754772252613,
+      "f1": 0.9986988843333325
+    }
+  ]
+}

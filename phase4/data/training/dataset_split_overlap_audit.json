@@ -1,0 +1,474 @@
+{
+  "overlap_train_val": {
+    "unique_overlapping_vectors": 13180,
+    "rows_affected_split1": 114667,
+    "rows_affected_split2": 80657,
+    "pct_split1": 11.460408235878502,
+    "pct_split2": 17.20436758905927,
+    "class_dist": {
+      "Attack": 192835,
+      "Benign": 2489
+    },
+    "prov_dist": {
+      "UDP_FLOOD": 61497,
+      "SYN": 59814,
+      "FULL_PORTSCAN": 15041,
+      "DNS_AMP": 12897,
+      "TLS": 10650,
+      "HULK": 9790,
+      "SSDP": 7410,
+      "XSS": 4569,
+      "SLOWHTTP_HEADERS": 3289,
+      "SLOWHTTP_BODY": 3026,
+      "BENIGN_SESSION_001_002": 1751,
+      "BOT_C2": 1380,
+      "SLOWLORIS": 1203,
+      "MIRAI": 1155,
+      "NMAP_SCANS": 1047,
+      "BENIGN_SESSION_003": 738,
+      "SQLI": 55,
+      "HTTP_FLOOD": 6,
+      "ICMP_FLOOD": 6
+    }
+  },
+  "overlap_train_test": {
+    "unique_overlapping_vectors": 13810,
+    "rows_affected_split1": 139946,
+    "rows_affected_split2": 98476,
+    "pct_split1": 13.98692118027203,
+    "pct_split2": 18.558177576257833,
+    "class_dist": {
+      "Attack": 236688,
+      "Benign": 1734
+    },
+    "prov_dist": {
+      "UDP_FLOOD": 92890,
+      "SYN": 57042,
+      "DNS_AMP": 17243,
+      "TLS": 14248,
+      "FULL_PORTSCAN": 13262,
+      "HULK": 12963,
+      "SSDP": 10218,
+      "XSS": 6398,
+      "SLOWHTTP_BODY": 3242,
+      "SLOWHTTP_HEADERS": 2897,
+      "MIRAI": 2138,
+      "BOT_C2": 1846,
+      "BENIGN_SESSION_001_002": 1479,
+      "SLOWLORIS": 1204,
+      "NMAP_SCANS": 1029,
+      "BENIGN_SESSION_004": 255,
+      "SQLI": 56,
+      "HTTP_FLOOD": 6,
+      "ICMP_FLOOD": 6
+    }
+  },
+  "overlap_val_test": {
+    "unique_overlapping_vectors": 8712,
+    "rows_affected_split1": 75061,
+    "rows_affected_split2": 76842,
+    "pct_split1": 16.010724867059,
+    "pct_split2": 14.481167810581304,
+    "class_dist": {
+      "Attack": 150993,
+      "Benign": 910
+    },
+    "prov_dist": {
+      "UDP_FLOOD": 65663,
+      "SYN": 36206,
+      "DNS_AMP": 9819,
+      "FULL_PORTSCAN": 8474,
+      "TLS": 7508,
+      "HULK": 7226,
+      "SSDP": 5482,
+      "XSS": 3537,
+      "SLOWHTTP_BODY": 1911,
+      "SLOWHTTP_HEADERS": 1815,
+      "BOT_C2": 1053,
+      "SLOWLORIS": 811,
+      "MIRAI": 754,
+      "NMAP_SCANS": 694,
+      "BENIGN_SESSION_003": 650,
+      "BENIGN_SESSION_004": 260,
+      "SQLI": 32,
+      "HTTP_FLOOD": 4,
+      "ICMP_FLOOD": 4
+    }
+  },
+  "pcap_audit": {
+    "SYN": {
+      "pcaps": [
+        "SYN_20260820_233820.pcap",
+        "SYN_20260820_233904.pcap",
+        "SYN_20260820_234028.pcap",
+        "SYN_20260820_234223.pcap",
+        "SYN_20260820_234448.pcap",
+        "SYN_20260820_234535.pcap",
+        "SYN_20260820_234700.pcap",
+        "SYN_20260820_234855.pcap"
+      ],
+      "rows": [
+        21204,
+        21204,
+        21205,
+        21205,
+        21204,
+        21204,
+        21204,
+        21205
+      ]
+    },
+    "SSDP": {
+      "pcaps": [
+        "SSDP_20260820_235121.pcap",
+        "SSDP_20260820_235156.pcap",
+        "SSDP_20260820_235300.pcap",
+        "SSDP_20260820_235434.pcap",
+        "SSDP_20260820_235638.pcap",
+        "SSDP_20260820_235712.pcap",
+        "SSDP_20260820_235816.pcap",
+        "SSDP_20260820_235950.pcap"
+      ],
+      "rows": [
+        796,
+        1555,
+        2231,
+        3021,
+        758,
+        1537,
+        2259,
+        2912
+      ]
+    },
+    "TLS": {
+      "pcaps": [
+        "TLS_20260821_000154.pcap",
+        "TLS_20260821_000227.pcap",
+        "TLS_20260821_000331.pcap",
+        "TLS_20260821_000504.pcap",
+        "TLS_20260821_000708.pcap",
+        "TLS_20260821_000742.pcap",
+        "TLS_20260821_000845.pcap",
+        "TLS_20260821_001019.pcap"
+      ],
+      "rows": [
+        1312,
+        2756,
+        4113,
+        5550,
+        1382,
+        2648,
+        4052,
+        5283
+      ]
+    },
+    "MIRAI": {
+      "pcaps": [
+        "MIRAI_20260821_001222.pcap",
+        "MIRAI_20260821_001256.pcap",
+        "MIRAI_20260821_001400.pcap",
+        "MIRAI_20260821_001534.pcap",
+        "MIRAI_20260821_001738.pcap",
+        "MIRAI_20260821_001812.pcap",
+        "MIRAI_20260821_001916.pcap",
+        "MIRAI_20260821_002050.pcap"
+      ],
+      "rows": [
+        2383,
+        4854,
+        7192,
+        9544,
+        2331,
+        4874,
+        7196,
+        9535
+      ]
+    },
+    "NMAP_SCANS": {
+      "pcaps": [
+        "NMAP_SCANS_20260821_002254.pcap",
+        "NMAP_SCANS_20260821_002305.pcap",
+        "NMAP_SCANS_20260821_002316.pcap",
+        "NMAP_SCANS_20260821_002326.pcap",
+        "NMAP_SCANS_20260821_002335.pcap",
+        "NMAP_SCANS_20260821_002344.pcap",
+        "NMAP_SCANS_20260821_002354.pcap",
+        "NMAP_SCANS_20260821_002404.pcap"
+      ],
+      "rows": [
+        21204,
+        21204,
+        21204,
+        21205,
+        21204,
+        21204,
+        21205,
+        21205
+      ]
+    },
+    "SLOWLORIS": {
+      "pcaps": [
+        "SLOWLORIS_20260821_002414.pcap",
+        "SLOWLORIS_20260821_002448.pcap",
+        "SLOWLORIS_20260821_002552.pcap",
+        "SLOWLORIS_20260821_002726.pcap",
+        "SLOWLORIS_20260821_002930.pcap",
+        "SLOWLORIS_20260821_003004.pcap",
+        "SLOWLORIS_20260821_003109.pcap",
+        "SLOWLORIS_20260821_003243.pcap"
+      ],
+      "rows": [
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400,
+        400
+      ]
+    },
+    "SLOWHTTP_HEADERS": {
+      "pcaps": [
+        "SLOWHTTP_HEADERS_20260821_003447.pcap",
+        "SLOWHTTP_HEADERS_20260821_003453.pcap",
+        "SLOWHTTP_HEADERS_20260821_003500.pcap",
+        "SLOWHTTP_HEADERS_20260821_003507.pcap",
+        "SLOWHTTP_HEADERS_20260821_003513.pcap",
+        "SLOWHTTP_HEADERS_20260821_003519.pcap",
+        "SLOWHTTP_HEADERS_20260821_003526.pcap",
+        "SLOWHTTP_HEADERS_20260821_003532.pcap"
+      ],
+      "rows": [
+        1002,
+        1002,
+        1003,
+        1002,
+        1002,
+        1002,
+        1002,
+        1002
+      ]
+    },
+    "SLOWHTTP_BODY": {
+      "pcaps": [
+        "SLOWHTTP_BODY_20260821_003539.pcap",
+        "SLOWHTTP_BODY_20260821_003545.pcap",
+        "SLOWHTTP_BODY_20260821_003551.pcap",
+        "SLOWHTTP_BODY_20260821_003558.pcap",
+        "SLOWHTTP_BODY_20260821_003604.pcap",
+        "SLOWHTTP_BODY_20260821_003611.pcap",
+        "SLOWHTTP_BODY_20260821_003617.pcap",
+        "SLOWHTTP_BODY_20260821_003624.pcap"
+      ],
+      "rows": [
+        1002,
+        1002,
+        1002,
+        1002,
+        1002,
+        1003,
+        1002,
+        1002
+      ]
+    },
+    "HULK": {
+      "pcaps": [
+        "HULK_20260821_003630.pcap",
+        "HULK_20260821_003704.pcap",
+        "HULK_20260821_003807.pcap",
+        "HULK_20260821_003941.pcap",
+        "HULK_20260821_004144.pcap",
+        "HULK_20260821_004218.pcap",
+        "HULK_20260821_004322.pcap",
+        "HULK_20260821_004455.pcap"
+      ],
+      "rows": [
+        1110,
+        2144,
+        3186,
+        4446,
+        1110,
+        2230,
+        3266,
+        4449
+      ]
+    },
+    "HTTP_FLOOD": {
+      "pcaps": [
+        "HTTP_FLOOD_20260821_004659.pcap",
+        "HTTP_FLOOD_20260821_004703.pcap",
+        "HTTP_FLOOD_20260821_004706.pcap",
+        "HTTP_FLOOD_20260821_004710.pcap",
+        "HTTP_FLOOD_20260821_004714.pcap",
+        "HTTP_FLOOD_20260821_004717.pcap",
+        "HTTP_FLOOD_20260821_004721.pcap",
+        "HTTP_FLOOD_20260821_004725.pcap"
+      ],
+      "rows": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "UDP_FLOOD": {
+      "pcaps": [
+        "UDP_FLOOD_20260821_004728.pcap",
+        "UDP_FLOOD_20260821_004755.pcap",
+        "UDP_FLOOD_20260821_004842.pcap",
+        "UDP_FLOOD_20260821_004951.pcap",
+        "UDP_FLOOD_20260821_005119.pcap",
+        "UDP_FLOOD_20260821_005146.pcap",
+        "UDP_FLOOD_20260821_005235.pcap",
+        "UDP_FLOOD_20260821_005344.pcap"
+      ],
+      "rows": [
+        15062,
+        23260,
+        23260,
+        23261,
+        15010,
+        23260,
+        23261,
+        23261
+      ]
+    },
+    "ICMP_FLOOD": {
+      "pcaps": [
+        "ICMP_FLOOD_20260821_005517.pcap",
+        "ICMP_FLOOD_20260821_005610.pcap",
+        "ICMP_FLOOD_20260821_005734.pcap",
+        "ICMP_FLOOD_20260821_005928.pcap",
+        "ICMP_FLOOD_20260821_010151.pcap",
+        "ICMP_FLOOD_20260821_010245.pcap",
+        "ICMP_FLOOD_20260821_010409.pcap",
+        "ICMP_FLOOD_20260821_010602.pcap"
+      ],
+      "rows": [
+        9996,
+        15996,
+        21829,
+        27884,
+        9926,
+        15926,
+        21902,
+        27745
+      ]
+    },
+    "DNS_AMP": {
+      "pcaps": [
+        "DNS_AMP_20260821_010826.pcap",
+        "DNS_AMP_20260821_010900.pcap",
+        "DNS_AMP_20260821_011004.pcap",
+        "DNS_AMP_20260821_011138.pcap",
+        "DNS_AMP_20260821_011342.pcap",
+        "DNS_AMP_20260821_011416.pcap",
+        "DNS_AMP_20260821_011520.pcap",
+        "DNS_AMP_20260821_011654.pcap"
+      ],
+      "rows": [
+        1070,
+        2169,
+        3129,
+        4165,
+        1042,
+        2102,
+        3192,
+        4219
+      ]
+    },
+    "SQLI": {
+      "pcaps": [
+        "SQLI_20260821_012024.pcap",
+        "SQLI_20260821_012029.pcap",
+        "SQLI_20260821_012033.pcap",
+        "SQLI_20260821_012037.pcap",
+        "SQLI_20260821_012041.pcap",
+        "SQLI_20260821_012045.pcap",
+        "SQLI_20260821_012049.pcap",
+        "SQLI_20260821_012053.pcap"
+      ],
+      "rows": [
+        18,
+        16,
+        16,
+        26,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    "XSS": {
+      "pcaps": [
+        "XSS_20260821_012057.pcap",
+        "XSS_20260821_012131.pcap",
+        "XSS_20260821_012235.pcap",
+        "XSS_20260821_012409.pcap",
+        "XSS_20260821_012613.pcap",
+        "XSS_20260821_012647.pcap",
+        "XSS_20260821_012751.pcap",
+        "XSS_20260821_012925.pcap"
+      ],
+      "rows": [
+        561,
+        1108,
+        1728,
+        2304,
+        576,
+        1152,
+        1680,
+        2304
+      ]
+    },
+    "FULL_PORTSCAN": {
+      "pcaps": [
+        "FULL_PORTSCAN_20260821_013130.pcap",
+        "FULL_PORTSCAN_20260821_013200.pcap",
+        "FULL_PORTSCAN_20260821_013232.pcap",
+        "FULL_PORTSCAN_20260821_013304.pcap",
+        "FULL_PORTSCAN_20260821_013343.pcap",
+        "FULL_PORTSCAN_20260821_013417.pcap",
+        "FULL_PORTSCAN_20260821_013503.pcap",
+        "FULL_PORTSCAN_20260821_013545.pcap"
+      ],
+      "rows": [
+        21204,
+        21205,
+        21204,
+        21205,
+        21205,
+        21204,
+        21205,
+        21204
+      ]
+    },
+    "BOT_C2": {
+      "pcaps": [
+        "BOT_C2_20260821_013613.pcap",
+        "BOT_C2_20260821_013650.pcap",
+        "BOT_C2_20260821_013757.pcap",
+        "BOT_C2_20260821_013934.pcap",
+        "BOT_C2_20260821_014141.pcap",
+        "BOT_C2_20260821_014216.pcap",
+        "BOT_C2_20260821_014323.pcap",
+        "BOT_C2_20260821_014500.pcap"
+      ],
+      "rows": [
+        453,
+        690,
+        966,
+        1311,
+        322,
+        561,
+        995,
+        1051
+      ]
+    }
+  }
+}

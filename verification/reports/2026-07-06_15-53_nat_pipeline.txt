@@ -1,0 +1,24 @@
+======================================================================
+  SDN SENTINEL — NAT & Internet Pipeline Verification
+  Read-only (temporary namespace used). Safe to run repeatedly.
+  Report File: /home/mahanth-s/sdnproject/verification/reports/2026-07-06_15-53_nat_pipeline.txt
+======================================================================
+
+  ── NAT Pipeline Checks ──
+
+  Host WAN Interface detected                ✅ PASS     ens33
+  MASQUERADE rule present for WAN            ✅ PASS     Rule found
+  Test NS -> Gateway (10.10.10.1)            ✅ PASS     OK
+  Test NS -> Internet (8.8.8.8) via NAT      ✅ PASS     OK
+
+  ── Diagnostics (iptables FORWARD chain) ──
+  -P FORWARD DROP
+  -A FORWARD -j SDN_SENTINEL
+  -A FORWARD -j DOCKER-USER
+  -A FORWARD -j DOCKER-FORWARD
+  -A FORWARD -i ovs-router -o ens33 -j ACCEPT
+  -A FORWARD -i ens33 -o ovs-router -m state --state RELATED,ESTABLISHED -j ACCEPT
+
+======================================================================
+  Overall: PASS=4 FAIL=0
+======================================================================

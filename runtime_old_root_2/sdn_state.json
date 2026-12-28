@@ -1,0 +1,10 @@
+{
+  "ovs_bridge_up": true,
+  "capture_interface": "enx00e04c3a1890",
+  "link_carrier": true,
+  "bridge_port_attached": true,
+  "nat": true,
+  "forwarding_active": true,
+  "internet": true,
+  "last_check": "2026-09-19T07:12:22Z"
+}

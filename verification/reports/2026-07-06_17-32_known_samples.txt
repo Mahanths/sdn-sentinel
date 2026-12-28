@@ -1,0 +1,14 @@
+========================================================================
+  SDN SENTINEL — Phase 5C: Known Sample Replay
+========================================================================
+
+  Dataset Source : /home/mahanth-s/CICIDS2018_ML
+
+  ✅ Benign              : 100.0% accuracy  (50/50 correct)
+  ✅ Probe               :  57.1% accuracy  (4/7 correct)
+  ✅ DoS/DDoS            : 100.0% accuracy  (50/50 correct)
+  ❌ Other               :   2.9% accuracy  (1/35 correct)
+  ❌ Bot                 :   0.0% accuracy  (0/50 correct)
+  ✅ Web Attack          :  50.0% accuracy  (25/50 correct)
+
+========================================================================

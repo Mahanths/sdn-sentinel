@@ -1,0 +1,9857 @@
+{
+  "rate": 100,
+  "duration": 3600,
+  "throughput": {
+    "sent": 359900,
+    "success": 359900,
+    "fail": 0,
+    "timeout": 0
+  },
+  "latency": {
+    "avg": 21.17424937874474,
+    "p95": 44.57817200000136,
+    "p99": 59.87833600011072
+  },
+  "resource_telemetry": [
+    {
+      "cpu": {
+        "value": 16.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 590.09365234375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 390,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 145,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.889,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 16.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 696.09365234375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 389,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 145,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.889,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 16.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 804.09365234375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 389,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 145,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.889,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 16.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 913.09365234375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 389,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 145,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.889,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 16.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1022.09365234375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 389,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 145,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.889,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 16.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 505.27734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 389,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 146,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.901,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 16.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 613.27734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 389,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 146,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.901,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 16.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 721.27734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 388,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 146,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.901,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 16.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 829.27734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 388,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 146,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.901,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 16.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 937.27734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 388,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 146,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.901,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 16.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1045.27734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 388,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 146,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.901,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 16.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1154.27734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 388,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 146,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.901,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 512.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 387,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 147,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.921,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 617.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 387,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 147,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.921,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 725.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 387,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 147,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.921,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 831.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 387,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 147,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.921,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 941.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 387,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 147,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.921,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1050.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 387,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 147,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.921,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1158.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 386,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 147,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.921,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1266.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 386,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 147,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.921,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 543.975,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 386,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 148,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.935,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 649.975,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 386,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 148,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.935,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 755.975,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 386,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 148,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.935,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 863.975,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 385,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 148,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.935,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 970.975,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 385,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 148,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.935,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1078.975,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 385,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 148,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.935,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1187.975,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 385,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 148,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.935,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1294.975,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 385,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 148,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.935,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1403.975,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 385,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 148,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.935,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 600.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 384,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 149,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.967,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 706.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 384,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 149,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.967,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 813.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 384,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 149,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.967,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 920.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 384,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 149,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.967,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1028.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 384,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 149,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.967,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1136.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 383,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 149,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.967,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1244.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 383,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 149,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.967,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1352.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 383,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 149,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.967,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1459.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 383,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 149,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.967,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 579.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 383,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 150,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.988,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 684.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 383,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 150,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.988,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 790.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 382,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 150,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.988,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 898.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 382,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 150,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.988,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1004.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 382,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 150,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.988,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1112.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 382,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 150,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.988,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 15.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1221.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 382,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 150,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.988,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1329.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 381,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 150,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.988,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1437.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 381,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 150,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.988,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1545.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 381,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 150,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 17.988,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 559.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 381,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 151,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.019,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 664.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 381,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 151,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.019,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 770.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 381,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 151,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.019,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 876.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 380,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 151,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.019,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 982.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 380,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 151,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.019,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1090.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 380,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 151,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.019,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1198.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 380,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 151,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.019,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1307.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 380,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 151,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.019,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1415.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 379,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 151,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.019,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1523.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 379,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 151,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.019,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1631.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 379,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 151,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.019,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 559.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 379,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 152,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.041,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 663.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 379,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 152,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.041,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 769.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 378,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 152,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.041,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 875.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 378,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 152,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.041,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 982.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 378,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 152,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.041,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1089.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 378,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 152,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.041,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1197.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 378,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 152,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.041,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1305.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 378,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 152,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.041,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1414.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 377,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 152,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.041,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1523.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 377,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 152,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.041,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1631.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 377,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 152,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.041,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1738.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 377,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 152,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.041,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1844.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 377,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 152,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.041,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 636.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 376,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 153,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.074,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 741.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 376,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 153,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.074,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 848.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 376,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 153,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.074,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 955.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 376,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 153,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.074,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1061.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 376,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 153,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.074,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1169.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 376,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 153,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.074,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1277.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 375,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 153,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.074,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1385.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 375,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 153,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.074,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1493.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 375,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 153,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.074,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1600.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 375,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 153,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.074,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 14.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1708.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 375,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 153,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.074,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1816.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 374,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 153,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.074,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1923.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 374,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 153,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.074,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 578.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 374,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 682.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 374,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 786.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 374,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 892.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 374,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 999.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 373,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1105.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 373,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1213.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 373,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1320.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 373,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1428.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 373,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1536.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 372,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1645.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 372,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1754.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 372,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1860.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 372,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1967.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 372,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2076.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 372,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2183.0,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 371,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 154,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.099,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 586.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 371,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 690.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 371,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 795.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 371,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 900.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 371,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1007.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 370,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1113.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 370,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1220.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 370,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1328.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 370,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1437.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 370,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1545.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 370,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1653.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 369,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1760.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 369,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1868.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 369,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1976.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 369,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2083.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 369,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2190.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 368,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 155,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.138,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 571.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 368,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 679.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 368,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 783.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 368,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 889.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 368,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 995.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 368,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1102.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 367,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1209.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 367,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1315.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 367,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1423.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 367,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1530.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 367,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1639.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 366,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1747.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 366,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1855.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 366,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1963.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 366,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2071.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 366,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2179.5,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 366,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 156,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.167,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 13.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 550.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 365,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 675.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 365,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 779.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 365,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 883.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 365,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 990.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 365,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1097.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 364,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1204.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 364,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1312.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 364,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1421.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 364,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1527.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 364,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1636.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 364,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1743.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 363,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1851.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 363,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1959.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 363,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2068.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 363,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2175.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 363,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2283.748046875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 362,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 157,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.197,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 676.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 362,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 781.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 362,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 887.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 362,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 994.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 362,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1098.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 362,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1206.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 361,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1315.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 361,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1424.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 361,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1530.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 361,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1637.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 361,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1745.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 360,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1853.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 360,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1960.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 360,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2068.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 360,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2176.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 360,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2283.75927734375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 360,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 158,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.251,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 684.8828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 359,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 159,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.295,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 787.8828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 359,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 159,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.295,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 894.8828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 359,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 159,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.295,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 998.8828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 359,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 159,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.295,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1106.8828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 359,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 159,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.295,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1213.8828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 358,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 159,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.295,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1321.8828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 358,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 159,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.295,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1429.8828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 358,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 159,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.295,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1538.8828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 358,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 159,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.295,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1646.8828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 358,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 159,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.295,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1754.8828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 358,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 159,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.295,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1861.8828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 357,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 159,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.295,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1969.8828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 357,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 159,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.295,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2076.8828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 357,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 159,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.295,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2184.8828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 357,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 159,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.295,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 588.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 357,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 698.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 356,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 805.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 356,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 911.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 356,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1017.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 356,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1123.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 356,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1231.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 356,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1338.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 355,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1447.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 355,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1554.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 355,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1663.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 355,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1770.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 355,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1877.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 354,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1984.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 354,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2098.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 354,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2206.65966796875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 354,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 160,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.347,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 624.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 354,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 730.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 354,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 835.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 353,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 940.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 353,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1046.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 353,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 12.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1153.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 353,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1260.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 353,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1367.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 352,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1476.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 352,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1584.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 352,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1692.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 352,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1800.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 352,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1908.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 352,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2015.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 351,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2122.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 351,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2231.98876953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 351,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 161,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.398,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 654.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 351,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 757.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 351,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 864.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 350,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 970.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 350,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1076.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 350,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1183.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 350,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.8,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1289.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 350,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1396.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 350,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1505.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 349,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1613.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 349,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1722.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 349,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1829.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 349,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1937.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 349,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2045.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 348,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2153.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 348,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.7,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2259.31396484375,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 348,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 162,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.446,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 684.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 348,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 788.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 348,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 893.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 348,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 999.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 347,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1106.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 347,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1213.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 347,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1320.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 347,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1428.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 347,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1538.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 346,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1649.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 346,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1757.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 346,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1866.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 346,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1974.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 346,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2082.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 345,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2191.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 345,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2299.8642578125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 345,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 163,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.517,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 724.1953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 345,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 164,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.584,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 830.1953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 345,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 164,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.584,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 937.1953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 345,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 164,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.584,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1046.1953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 344,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 164,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.584,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1153.1953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 344,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 164,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.584,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1261.1953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 344,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 164,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.584,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1369.1953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 344,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 164,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.584,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.5,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1478.1953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 344,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 164,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.584,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1592.1953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 343,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 164,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.584,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1699.1953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 343,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 164,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.584,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1807.1953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 343,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 164,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.584,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1917.1953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 343,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 164,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.584,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2024.1953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 343,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 164,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.584,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2132.1953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 343,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 164,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.584,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2239.1953125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 342,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 164,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.584,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 673.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 342,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 779.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 342,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 884.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 342,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 990.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 342,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1104.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 341,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1210.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 341,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.4,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1319.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 341,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1434.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 341,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1544.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 341,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1653.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 341,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1760.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 340,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1870.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 340,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1977.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 340,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2086.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 340,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2195.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 340,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2303.26806640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 339,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 165,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.649,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 735.8173828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 339,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 166,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.733,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 841.8173828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 339,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 166,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.733,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.3,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 947.8173828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 339,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 166,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.733,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1057.8173828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 339,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 166,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.733,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1164.8173828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 339,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 166,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.733,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1272.8173828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 338,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 166,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.733,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1383.8173828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 338,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 166,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.733,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1491.8173828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 338,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 166,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.733,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1601.8173828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 338,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 166,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.733,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1708.8173828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 338,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 166,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.733,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1814.8173828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 337,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 166,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.733,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1922.8173828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 337,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 166,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.733,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2030.8173828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 337,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 166,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.733,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2139.8173828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 337,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 166,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.733,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.2,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2247.8173828125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 337,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 166,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.733,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 685.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 337,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 790.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 336,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 893.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 336,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1000.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 336,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1106.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 336,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1211.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 336,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1320.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 335,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1426.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 335,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1535.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 335,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1642.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 335,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1750.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 335,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1857.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 335,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1964.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 334,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2074.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 334,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2181.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 334,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2289.2236328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 334,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 167,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.798,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 725.46826171875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 334,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 168,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.859,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 830.46826171875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 333,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 168,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.859,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 935.46826171875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 333,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 168,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.859,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1043.46826171875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 333,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 168,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.859,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1148.46826171875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 333,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 168,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.859,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1257.46826171875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 333,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 168,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.859,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1363.46826171875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 333,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 168,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.859,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1471.46826171875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 332,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 168,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.859,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1577.46826171875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 332,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 168,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.859,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1686.46826171875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 332,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 168,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.859,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1793.46826171875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 332,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 168,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.859,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1900.46826171875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 332,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 168,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.859,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2008.46826171875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 331,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 168,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.859,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 11.0,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2118.46826171875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 331,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 168,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.859,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 10.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 2225.46826171875,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 331,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 168,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.859,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 10.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 647.8056640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 331,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 169,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.949,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 10.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 768.8056640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 331,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 169,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.949,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 10.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 873.8056640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 331,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 169,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.949,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 10.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 978.8056640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 330,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 169,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.949,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 10.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1085.8056640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 330,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 169,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.949,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 10.9,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1191.8056640625,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 330,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 169,
+        "valid": "VALID"
+      },
+      "gc_time": {
+        "value": 18.949,
+        "valid": "VALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    }
+  ]
+}

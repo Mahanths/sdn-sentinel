@@ -1,0 +1,1302 @@
+To start the entire SDN Sentinel Pro system, execute these commands in order across three separate terminal windows.
+
+1. Term 1: Start Backend API
+The backend must start first to initialize the Zero-Trust database and the discovery engine.
+
+bash
+cd ~/sdnproject
+export PYTHONPATH=$PYTHONPATH:.
+source venv/bin/activate
+python3 brain/api_server.py
+Wait about 10 seconds for the "Application startup complete" message.
+
+2. Term 2: Start Traffic Agent (Root Required)
+The agent requires root privileges to perform packet sniffing and network isolation (ARP spoofing).
+
+bash
+cd ~/sdnproject
+sudo ./venv/bin/python3 brain/traffic_agent.py
+Note: Using the venv python as root ensures all security libraries are available.
+
+3. Term 3: Start Frontend Dashboard
+Launch the UI to visualize the network mesh and manage device trust.
+
+bash
+cd ~/sdnproject/dashboard
+npm install  # (Only needed if dependencies changed)
+npm run dev
+Quick Checklist for Success:
+Verify Backend: Open http://localhost:5000/health in your browser. It should return a "Healthy" status.
+IP Forwarding: The system requires IP forwarding to be enabled (The agent now does this automatically, but you can run sudo sysctl -w net.ipv4.ip_forward=1 to be sure).
+One Subnet: Ensure your VirtualBox is in Bridged Adapter mode if you want to discover physical devices in your house/office. If using NAT, it will only see the VM itself.
+1. Start the API Backend (The Brain)
+Ensures the ML models are loaded and the device registry is active.
+
+bash
+export PYTHONPATH=$PYTHONPATH:.
+source venv/bin/activate
+python3 brain/api_server.py
+2. Start the Traffic Agent (The Enforcer)
+Requires sudo to perform packet sniffing, ARP poisoning, and dual-stack firewall enforcement.
+
+bash
+sudo PYTHONPATH=$PYTHONPATH:/home/mahanth-s/sdnproject/venv/lib/python3.12/site-packages ./venv/bin/python3 brain/traffic_agent.py
+3. Start the Dashboard (The Eyes)
+Launches the real-time monitoring interface.
+
+bash
+cd dashboard/
+npm run dev
+Important Notes:
+Root Permissions: The Traffic Agent must be run with sudo. I have configured the command to correctly use the virtual environment's Python while maintaining root access.
+Initialization: Give the Backend a few seconds to load the ML models (you will see "V2 Inference engine loaded" in the logs) before starting the Traffic Agent.
+Access: Open your browser to the URL provided by the Frontend command (usually http://localhost:5173) to view the live topology and device status.
+---------------------------------------------------------------------
+cd /home/mahanth-s/sdnproject && PYTHONPATH=/home/mahanth-s/sdnproject ./venv/bin/python3 -c "
+import pickle,json,numpy as np,pandas as pd
+from sklearn.metrics import accuracy_score,precision_score,recall_score,f1_score
+from pathlib import Path
+from ml_training_v2.train_v2_adapted import CICIDSDataLoader
+m=Path('models_v2')
+scaler=pickle.load(open(m/'scaler_v2.pkl','rb'))
+iso=pickle.load(open(m/'isolation_forest_v2.pkl','rb'))
+xgb=pickle.load(open(m/'xgboost_model_v2.pkl','rb'))
+le=pickle.load(open(m/'label_encoder_v2.pkl','rb'))
+features=json.load(open(m/'feature_list_v2.json'))
+loader=CICIDSDataLoader(benign_dir='/home/mahanth-s/CICIDS2018_ML',attack_dir='/home/mahanth-s/sdnproject/MachineLearningCSV/MachineLearningCVE',dataset_2017_dir='/home/mahanth-s/sdnproject/MachineLearningCSV/MachineLearningCVE')
+X,labels=loader.load_data(sample_size=20000)
+X=X.apply(pd.to_numeric,errors='coerce');mask=~(X.isnull().any(axis=1)|np.isinf(X.values).any(axis=1));X=X[mask].reset_index(drop=True);labels=[l for l,m_ in zip(labels,mask) if m_]
+Xs=pd.DataFrame(scaler.transform(X),columns=features);Xs['isolation_forest_score']=iso.decision_function(Xs[features])
+y_pred=xgb.predict(Xs);y_true=le.transform(labels)
+print('='*60)
+print('  MODEL ACCURACY VERIFICATION (sklearn 1.8.0)')
+print('='*60)
+print(f'  Accuracy  : {accuracy_score(y_true,y_pred)*100:.4f}%')
+print(f'  Precision : {precision_score(y_true,y_pred,average=\"weighted\",zero_division=0)*100:.4f}%')
+print(f'  Recall    : {recall_score(y_true,y_pred,average=\"weighted\",zero_division=0)*100:.4f}%')
+print(f'  F1-Score  : {f1_score(y_true,y_pred,average=\"weighted\",zero_division=0)*100:.4f}%')
+print('='*60)
+"
+-------------------------------------------------------------------------------------------------------------------------
+Open three separate terminals and boot backend components:
+
+Terminal 1 (The Dashboard UI):
+bash
+cd dashboard && npm run dev
+Terminal 2 (FastAPI Detection Engine):
+bash
+PYTHONPATH=. venv/bin/python3 brain/api_server.py
+Step 2: Boot Simulated Topologies
+Execute switch definitions directly:
+
+bash
+sudo python3 brain/mininet_verification.py
+Step 3: Issue Verification Flow Queries
+Inside the active Mininet CLI interface (mininet>), trigger evaluations:
+
+Ping Targets:
+bash
+mininet> h1 ping -c 5 h2
+Web Queries:
+bash
+mininet> h1 curl http://192.168.29.12
+Check the active web application metrics to verify enforcement updates.
+----------------------------------------------------------------------------------------------------------------------
+To verify the Blocking (Manual) and Auto-Blocking (ML-driven) functionality using Mininet, follow these steps.
+
+I have updated the backend to ensure that clicking "Block" in the dashboard immediately triggers an OpenFlow rule update on your Mininet switch (s1).
+
+Step 1: Start the Core Components (with Sudo)
+Since the Policy Engine needs to run ovs-ofctl commands, the API server must be started with sudo. Open a terminal and run:
+
+bash
+# Start the API Server as root
+sudo PYTHONPATH=. venv/bin/python3 brain/api_server.py
+In separate terminals, start the Traffic Agent and the Dashboard as usual.
+
+Step 2: Launch the Mininet Topology
+Run the provided simulation script. This will create a network with 4 hosts (h1 to h4) connected to switch s1.
+
+bash
+# Start Mininet
+sudo python3 brain/mininet_verification.py
+Wait for the mininet> prompt to appear.
+
+Step 3: Test Manual Blocking
+In Mininet CLI: Start a continuous ping from h1 to h2.
+
+bash
+mininet> h1 ping h2
+You should see successful ping replies.
+
+In Dashboard:
+
+Navigate to Zero-Trust Protocol tab.
+Locate the device with IP 192.168.29.11 (this is h1).
+Click the BLOCK button.
+Verify Results:
+
+Mininet: The ping should stop immediately (requests will time out).
+OVS Console: Run this in a host terminal to see the drop rule:
+bash
+sudo ovs-ofctl dump-flows s1 | grep "drop"
+You should see a rule with nw_src=192.168.29.11 and actions=drop.
+Unblock: Click UNBLOCK (or Reset) in the dashboard. The ping in Mininet should resume automatically.
+
+Step 4: Test Auto-Blocking (ML-Driven)
+I have created a simulation script brain/simulate_attack.py that sends malicious flow features to the API to trigger the Zero-Trust response.
+
+In Mininet CLI: Ensure h1 can still ping h2.
+In a Host Terminal: Run the attack simulation targeting h1's identity.
+bash
+PYTHONPATH=. venv/bin/python3 brain/simulate_attack.py 192.168.29.11
+Observation:
+The script will send 10 malicious flows.
+Watch the output: You will see the Trust Score decay from 100 → 70 → 40 → 10.
+Once it hits the threshold, the API will log: ⚡ Manually enforced Block for 192.168.29.11.
+Check Mininet: The h1 ping h2 should stop automatically without you clicking anything.
+Check Dashboard: The status for h1 will have changed to Blocked automatically.
+---------------------------------------------------------------------------------------------------------------------------
+PHASE 1 — VERIFY SYSTEM STABILITY
+
+First confirm the platform is stable for at least 15–30 minutes continuously.
+
+You should verify:
+
+ONOS switch remains connected
+No telemetry crashes
+No [ONOS-DEVICES] Failed
+Trust scores evolve correctly
+Devices transition correctly:
+initializing
+monitor
+trusted
+blocked
+Active flows increase/decrease correctly
+DPI updates continuously
+SQL spam reduced
+Topology stable
+PHASE 2 — VERIFY REAL SDN ENFORCEMENT
+
+This is the MOST important validation stage.
+
+Right now your project says:
+
+[SDN-ENFORCE] Blocking IP
+
+But you must prove ONOS is actually programming OpenFlow rules.
+
+You must verify:
+1. ONOS flow rules appear
+
+Run:
+
+curl -u onos:rocks http://localhost:8181/onos/v1/flows
+
+You should see:
+
+DROP rules
+selector matches
+treatment actions
+deviceId
+2. OVS receives flows
+
+Run:
+
+sudo ovs-ofctl dump-flows s1 -O OpenFlow13
+
+You should see:
+
+installed OpenFlow rules
+priorities
+drop actions
+3. Traffic actually blocked
+
+Example:
+
+If host becomes blocked:
+
+mininet> h1 ping h2
+
+Should fail.
+
+This proves:
+
+real SDN enforcement
+real OpenFlow control
+real ONOS orchestration
+
+This is the BIGGEST milestone of the project.
+
+PHASE 3 — BUILD PROPER MININET TEST ENVIRONMENT
+
+Right now traffic is weak/simple.
+
+You need richer traffic.
+
+Add:
+Continuous ping
+mininet> h1 ping -i 0.2 h2
+iperf traffic
+mininet> h2 iperf -s &
+mininet> h1 iperf -c 10.0.0.2 -t 120
+HTTP traffic
+
+Use:
+
+mininet> h2 python3 -m http.server 80 &
+mininet> h1 curl http://10.0.0.2
+Multi-host traffic
+
+Create:
+
+east-west traffic
+north-south traffic
+burst traffic
+idle traffic
+
+This improves:
+
+DPI
+ML inference
+trust evolution
+topology realism
+PHASE 4 — ADD REAL ATTACK SIMULATION
+
+This is where your project becomes impressive academically.
+
+Simulate attacks
+Port scan
+nmap -sS 10.0.0.2
+SYN flood
+hping3 -S --flood 10.0.0.2
+ARP spoof
+arpspoof
+DNS anomaly
+
+Generate unusual DNS traffic.
+
+Goal
+
+Your system should:
+
+detect anomaly
+lower trust
+trigger enforcement
+install ONOS rules
+block malicious flow
+PHASE 5 — BUILD REAL POLICY ENGINE
+
+Currently trust logic is basic.
+
+Next:
+
+behavioral scoring
+protocol awareness
+adaptive trust
+device reputation
+dynamic quarantine
+Example
+
+Instead of:
+
+trust < 30 → block
+
+Use:
+
+IF:
+- anomaly > threshold
+- repeated malicious flows
+- spoofing detected
+- trust collapsing rapidly
+
+THEN:
+- quarantine
+- reduce bandwidth
+- install drop flows
+
+This becomes true Zero-Trust networking.
+
+PHASE 6 — ADD SDN VISUALIZATION INTELLIGENCE
+
+Your topology can become MUCH more advanced.
+
+Add:
+Real-time flow paths
+
+Show:
+
+packet paths
+switch traversal
+blocked routes
+Live enforcement overlay
+
+Show:
+
+blocked links
+quarantined hosts
+trust heatmap
+Controller analytics
+
+Show:
+
+ONOS decisions
+installed rules
+switch statistics
+PHASE 7 — ADD LIVE NETWORK INTEGRATION (OPTIONAL)
+
+ONLY after Mininet becomes stable.
+
+Then:
+
+mirror router traffic
+passive LAN monitoring
+hybrid SDN + real LAN
+
+But:
+
+enforcement remains ONLY in SDN domain
+live LAN remains observational initially
+
+This keeps architecture correct.
+
+PHASE 8 — PERFORMANCE OPTIMIZATION
+
+Once features stabilize:
+
+Optimize:
+SQL batching
+WebSocket throttling
+Flow aging
+Memory cleanup
+Poll interval tuning
+Async ONOS telemetry
+PHASE 9 — FINAL PROJECT HARDENING
+
+Then prepare for:
+
+demo
+viva
+GitHub
+report
+presentation
+Add:
+Architecture diagrams
+ONOS flow diagrams
+SDN control plane diagrams
+Trust evolution diagrams
+Attack-response workflow
+DPI pipeline diagrams
+PHASE 10 — FUTURE ADVANCED FEATURES
+
+After full stabilization you can add:
+
+Advanced SDN capabilities
+Intent-based networking
+Dynamic service chaining
+AI-driven policy generation
+Federated trust learning
+Multi-controller SDN
+Kubernetes SDN integration
+P4 programmable pipelines
+OpenFlow meter enforcement
+Adaptive microsegmentation
+WHAT YOUR PROJECT BECOMES AFTER ALL THIS
+
+At that point your system becomes:
+
+ONOS-native AI-driven Zero-Trust SDN IDS/IPS platform with real-time DPI analytics, adaptive trust scoring, behavioral enforcement, and OpenFlow-native network control.
+
+That is already beyond normal student project level.
+-----------------------------------------------------------------------------------------------------
+
+Step 1: Environment & Dependency Setup
+Navigate to the Project Root & Activate the Python Virtual Environment:
+
+bash
+	cd /home/mahanth-s/sdnproject
+	source venv/bin/activate
+Install Python Backend Dependencies:
+
+bash
+	pip install -r requirements.txt
+Install Frontend Node Dependencies:
+
+bash
+	cd /home/mahanth-s/sdnproject/dashboard
+	npm install
+Step 2: Start the ONOS Controller (Docker)
+Download and Run the ONOS project Container:
+
+bash
+	docker run -d \
+	  --name onos \
+	  --restart unless-stopped \
+	  --memory=2g \
+	  --cpus=2 \
+	  -p 6653:6653 \
+	  -p 8181:8181 \
+	  -p 8101:8101 \
+	  onosproject/onos:2.7-latest
+Activate the Core ONOS SDN Applications:
+
+bash
+for app in openflow-base hostprovider proxyarp lldpprovider; do
+  curl -s -X POST -u onos:rocks \
+    http://localhost:8181/onos/v1/applications/org.onosproject.${app}/active
+done
+Step 3: Configure Open vSwitch (OVS) Switch Integration
+Set OVS Bridge Fail Mode to Secure (Default denies uncontrolled flooding):
+
+bash
+sudo ovs-vsctl set-fail-mode ovs-br0 secure
+Connect the OVS Bridge to the Local ONOS Controller:
+
+bash
+sudo ovs-vsctl set-controller ovs-br0 tcp:127.0.0.1:6653
+Verify Configuration and Connection Status:
+
+bash
+sudo ovs-vsctl show
+Step 4: Run the FastAPI Backend Server
+Start the API Server:
+bash
+cd /home/mahanth-s/sdnproject
+source venv/bin/activate
+python brain/api_server.py
+Step 5: Start the Traffic Sniffing Agent
+Note: Must run as root/sudo to access the raw network socket interface for packet capturing.
+
+Execute the Agent:
+
+bash
+sudo /home/mahanth-s/sdnproject/venv/bin/python3 /home/mahanth-s/sdnproject/brain/traffic_agent.py &
+Verify it is Running in Background:
+
+bash
+ps aux | grep traffic_agent
+Step 6: Start the React Dashboard Frontend
+Option A: Run the Development Server (Recommended for local dev)
+Start Vite Dev Server:
+bash
+cd /home/mahanth-s/sdnproject/dashboard
+npm run dev
+Option B: Build and Serve static production build
+Compile & Run Local Server:
+bash
+cd /home/mahanth-s/sdnproject/dashboard
+npm run build
+npx serve dist -s -l 5173
+Step 7: Verification & Testing
+Backend Health Check:
+
+bash
+curl http://localhost:5000/health
+Retrieve Current Active Devices & Trust Levels:
+
+bash
+curl http://localhost:5000/trust/devices
+Trigger custom Single Flow Inference Prediction:
+
+bash
+curl -X POST http://localhost:5000/predict \
+  -H "Content-Type: application/json" \
+  -d '{
+    "Duration": 150,
+    "Bytes_Fwd": 5000,
+    "Bytes_Bwd": 2500,
+    "Packets_Fwd": 100,
+    "Packets_Bwd": 80,
+    "Flow_IAT_Mean": 0.5,
+    "Active_Mean": 50,
+    "Idle_Mean": 0.1,
+    "device_id": "192.168.1.100"
+  }'
+Step 8: Monitoring Logs
+API Server Logs:
+bash
+tail -f /home/mahanth-s/sdnproject/api_server.log
+ONOS logs:
+bash
+docker logs -f onos
+OVS active OpenFlow 1.3 Rules:
+bash
+sudo ovs-ofctl -O OpenFlow13 dump-flows ovs-br0
+Step 9: Emergency Bypass & Switch Recovery
+If you ever need to quickly disconnect the controller and restore normal hardware forwarding:
+
+bash
+sudo ovs-vsctl del-controller ovs-br0
+sudo ovs-ofctl -O OpenFlow13 del-flows ovs-br0
+sudo ovs-ofctl -O OpenFlow13 add-flow ovs-br0 "priority=0,actions=NORMAL"
+7:26 PM
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+1. Start the ONOS Controller
+Since the container name /onos is already in use on your system, do not try to run docker run again. Instead, start the existing container:
+
+bash
+# Start the existing ONOS container
+docker start onos
+# Activate the required ONOS applications
+for app in openflow-base hostprovider proxyarp lldpprovider fwd; do
+  curl -s -X POST -u onos:rocks \
+    http://localhost:8181/onos/v1/applications/org.onosproject.${app}/active
+done
+2. Run the Mininet Topology
+Mininet will automatically create the OVS switch s1, create virtual hosts h1, h2, h3, and link them to the ONOS controller:
+
+bash
+# Navigate to the project root
+cd /home/mahanth-s/sdnproject
+# Run the topology configuration
+sudo python3 brain/mininet_verification.py
+(Enter your sudo password 2005 if prompted. This script will launch the Mininet interactive CLI).
+
+3. Start the FastAPI Backend Server
+To resolve the ModuleNotFoundError: No module named 'brain', you need to set the PYTHONPATH environment variable to the current directory when running the script:
+
+bash
+# Open a new terminal window/tab
+cd /home/mahanth-s/sdnproject
+source venv/bin/activate
+# Start the API server with PYTHONPATH set
+PYTHONPATH=. python brain/api_server.py
+4. Start the Traffic Sniffing Agent
+To prevent the background sudo process from getting suspended when waiting for a password, run the command by explicitly passing the password via stdin:
+
+bash
+# Open a new terminal window/tab
+cd /home/mahanth-s/sdnproject
+source venv/bin/activate
+# Run the traffic agent with password piped automatically
+echo "2005" | sudo -S PYTHONPATH=. python brain/traffic_agent.py
+5. Start the React Frontend Dashboard
+bash
+# Open a new terminal window/tab
+cd /home/mahanth-s/sdnproject/dashboard
+npm run dev
+6. Verify System Connectivity
+Once everything is running, test the endpoints using curl:
+
+bash
+# Test API Health Check
+curl http://localhost:5000/health
+# Test prediction query
+curl -X POST http://localhost:5000/predict \
+  -H "Content-Type: application/json" \
+  -d '{
+    "Duration": 150,
+    "Bytes_Fwd": 5000,
+    "Bytes_Bwd": 2500,
+    "Packets_Fwd": 100,
+    "Packets_Bwd": 80,
+    "Flow_IAT_Mean": 0.5,
+    "Active_Mean": 50,
+    "Idle_Mean": 0.1,
+    "device_id": "10.0.0.1"
+  }'
+  
+  # Navigate to the project root
+cd /home/mahanth-s/sdnproject
+source venv/bin/activate
+
+# Run the traffic agent pointing directly to the virtualenv python3 executable
+echo "2005" | sudo -S PYTHONPATH=. /home/mahanth-s/sdnproject/venv/bin/python3 brain/traffic_agent.py
+
+-------------------------------------
+
+
+to start server === ./start_backend.sh
+
+
+
+
+
+
+
+
+
+
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------=======================================================================================
+
+SDN Sentinel Infrastructure Hardening & Automation Walkthrough
+We have successfully implemented the infrastructure hardening, self-healing, and startup architecture for the SDN Sentinel platform.
+
+What We Did
+1. Security & Sudoers Hardening
+We configured a passwordless sudo profile at /etc/sudoers.d/mahanth-s to allow executing critical OVS, IP, iptables, and systemctl commands without manual password inputs or plain-text hardcoding.
+
+2. Infrastructure Automation Layer (scripts/)
+We created a set of scripts located in scripts/:
+
+start_sdn.sh
+: Automatically boots the ONOS Docker container, waits for REST API readiness, activates required apps, recreates the ovs-wan ↔ ovs-router veth pair, binds ovs-wan to OVS bridge s1, configures routing, enables iptables NAT (using dynamically detected WAN interface), sets OVS to secure fail-mode, and writes the state to runtime/sdn_state.json.
+stop_sdn.sh
+: Restores s1 to standalone mode, deletes the veth pairs, and clears iptables NAT/FORWARD rules, leaving ONOS running for fast reboot iterations.
+check_topology.sh
+: Checks ONOS, OVS, controller connection, gateway IP, dynamic NAT rules, host discovery, internet connection, and API health, outputting status to runtime/sdn_state.json.
+repair_sdn.sh
+: Inspects individual components independently and repairs only the missing/broken parts of the SDN control and data planes.
+sdn-sentinel.service
+: systemd service unit copied to /etc/systemd/system/sdn-sentinel.service that triggers the startup/shutdown sequence automatically at boot.
+3. Application Stack Control
+We created the orchestrator scripts in the project root:
+
+start_project.sh
+: Validates topology using check_topology.sh, boots FastAPI backend, waits for health response, starts Traffic Agent under sudo, and launches Vite React dashboard, piping output logs to isolated files in the logs/ directory.
+stop_project.sh
+: Gracefully terminates backend API, Traffic Agent, and React dashboard processes.
+4. API Backend Integration
+We updated 
+api_server.py
+ to read and monitor runtime/sdn_state.json inside the /health and /sdn/status endpoints, allowing the dashboard UI to show DEGRADED status if any of the hardware layer health checks fail.
+
+How to Run & Verify
+1. Infrastructure Operations
+To start the network topology and controller:
+
+bash
+sudo systemctl start sdn-sentinel
+To check current topology health:
+
+bash
+./scripts/check_topology.sh
+To repair topology manually if any components are degraded:
+
+bash
+./scripts/repair_sdn.sh
+To stop the network topology:
+
+bash
+sudo systemctl stop sdn-sentinel
+2. Application Operations
+To run the user-space stack:
+
+bash
+./start_project.sh
+To view backend, traffic agent, or dashboard logs:
+
+bash
+tail -f logs/backend.log
+tail -f logs/agent.log
+tail -f logs/dashboard.log
+To stop the user-space stack:
+
+bash
+./stop_project.sh
+==========================================================================================================================================================================================
+
+
+
+
+What it is saying is that your project is now split into 2 layers:
+
+Layer 1: SDN Infrastructure (Network)
+
+This creates and maintains:
+
+ONOS Controller
+OVS Switch (s1)
+ovs-wan ↔ ovs-router veth pair
+NAT
+Routing
+Internet forwarding
+
+Think of this as the network foundation.
+
+Layer 2: SDN Sentinel Application
+
+This runs:
+
+FastAPI Backend
+Traffic Agent
+Dashboard
+
+Think of this as the security software running on top of the network.
+
+Normal Daily Startup
+
+After booting Ubuntu:
+
+Step 1 — Start Infrastructure
+sudo systemctl start sdn-sentinel
+
+Wait 20–30 seconds.
+
+Step 2 — Verify Infrastructure
+cd ~/sdnproject
+./scripts/check_topology.sh
+
+Expected:
+
+[PASS] ONOS
+[PASS] OVS
+[PASS] Controller
+[PASS] NAT
+[PASS] Internet
+
+Overall Status: READY
+
+If READY appears, continue.
+
+Step 3 — Start SDN Sentinel
+cd ~/sdnproject
+./start_project.sh
+
+This should automatically start:
+
+Backend
+Traffic Agent
+Dashboard
+Step 4 — Open Dashboard
+
+Usually:
+
+http://localhost:5173
+
+or
+
+http://127.0.0.1:5173
+
+depending on your Vite configuration.
+
+Check Everything is Running
+Backend
+curl http://localhost:5000/health
+
+Expected:
+
+{
+  "status":"healthy"
+}
+ONOS
+docker ps
+
+Expected:
+
+onosproject/onos:2.7.0
+STATUS Up
+Hosts
+curl -u onos:rocks \
+http://localhost:8181/onos/v1/hosts | jq .
+
+You should see:
+
+EA:56:04:C1:31:3B
+72:80:0F:BE:26:E8
+6E:8C:20:2A:6F:11
+If Something Breaks
+
+Run:
+
+cd ~/sdnproject
+./scripts/check_topology.sh
+
+If any check fails:
+
+cd ~/sdnproject
+./scripts/repair_sdn.sh
+
+Then check again:
+
+./scripts/check_topology.sh
+Shutdown Only the Application
+
+Stops:
+
+Backend
+Agent
+Dashboard
+
+Leaves ONOS and OVS running.
+
+cd ~/sdnproject
+./stop_project.sh
+Shutdown Everything
+
+Stop Application:
+
+./stop_project.sh
+
+Then stop Infrastructure:
+
+sudo systemctl stop sdn-sentinel
+Recommended Workflow
+
+Every day:
+
+sudo systemctl start sdn-sentinel
+
+cd ~/sdnproject
+./scripts/check_topology.sh
+
+./start_project.sh
+
+If topology becomes unhealthy:
+
+./scripts/repair_sdn.sh
+
+If Ubuntu is rebooted, you should only need:
+
+sudo systemctl start sdn-sentinel
+./start_project.sh
+
+and the infrastructure scripts should recreate:
+
+ONOS connection
+ovs-wan
+ovs-router
+NAT rules
+IP forwarding
+OVS configuration
+
+automatically. This is the main benefit of the automation layer.
+
+
+===================================================================================================================
+1. Go to the project
+cd ~/sdnproject
+2. Reload the systemd service (only if service files changed)
+sudo systemctl daemon-reload
+3. Start the SDN Sentinel service
+sudo systemctl start sdn-sentinel
+
+Verify:
+
+sudo systemctl status sdn-sentinel
+4. Repair the infrastructure (recommended before every run)
+./scripts/repair_sdn.sh
+
+You should see:
+
+[PASS] ONOS
+[PASS] OVS
+[PASS] Controller
+[PASS] Gateway
+[PASS] NAT
+[PASS] Internet
+Overall Status: READY
+5. Verify topology
+./scripts/check_topology.sh
+
+Expected:
+
+Overall Status: READY
+6. Start the complete project
+./start_project.sh
+
+This starts:
+
+Backend API
+Traffic Agent
+React Dashboard
+
+Expected:
+
+Backend API: http://localhost:5000
+Dashboard: http://localhost:5173
+7. Verify the backend
+curl http://localhost:5000/health | jq
+
+If jq isn't installed:
+
+curl http://localhost:5000/health
+8. Verify ONOS
+docker ps
+
+You should see the ONOS container running.
+
+Then:
+
+curl -u onos:rocks http://localhost:8181/onos/v1/devices
+9. Verify Open vSwitch
+sudo ovs-vsctl show
+10. Verify OpenFlow rules
+sudo ovs-ofctl dump-flows s1 -O OpenFlow13
+11. Verify interfaces
+ip -br link
+
+You should see
+
+enxxxxxxxxx UP
+ovs-router UP
+ovs-wan UP
+12. Verify Internet
+
+VM:
+
+ping -c 4 8.8.8.8
+
+TP-Link client:
+
+ping 8.8.8.8
+13. Open Dashboard
+http://localhost:5173
+14. Watch backend logs
+tail -f logs/backend.log
+15. Watch traffic logs
+tail -f logs/traffic_agent.log
+16. Watch API logs
+tail -f logs/api_server.log
+17. Stop the project
+./stop_project.sh
+Complete startup sequence
+
+If everything is already installed, you can start the whole stack with these commands:
+
+cd ~/sdnproject
+
+sudo systemctl daemon-reload
+sudo systemctl start sdn-sentinel
+
+./scripts/repair_sdn.sh
+./scripts/check_topology.sh
+
+./start_project.sh
+Recommended monitoring terminals
+
+For easier debugging, keep four terminal windows open:
+
+Terminal 1
+cd ~/sdnproject
+./start_project.sh
+Terminal 2
+tail -f ~/sdnproject/logs/backend.log
+Terminal 3
+tail -f ~/sdnproject/logs/traffic_agent.log
+Terminal 4
+watch -n 2 './scripts/check_topology.sh'
+
+This setup lets you monitor the project, backend, traffic analysis, and infrastructure health in real time while testing features like block, restore, trust score updates, and dashboard synchronization.
+
+===========================================================================================================================================================================
+
+Since you've completed the Phase 6 refactor, the project should now be started through the **Bootstrap Orchestrator**. Below are the commands I recommend for both normal use and validation.
+
+---
+
+# 0. Open Terminal and Go to Project
+
+```bash
+cd ~/sdnproject
+```
+
+Activate your virtual environment if your project requires it:
+
+```bash
+source venv/bin/activate
+```
+
+---
+
+# 1. Clean Previous Processes (Recommended Before Every Validation)
+
+Stop any previous backend or frontend:
+
+```bash
+pkill -f api_server.py
+pkill -f traffic_agent.py
+pkill -f watchdog.py
+pkill -f "npm run dev"
+```
+
+Stop ONOS (optional for cold boot):
+
+```bash
+docker stop onos
+```
+
+---
+
+# 2. Start the Entire Project (Recommended)
+
+If your wrapper has been correctly converted to the new architecture:
+
+```bash
+sudo ./start_project.sh
+```
+
+This should internally execute only:
+
+```bash
+python3 -m brain.bootstrap.orchestrator
+```
+
+The orchestrator should:
+
+* Start Docker
+* Start ONOS
+* Wait for REST
+* Install OpenFlow features
+* Verify bundles
+* Verify OVS
+* Verify topology
+* Generate manifest
+* Generate report
+* Start Backend
+* Start Traffic Agent
+* Start Dashboard
+* Exit
+
+---
+
+# 3. Manual Bootstrap (Debug Mode)
+
+If you want to see the bootstrap separately:
+
+```bash
+sudo -E PYTHONPATH=. python3 -m brain.bootstrap.orchestrator
+```
+
+Expected output:
+
+```
+Infrastructure
+PASS
+
+Controller
+PASS
+
+Features
+PASS
+
+Topology
+PASS
+
+Readiness
+PASS
+
+Application
+PASS
+
+Health
+PASS
+
+READY
+```
+
+---
+
+# 4. Start Backend Separately
+
+If bootstrap only prepares the infrastructure:
+
+```bash
+./run_backend.sh
+```
+
+or
+
+```bash
+sudo -E PYTHONPATH=. python3 -u brain/api_server.py
+```
+
+---
+
+# 5. Start Traffic Agent
+
+```bash
+sudo -E PYTHONPATH=. python3 -u brain/traffic_agent.py
+```
+
+---
+
+# 6. Start Dashboard
+
+```bash
+cd dashboard
+npm install
+npm run dev
+```
+
+---
+
+# 7. Optional Watchdog
+
+```bash
+sudo -E PYTHONPATH=. python3 -u brain/monitoring/watchdog.py --auto-repair
+```
+
+---
+
+# 8. Verify Bootstrap Artifacts
+
+These should exist:
+
+```bash
+ls runtime
+```
+
+Expected:
+
+```
+capabilities.json
+manifest.json
+```
+
+Latest report:
+
+```bash
+ls logs/bootstrap/latest
+```
+
+Expected:
+
+```
+journal.json
+report.json
+report.txt
+manifest.json
+```
+
+---
+
+# 9. Verify Backend
+
+Health:
+
+```bash
+curl http://localhost:5000/health
+```
+
+Ready:
+
+```bash
+curl http://localhost:5000/ready
+```
+
+---
+
+# 10. Verify ONOS
+
+REST:
+
+```bash
+curl -u onos:rocks http://localhost:8181/onos/v1/devices
+```
+
+Applications:
+
+```bash
+curl -u onos:rocks http://localhost:8181/onos/v1/applications
+```
+
+---
+
+# 11. Verify OVS
+
+```bash
+sudo ovs-vsctl show
+```
+
+Should show
+
+```
+is_connected: true
+```
+
+---
+
+# 12. Verify Controller
+
+```bash
+sudo ovs-vsctl list controller
+```
+
+Should show
+
+```
+is_connected: true
+state=ACTIVE
+```
+
+---
+
+# 13. Verify OpenFlow Switch
+
+```bash
+curl -u onos:rocks http://localhost:8181/onos/v1/devices
+```
+
+Should contain
+
+```
+of:0000000000000001
+available:true
+role:MASTER
+```
+
+---
+
+# 14. Open Dashboard
+
+```
+http://localhost:5173
+```
+
+---
+
+# 15. Start Stress Monitor
+
+Terminal 1
+
+```bash
+python3 scripts/monitor_sdn_stress.py
+```
+
+Terminal 2
+
+```bash
+python3 scripts/run_active_stress_scenarios.py --duration 2700
+```
+
+---
+
+# 16. Generate Certification Report
+
+After the stress runs:
+
+```bash
+python3 scripts/generate_certification_report.py
+```
+
+---
+
+## Full Validation Order
+
+Run the commands in this order:
+
+```bash
+cd ~/sdnproject
+
+source venv/bin/activate
+
+pkill -f api_server.py
+pkill -f traffic_agent.py
+pkill -f watchdog.py
+pkill -f "npm run dev"
+
+docker stop onos
+
+sudo ./start_project.sh
+
+curl http://localhost:5000/ready
+
+curl http://localhost:5000/health
+
+curl -u onos:rocks http://localhost:8181/onos/v1/devices
+
+sudo ovs-vsctl show
+
+python3 scripts/monitor_sdn_stress.py
+
+python3 scripts/run_active_stress_scenarios.py --duration 2700
+
+python3 scripts/generate_certification_report.py
+```
+
+This sequence exercises the complete startup path, verifies that the controller, backend, and dashboard are functioning, and then runs the stress validation needed to certify the control plane.
+

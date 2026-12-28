@@ -1,0 +1,48 @@
+{
+  "dataset_id": "DS-0024",
+  "dataset_name": "adddosdn_packet_dataset",
+  "provenance": {
+    "source_name": "/home/mahanth-s/datasets",
+    "source_directory": "/home/mahanth-s/datasets",
+    "discovery_timestamp": "2026-07-23T19:16:55.935943",
+    "original_filename": "adddosdn_packet_dataset.csv",
+    "copied_filename": "adddosdn_packet_dataset.csv",
+    "sha256": "5609ab7faf6e4ea7e4189a9891a8639e0cf86c8ee3b23173a874405a9e85f930",
+    "size_bytes": 238174628,
+    "audit_version": "1.1"
+  },
+  "rows": 1685938,
+  "columns": 33,
+  "representation": "Packet-level",
+  "label_metadata": {
+    "total_unique": 7,
+    "type": "Multiclass",
+    "suspected_benign": [
+      "normal"
+    ],
+    "suspected_attack": [],
+    "suspected_unknown": [
+      "ad_udp",
+      "ad_syn",
+      "icmp_flood",
+      "udp_flood",
+      "syn_flood",
+      "ad_slow"
+    ],
+    "label_column": "Label_multi"
+  },
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "qualified": "Pending",
+  "parsing_statistics": {
+    "parsing_time_sec": 11.18,
+    "hashing_time_sec": 0.8,
+    "rows_per_sec": 150792
+  },
+  "quality_score_informational": {
+    "Integrity": "20/20",
+    "Completeness": "18/20",
+    "Documentation": "10/10",
+    "Parse Success": "20/20"
+  }
+}

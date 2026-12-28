@@ -1,0 +1,152 @@
+# ==============================================================================
+# SDN Sentinel — Master Configuration (Phase 12)
+# All runtime parameters in a single YAML file.
+# Override values via environment variables: SDN_SENTINEL_<SECTION>_<KEY>
+# ==============================================================================
+
+# --- ONOS Controller ---
+onos:
+  ip: "127.0.0.1"
+  port: 8181
+  username: "onos"
+  password: "rocks"
+  poll_interval: 2.0              # Seconds between telemetry polls
+  connect_timeout: 5              # REST API timeout (seconds)
+  required_apps:
+    - "org.onosproject.openflow-base"
+    - "org.onosproject.fwd"
+    - "org.onosproject.hostprovider"
+    - "org.onosproject.proxyarp"
+    - "org.onosproject.lldpprovider"
+
+# --- Open vSwitch ---
+ovs:
+  bridge_name: "ovs-br0"
+  openflow_version: "OpenFlow13"
+  fail_mode: "secure"
+
+# --- API Server ---
+server:
+  host: "0.0.0.0"
+  port: 5000
+  workers: 2
+  cors_origins:
+    - "http://localhost:5173"
+    - "http://localhost:3000"
+
+# --- Machine Learning ---
+ml:
+  models_dir: "models_v2"
+  feature_count: 40                # CICFlowMeter features
+  anomaly_threshold: 0.7           # IF score above this triggers XGBoost
+  malicious_threshold: 0.5         # XGB prob above this = attack
+  two_stage_pipeline: true
+  isolation_forest:
+    n_estimators: 300
+    contamination: 0.08
+  xgboost:
+    n_estimators: 400
+    max_depth: 8
+    learning_rate: 0.08
+
+# --- Trust Scoring ---
+trust:
+  initial_score: 70.0
+  min_score: 0.0
+  max_score: 100.0
+  weights:
+    anomaly_score: 0.35
+    malicious_probability: 0.35
+    historical_behavior: 0.15
+    recovery_rate: 0.10
+    time_decay: 0.05
+  tiers:
+    HIGH:
+      min: 80
+      max: 100
+      action: "normal"
+    MEDIUM:
+      min: 50
+      max: 79
+      action: "rate_limit"
+    LOW:
+      min: 20
+      max: 49
+      action: "isolate"
+    VERY_LOW:
+      min: 0
+      max: 19
+      action: "blocked"
+  decay:
+    rate: 0.02                    # 2% per interval
+    interval: 86400               # 24 hours
+  recovery:
+    rate: 0.05                    # Per benign flow
+    lookback_hours: 168           # 1 week
+
+# --- Policy Enforcement ---
+policy:
+  autonomous_blocking: true
+  priorities:
+    block: 50000
+    quarantine: 45000
+    isolate: 40000
+    redirect: 35000
+    mirror: 30000
+    rate_limit: 22000
+    monitor: 20000
+    default_normal: 10
+  protected_ips:
+    - "127.0.0.1"
+    - "10.0.0.100"
+    - "192.168.0.1"
+    - "192.168.29.1"
+    - "172.17.0.1"
+  flow_timeout: 60                # Seconds (non-permanent rules)
+  cookie_namespace: "0x5D4E000000000000"
+
+# --- Rate Limiting ---
+rate_limit:
+  default_rate_kbps: 128          # ~1 Mbps
+  default_burst_kbps: 256
+
+# --- Traffic Capture ---
+traffic:
+  interface: "any"
+  flow_timeout: 15.0              # Seconds before flow considered finished
+  flow_max_packets: 200           # Force-export after this many packets
+  report_interval: 10.0           # Seconds between batch sends
+  subnet: "192.168.29.0/24"
+
+# --- Database ---
+database:
+  url: "sqlite:////home/mahanth-s/sdnproject/sdnsentinel.db"
+  wal_mode: true
+  connection_timeout: 30
+
+# --- Alerts ---
+alerts:
+  anomaly_threshold: 0.8
+  malicious_threshold: 0.7
+  trust_threshold: 50
+  max_buffer_size: 500
+
+# --- Device Discovery ---
+discovery:
+  timeout: 300                    # Mark offline after 5 min no traffic
+  activity_window: 3600           # 1 hour recent activity
+  history_window: 604800          # 7 days historical data
+
+# --- Logging ---
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(levelname)s - %(message)s"
+  file: "logs/sdn_sentinel.log"
+  max_file_size_mb: 50
+  backup_count: 5
+
+# --- Dashboard ---
+dashboard:
+  poll_interval: 2000             # Milliseconds
+  websocket_enabled: true
+  max_chart_points: 100

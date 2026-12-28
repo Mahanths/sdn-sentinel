@@ -1,0 +1,244 @@
+PRE-TRAINING ATTACK-BENIGN SEPARATION FORENSIC AUDIT
+====================================================
+
+1. Attack-Family Analysis (Target Features)
+-------------------------------------------
+Family: SYN (Count: 169635)
+  VarLen      : Mean=3738.55      Std=200215.92    Min=0.00       Max=20621871.54
+  MaxIAT      : Mean=8.91         Std=26.46        Min=0.00       Max=91.92     
+  PktCount    : Mean=1.85         Std=6.34         Min=1.00       Max=492.00    
+  Bytes       : Mean=266.55       Std=9306.37      Min=54.00      Max=833416.00 
+  W_NewFlows  : Mean=655.46       Std=225.42       Min=0.00       Max=791.00    
+
+Family: SSDP (Count: 15069)
+  VarLen      : Mean=6126.43      Std=37411.14     Min=0.00       Max=356459.00 
+  MaxIAT      : Mean=2.43         Std=10.53        Min=0.00       Max=115.41    
+  PktCount    : Mean=2.13         Std=6.24         Min=1.00       Max=77.00     
+  Bytes       : Mean=487.49       Std=1994.74      Min=74.00      Max=23624.00  
+  W_NewFlows  : Mean=22.38        Std=4.49         Min=0.00       Max=33.00     
+
+Family: TLS (Count: 27096)
+  VarLen      : Mean=25.57        Std=24.36        Min=0.00       Max=49.00     
+  MaxIAT      : Mean=1.51         Std=8.04         Min=0.00       Max=86.99     
+  PktCount    : Mean=1.60         Std=0.67         Min=1.00       Max=6.00      
+  Bytes       : Mean=110.82       Std=42.39        Min=74.00      Max=402.00    
+  W_NewFlows  : Mean=22.11        Std=3.33         Min=0.00       Max=24.00     
+
+Family: MIRAI (Count: 47909)
+  VarLen      : Mean=3881.30      Std=52948.55     Min=0.00       Max=1863691.97
+  MaxIAT      : Mean=0.31         Std=3.33         Min=0.00       Max=87.22     
+  PktCount    : Mean=3.52         Std=6.95         Min=1.00       Max=120.00    
+  Bytes       : Mean=491.56       Std=2526.55      Min=54.00      Max=55344.00  
+  W_NewFlows  : Mean=22.16        Std=4.22         Min=0.00       Max=32.00     
+
+Family: NMAP_SCANS (Count: 169635)
+  VarLen      : Mean=2.51         Std=4.14         Min=0.00       Max=382.25    
+  MaxIAT      : Mean=0.00         Std=0.03         Min=0.00       Max=1.27      
+  PktCount    : Mean=1.50         Std=0.50         Min=1.00       Max=4.00      
+  Bytes       : Mean=85.87        Std=30.18        Min=54.00      Max=342.00    
+  W_NewFlows  : Mean=2955.57      Std=1370.02      Min=0.00       Max=5001.00   
+
+Family: SLOWLORIS (Count: 3200)
+  VarLen      : Mean=24.50        Std=24.50        Min=0.00       Max=49.00     
+  MaxIAT      : Mean=0.00         Std=0.01         Min=0.00       Max=0.18      
+  PktCount    : Mean=1.50         Std=0.50         Min=1.00       Max=2.00      
+  Bytes       : Mean=104.00       Std=30.00        Min=74.00      Max=134.00    
+  W_NewFlows  : Mean=100.50       Std=57.74        Min=1.00       Max=200.00    
+
+Family: SLOWHTTP_HEADERS (Count: 8017)
+  VarLen      : Mean=24.65        Std=24.48        Min=0.00       Max=49.00     
+  MaxIAT      : Mean=0.01         Std=0.10         Min=0.00       Max=1.26      
+  PktCount    : Mean=1.51         Std=0.53         Min=1.00       Max=4.00      
+  Bytes       : Mean=104.95       Std=32.03        Min=74.00      Max=268.00    
+  W_NewFlows  : Mean=144.82       Std=51.47        Min=1.00       Max=179.00    
+
+Family: SLOWHTTP_BODY (Count: 8017)
+  VarLen      : Mean=24.49        Std=24.50        Min=0.00       Max=49.00     
+  MaxIAT      : Mean=0.00         Std=0.03         Min=0.00       Max=1.06      
+  PktCount    : Mean=1.50         Std=0.50         Min=1.00       Max=3.00      
+  Bytes       : Mean=104.03       Std=30.05        Min=74.00      Max=208.00    
+  W_NewFlows  : Mean=145.90       Std=51.88        Min=1.00       Max=179.00    
+
+Family: HULK (Count: 21941)
+  VarLen      : Mean=25.34        Std=24.39        Min=0.00       Max=49.00     
+  MaxIAT      : Mean=1.17         Std=7.06         Min=0.00       Max=80.58     
+  PktCount    : Mean=1.58         Std=0.64         Min=1.00       Max=6.00      
+  Bytes       : Mean=109.33       Std=39.91        Min=74.00      Max=402.00    
+  W_NewFlows  : Mean=18.00        Std=2.44         Min=0.00       Max=20.00     
+
+Family: HTTP_FLOOD (Count: 16)
+  VarLen      : Mean=24.50        Std=25.30        Min=0.00       Max=49.00     
+  MaxIAT      : Mean=0.05         Std=0.05         Min=0.00       Max=0.13      
+  PktCount    : Mean=1.50         Std=0.52         Min=1.00       Max=2.00      
+  Bytes       : Mean=104.00       Std=30.98        Min=74.00      Max=134.00    
+  W_NewFlows  : Mean=1.00         Std=0.00         Min=1.00       Max=1.00      
+
+Family: UDP_FLOOD (Count: 169635)
+  VarLen      : Mean=194.48       Std=6974.04      Min=0.00       Max=352242.25 
+  MaxIAT      : Mean=0.01         Std=0.43         Min=0.00       Max=51.03     
+  PktCount    : Mean=1.02         Std=0.72         Min=1.00       Max=67.00     
+  Bytes       : Mean=1448.62      Std=261.32       Min=74.00      Max=21176.00  
+  W_NewFlows  : Mean=688.87       Std=64.58        Min=0.00       Max=752.00    
+
+Family: ICMP_FLOOD (Count: 151204)
+  VarLen      : Mean=0.00         Std=0.00         Min=0.00       Max=0.00      
+  MaxIAT      : Mean=0.01         Std=0.00         Min=0.00       Max=0.02      
+  PktCount    : Mean=10620.13     Std=7104.95      Min=1.00       Max=27884.00  
+  Bytes       : Mean=15314223.84  Std=10245333.95  Min=1442.00    Max=40208728.00
+  W_NewFlows  : Mean=0.01         Std=0.10         Min=0.00       Max=1.00      
+
+Family: DNS_AMP (Count: 21088)
+  VarLen      : Mean=0.01         Std=0.62         Min=0.00       Max=64.00     
+  MaxIAT      : Mean=0.77         Std=6.12         Min=0.00       Max=112.55    
+  PktCount    : Mean=1.02         Std=0.16         Min=1.00       Max=3.00      
+  Bytes       : Mean=68.68        Std=10.73        Min=67.00      Max=220.00    
+  W_NewFlows  : Mean=34.57        Std=2.88         Min=1.00       Max=44.00     
+
+Family: SQLI (Count: 140)
+  VarLen      : Mean=24.50        Std=24.59        Min=0.00       Max=49.00     
+  MaxIAT      : Mean=0.02         Std=0.04         Min=0.00       Max=0.17      
+  PktCount    : Mean=1.50         Std=0.50         Min=1.00       Max=2.00      
+  Bytes       : Mean=104.00       Std=30.11        Min=74.00      Max=134.00    
+  W_NewFlows  : Mean=5.03         Std=2.83         Min=1.00       Max=13.00     
+
+Family: XSS (Count: 11413)
+  VarLen      : Mean=25.17        Std=24.42        Min=0.00       Max=49.00     
+  MaxIAT      : Mean=1.52         Std=9.52         Min=0.00       Max=90.72     
+  PktCount    : Mean=1.57         Std=0.63         Min=1.00       Max=6.00      
+  Bytes       : Mean=108.40       Std=39.16        Min=74.00      Max=402.00    
+  W_NewFlows  : Mean=9.58         Std=1.22         Min=0.00       Max=10.00     
+
+Family: FULL_PORTSCAN (Count: 169636)
+  VarLen      : Mean=7.39         Std=2007.26      Min=0.00       Max=609021.83 
+  MaxIAT      : Mean=0.00         Std=0.01         Min=0.00       Max=0.21      
+  PktCount    : Mean=1.50         Std=0.50         Min=1.00       Max=12.00     
+  Bytes       : Mean=87.97        Std=34.37        Min=58.00      Max=5120.00   
+  W_NewFlows  : Mean=2480.93      Std=937.93       Min=1.00       Max=6100.00   
+
+Family: BOT_C2 (Count: 6349)
+  VarLen      : Mean=42588.34     Std=178674.73    Min=0.00       Max=2424599.12
+  MaxIAT      : Mean=0.91         Std=5.76         Min=0.00       Max=86.29     
+  PktCount    : Mean=4.07         Std=7.44         Min=1.00       Max=68.00     
+  Bytes       : Mean=1225.24      Std=4000.45      Min=54.00      Max=47129.00  
+  W_NewFlows  : Mean=4.45         Std=2.47         Min=0.00       Max=11.00     
+
+2. Family-vs-Benign Diagnostic Classifiers
+------------------------------------------
+Family: SYN
+  ROC-AUC: 1.0000, PR-AUC: 1.0000
+  Top Separators: ['FwdCount', 'MeanLen', 'PktCount']
+
+Family: SSDP
+  ROC-AUC: 1.0000, PR-AUC: 1.0000
+  Top Separators: ['W_NewFlows', 'MinLen', 'VarLen']
+
+Family: TLS
+  ROC-AUC: 1.0000, PR-AUC: 1.0000
+  Top Separators: ['FwdCount', 'MeanLen', 'PktCount']
+
+Family: MIRAI
+  ROC-AUC: 0.9999, PR-AUC: 0.9999
+  Top Separators: ['W_NewFlows', 'FwdCount', 'W_RSTPerSec']
+
+Family: NMAP_SCANS
+  ROC-AUC: 1.0000, PR-AUC: 1.0000
+  Top Separators: ['W_NewFlows', 'MeanLen', 'FwdCount']
+
+Family: SLOWLORIS
+  ROC-AUC: 1.0000, PR-AUC: 1.0000
+  Top Separators: ['PktCount', 'MeanLen', 'Dur']
+
+Family: SLOWHTTP_HEADERS
+  ROC-AUC: 1.0000, PR-AUC: 1.0000
+  Top Separators: ['W_NewFlows', 'MeanLen', 'FwdCount']
+
+Family: SLOWHTTP_BODY
+  ROC-AUC: 1.0000, PR-AUC: 1.0000
+  Top Separators: ['W_NewFlows', 'MeanLen', 'PktCount']
+
+Family: HULK
+  ROC-AUC: 1.0000, PR-AUC: 1.0000
+  Top Separators: ['FwdCount', 'MeanLen', 'PktCount']
+
+Family: HTTP_FLOOD
+  ROC-AUC: 1.0000, PR-AUC: 1.0000
+  Top Separators: ['MinIAT', 'TCPWin', 'VarLen']
+
+Family: UDP_FLOOD
+  ROC-AUC: 1.0000, PR-AUC: 1.0000
+  Top Separators: ['W_NewFlows', 'MinLen', 'PktCount']
+
+Family: ICMP_FLOOD
+  ROC-AUC: 1.0000, PR-AUC: 1.0000
+  Top Separators: ['MinLen', 'VarLen', 'MaxIAT']
+
+Family: DNS_AMP
+  ROC-AUC: 1.0000, PR-AUC: 1.0000
+  Top Separators: ['W_NewFlows', 'MeanLen', 'MaxIAT']
+
+Family: SQLI
+  ROC-AUC: 1.0000, PR-AUC: 1.0000
+  Top Separators: ['IsRST', 'MeanLen', 'PktCount']
+
+Family: XSS
+  ROC-AUC: 1.0000, PR-AUC: 1.0000
+  Top Separators: ['FwdCount', 'MeanLen', 'PktCount']
+
+Family: FULL_PORTSCAN
+  ROC-AUC: 1.0000, PR-AUC: 1.0000
+  Top Separators: ['W_NewFlows', 'MeanLen', 'FwdCount']
+
+Family: BOT_C2
+  ROC-AUC: 0.9995, PR-AUC: 0.9966
+  Top Separators: ['FwdCount', 'PktCount', 'MeanLen']
+
+4. VarLen Investigation
+-----------------------
+ATTACK VarLen == 0: 660364 (66.04%)
+ATTACK VarLen < 10: 934768 (93.48%)
+BENIGN VarLen == 0: 9727 (0.97%)
+BENIGN VarLen < 10: 10217 (1.02%)
+
+Attack Families heavily contributing to VarLen == 0:
+  UDP_FLOOD: 169418
+  ICMP_FLOOD: 151204
+  NMAP_SCANS: 85295
+  FULL_PORTSCAN: 85079
+  SYN: 77544
+  DNS_AMP: 21086
+  MIRAI: 15298
+  SSDP: 14358
+  TLS: 12881
+  HULK: 10546
+  XSS: 5532
+  SLOWHTTP_BODY: 4010
+  SLOWHTTP_HEADERS: 3981
+  BOT_C2: 2454
+  SLOWLORIS: 1600
+  SQLI: 70
+  HTTP_FLOOD: 8
+
+5. PktCount & Bytes Investigation
+---------------------------------
+ATTACK PktCount > 1000: 14.32%
+BENIGN PktCount > 1000: 77.17%
+ATTACK Bytes > 1M: 14.57%
+BENIGN Bytes > 1M: 78.67%
+
+Volumetric attacks inherently produce extreme packet counts and bytes. This is primarily a behavioral artifact of DDoS tools targeting the network, rather than a passive collection artifact.
+
+6. MaxIAT Investigation
+-----------------------
+ATTACK MaxIAT Mean: 1.6726, Median: 0.0000
+BENIGN MaxIAT Mean: 16.7881, Median: 8.7943
+Many SYN and UDP floods blast packets continuously with near-zero inter-arrival times, while organic benign traffic has human-driven wait times (reading pages, background keep-alives). This drives MaxIAT to 0 for floods.
+
+7. Cross-Class Overlap
+----------------------
+24 exact cross-class duplicate feature vectors preserved.
+
+8. Final Assessment
+-------------------
+CLASSIFICATION: MIXED
+
+Reasoning: DDoS floods inherently use identical small packets (like 54/64 bytes) causing VarLen=0. This is a real behavioral trait of a flood. However, because it is SO perfectly uniform across 1M rows, the model relies on it too heavily. It is a mix of legitimate behavior and tool-generation bias.

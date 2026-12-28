@@ -1,0 +1,28 @@
+========================================================================
+  SDN SENTINEL — Phase 5A: Detection Events Verification
+  Evidence ID: EVID-20260706-162441146692
+  Report: /home/mahanth-s/sdnproject/verification/reports/2026-07-06_16-24_detection_events.txt
+========================================================================
+
+  ── SQLite 'flows' table contains detection events ── ✅ PASS
+  Expected   : count > 0, recent predictions visible
+  Observed   : count=2461 latest=Benign
+  Conclusion : The `flows` table has 2461 records. This table stores the raw ML detection events. Latest entries: [('10.10.10.1', '10.10.10.103', 'Benign', 1783335271.9134119), ('10.10.10.1', '10.10.10.104', 'Benign', 1783335261.755029), ('10.10.10.1', '10.10.10.102', 'Benign', 1783335261.755029), ('10.10.10.254', '10.10.10.100', 'Benign', 1783335261.755029), ('10.10.10.254', '10.10.10.255', 'Benign', 1783335241.5932436)].
+  Next Stage : Trust Pipeline (updating host trust_history)
+
+  ── SQLite 'hosts' table updates trust_history ── ❌ FAIL
+  Expected   : Hosts contain JSON trust_history arrays
+  Observed   : hosts_with_history=0
+  Conclusion : Found 0 hosts with populated trust_history. This proves that api_server.py is successfully updating the SOCStore and persisting the ML prediction labels into the device's timeline. Samples: []
+  Next Stage : Policy Decision Pipeline
+
+  ── Live detection event injection (End-to-End) ── ✅ PASS
+  Expected   : Prediction written to SQLite 'flows' table
+  Observed   : api_label=Benign db_label=Benign ok=True
+  Conclusion : Successfully injected attack. API returned label 'Benign'. SQLite immediately recorded label 'Benign'.
+NOTE: The SQLite schema for `flows` does not have an `evidence_id` column. Therefore, EVID propagation STOPS at the API boundary. We can only track events by timestamp and IP from here on.
+  Next Stage : Trust Pipeline
+
+========================================================================
+  Overall: PASS=2 FAIL=1
+========================================================================

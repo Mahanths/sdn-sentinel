@@ -1,0 +1,11 @@
+{
+  "git_commit": "e3c549d684f32545e9c6fa457fc0176cd375bdd1",
+  "build_timestamp": "2026-08-02T09:41:11.393241+00:00",
+  "java_version": "openjdk version \"17.0.19\" 2026-04-21",
+  "python_version": "Python 3.12.3",
+  "onos_version": "grep: /root/onos/apache-karaf-4.2.14/system/org/onosproject/onos-api/maven-metadata-local.xml: No such file or directory",
+  "ubuntu_version": "Ubuntu 24.04.4 LTS",
+  "kernel_version": "7.0.0-28-generic",
+  "ovs_version": "ovs-vsctl (Open vSwitch) 3.3.4",
+  "mininet_version": "2.3.0"
+}

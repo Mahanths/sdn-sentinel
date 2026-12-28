@@ -1,0 +1,22 @@
+{
+    "git.ignoreLimitWarning": true,
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "python.defaultInterpreterPath": "/home/mahanth-s/sdnproject/venv/bin/python",
+    "python.analysis.extraPaths": [
+        "/home/mahanth-s/sdnproject/venv/lib/python3.12/site-packages"
+    ]
+}{
+    "git.ignoreLimitWarning": true,
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "python.defaultInterpreterPath": "/home/mahanth-s/sdnproject/venv/bin/python",
+    "python.analysis.extraPaths": [
+        "/home/mahanth-s/sdnproject/venv/lib/python3.12/site-packages"
+    ]
+}{
+    "git.ignoreLimitWarning": true,
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "python.defaultInterpreterPath": "/home/mahanth-s/sdnproject/venv/bin/python",
+    "python.analysis.extraPaths": [
+        "/home/mahanth-s/sdnproject/venv/lib/python3.12/site-packages"
+    ]
+}

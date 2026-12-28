@@ -1,0 +1,48 @@
+# SDN Sentinel A1.3.1 — Least-Privilege DPI Capture Service
+# Runs as dedicated unprivileged user `sentinel-dpi`, NOT root.
+# Uses ONLY CAP_NET_RAW (for AF_PACKET capture on mirror0 with --no-promiscuous-mode).
+# CAP_NET_ADMIN is intentionally omitted; enable promiscuous mode on mirror0 once
+# at bridge-creation time if required by the OVS port type.
+
+[Unit]
+Description=SDN Sentinel DPI Mirror Capture Agent
+After=network.target openvswitch-switch.service
+Wants=openvswitch-switch.service
+
+[Service]
+Type=simple
+User=sentinel-dpi
+Group=sentinel-dpi
+UMask=0027
+
+# Minimal Linux capability: CAP_NET_RAW only (no CAP_NET_ADMIN, no root)
+CapabilityBoundingSet=CAP_NET_RAW
+AmbientCapabilities=CAP_NET_RAW
+NoNewPrivileges=true
+
+# Filesystem hardening
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+# Dedicated DB directory owned by sentinel-dpi:sdn-api-readers (mode 2750)
+ReadWritePaths=/var/lib/sentinel-dpi
+
+ExecStart=/home/mahanth-s/sdnproject/venv/bin/python3 -u /home/mahanth-s/sdnproject/brain/dpi_agent.py \
+    --interface mirror0 \
+    --db-path /var/lib/sentinel-dpi/packet_forensics.db \
+    --no-promisc \
+    --bpf "not port 8181 and not port 5000 and not port 5173"
+
+Restart=on-failure
+RestartSec=2s
+TimeoutStopSec=12s
+
+[Install]
+WantedBy=multi-user.target
+

@@ -1,0 +1,14 @@
+=== Class Separation Analysis ===
+Benign Anomaly Score - Mean: 0.9745, Std: 0.1474
+Attack Anomaly Score - Mean: 0.9401, Std: 0.1654
+
+=== Correlation & Mutual Information ===
+Pearson Correlation with Label: -0.0972
+Mutual Information with Label: 0.3371
+
+=== Incremental Predictive Value ===
+Without Anomaly Score - AUC: 0.9946, F1: 0.9226
+With Anomaly Score    - AUC: 0.9952, F1: 0.9283
+Difference            - AUC: +0.0007, F1: +0.0057
+
+Anomaly_Score Feature Importance Rank: 6 out of 41

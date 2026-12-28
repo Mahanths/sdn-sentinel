@@ -1,0 +1,43 @@
+{
+  "dataset_id": "DS-0012",
+  "dataset_name": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX",
+  "provenance": {
+    "source_name": "/home/mahanth-s/CICIDS2018_ML",
+    "source_directory": "/home/mahanth-s/CICIDS2018_ML",
+    "discovery_timestamp": "2026-07-23T19:10:12.852459",
+    "original_filename": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+    "copied_filename": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+    "sha256": "6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5",
+    "size_bytes": 83102436,
+    "audit_version": "1.1"
+  },
+  "rows": 288602,
+  "columns": 79,
+  "representation": "Flow-level, CICFlowMeter-derived",
+  "label_metadata": {
+    "total_unique": 2,
+    "type": "Binary",
+    "suspected_benign": [
+      "BENIGN"
+    ],
+    "suspected_attack": [
+      "Infiltration"
+    ],
+    "suspected_unknown": [],
+    "label_column": " Label"
+  },
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "qualified": "Pending",
+  "parsing_statistics": {
+    "parsing_time_sec": 1.82,
+    "hashing_time_sec": 0.17,
+    "rows_per_sec": 158216
+  },
+  "quality_score_informational": {
+    "Integrity": "20/20",
+    "Completeness": "16/20",
+    "Documentation": "10/10",
+    "Parse Success": "20/20"
+  }
+}

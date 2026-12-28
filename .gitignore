@@ -1,0 +1,154 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/
+*.out
+
+# Temporary files
+*.tmp
+*.bak
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IMPORTANT: Keep these directories (even if empty)
+# DO NOT IGNORE THESE - They contain critical data
+# data/collected/
+# data/raw/
+# data/processed/
+# ml_models/models/
+
+# But DO ignore large datasets from public sources (they can be redownloaded)
+# Comment out the line below ONLY if you're committing raw data
+# data/raw/*.csv
+# data/processed/*.pkl
+# data/processed/*.parquet
+
+# Runtime Data
+*.db
+*.db-shm
+*.db-journal
+runtime/
+onos-security-app/target/
+enforcement_journal.json
+artifacts/
+
+
+# Local Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Java/Maven build output
+**/target/
+target/
+target_old/
+
+# Runtime / local state
+*.db
+*.db-shm
+*.db-journal
+*.pid
+runtime/
+logs/
+
+# Packet captures
+*.pcap
+*.pcapng
+
+# Large generated datasets
+*.csv
+*.parquet
+*.jsonl
+
+# Compiled artifacts
+*.class
+*.jar
+
+# Temporary/debug artifacts
+*.tmp
+*.bak
+
+# Secrets, environment files, and private keys
+.env
+.env.*
+*.env
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+
+# Databases, journals, and backups
+*.db-wal
+*.db.archived
+*.sqlite
+*.sqlite3
+enforcement_journal.*.json
+*.backup.json
+
+# Build outputs and frontend dependencies
+node_modules/
+*.oar
+
+# Large raw arrays and scratch/debug dumps
+*.npy
+scratch/
+/**113
+/after.stat
+/before.stat
+/before_test.stat
+/h1
+/pingall
+/onos_logs.txt
+/onos_logs_new.txt
+/onos_end_logs.txt
+/onos_recent_logs.txt
+/debug_output.txt
+/test_logs.txt
+/thread_dump.txt
+/diagnostics_output.txt
+/forensic.txt

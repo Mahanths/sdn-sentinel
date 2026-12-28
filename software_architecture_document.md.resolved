@@ -1,0 +1,544 @@
+# Software Architecture Document (SAD)
+
+**ONOS Security Platform — `org.sdnsentinel.security`**
+**Version:** 1.0 (Architecture Freeze)
+
+---
+
+## 1. Component Diagram
+
+```mermaid
+graph TB
+    subgraph External["External Systems"]
+        Dashboard["Dashboard (React)"]
+        Flask["Flask Backend (ML Engine)"]
+    end
+
+    subgraph ONOS["Custom ONOS Security Platform"]
+        REST["REST API Layer\n/api/v1/security/*"]
+        AUTH["Auth + Validation\n+ Normalization"]
+        CR["Conflict Resolver"]
+        SM["Security Manager\n(Orchestrator)"]
+        PE["Policy Engine\n(FSM + Versioned Policies)"]
+        SIM["Simulation Engine"]
+        EP["Execution Planner"]
+        EE["Enforcement Engine\n(Parallel Executor)"]
+        VE["Verification Engine"]
+        RB["Rollback Engine"]
+
+        FM["Flow Manager"]
+        MM["Meter Manager"]
+        IM["Intent Manager"]
+
+        HCM["Host Context\nManager"]
+        TM["Trust Manager"]
+        SS["Security Store\n(ConsistentMap)"]
+        DR["Device Registry"]
+        PAR["Protected Assets\nRegistry"]
+
+        EB["Event Bus"]
+        RE["Replay Engine"]
+        SYNC["State\nSynchronizer"]
+        SCHED["Scheduler"]
+        AUDIT["Audit Service"]
+        MET["Metrics Engine"]
+    end
+
+    subgraph ONOSCore["ONOS Core Services"]
+        FRS["FlowRuleService"]
+        MS["MeterService"]
+        IS["IntentService"]
+        HS["HostService"]
+        DS["DeviceService"]
+        CS["CoreService"]
+        STS["StorageService"]
+    end
+
+    subgraph DataPlane["Data Plane"]
+        OVS["OVS Switch (s1)"]
+        AP["TP-Link AP\n10.10.10.254"]
+        Clients["Wi-Fi Clients"]
+    end
+
+    Dashboard -->|"POST /api/security/enforce"| Flask
+    Flask -->|"POST /api/v1/security/enforce"| REST
+
+    REST --> AUTH --> CR --> SM
+    SM --> PE --> EP
+    EP --> SIM
+    SIM -->|"pass"| EE
+    SIM -->|"fail"| REST
+    EE --> FM & MM & IM
+    EE --> VE
+    VE -->|"fail"| RB
+    SM --> HCM & TM
+    HCM --> SS
+    TM --> SS
+    PE --> PAR & DR
+
+    FM --> FRS
+    MM --> MS
+    IM --> IS
+    HCM --> HS
+    DR --> DS
+
+    SS --> STS
+    RE --> SS
+    SYNC --> FRS & SS
+
+    SM --> EB
+    EB --> AUDIT & MET & RE & SCHED
+
+    FRS --> OVS
+    OVS --> AP --> Clients
+```
+
+---
+
+## 2. Package Diagram
+
+```mermaid
+graph LR
+    subgraph api["api"]
+        WR["SecurityWebResource"]
+    end
+
+    subgraph model["model"]
+        HSR["HostSecurityRecord"]
+        SS2["SecurityState"]
+        ER["EnforcementRequest"]
+        ERsp["EnforcementResponse"]
+        ExP["ExecutionPlan"]
+        ExS["ExecutionStep"]
+        POL["Policy"]
+        AE["AuditEntry"]
+        MP["MeterProfile"]
+        AP2["ActionProfile"]
+    end
+
+    subgraph service["service (interfaces)"]
+        SSvc["SecurityService"]
+        PSvc["PolicyService"]
+        ESvc["EnforcementService"]
+        FMSvc["FlowManagerService"]
+        MMSvc["MeterManagerService"]
+        TMSvc["TrustManagerService"]
+        HRSvc["HostRegistryService"]
+        SSSvc["SecurityStoreService"]
+        AuSvc["AuditService"]
+        MeSvc["MetricsService"]
+    end
+
+    subgraph impl["impl (implementations)"]
+        SMgr["SecurityManager"]
+        PEI["PolicyEngineImpl"]
+        EEI["EnforcementEngineImpl"]
+        FMI["FlowManagerImpl"]
+        MMI["MeterManagerImpl"]
+        IMI["IntentManagerImpl"]
+        TMI["TrustManagerImpl"]
+        HRI["HostRegistryImpl"]
+        SSI["SecurityStoreImpl"]
+        VEng["VerificationEngine"]
+        RBEng["RollbackEngine"]
+        REng["ReplayEngine"]
+        SyncEng["StateSynchronizer"]
+        SchI["SchedulerImpl"]
+        SimEng["SimulationEngine"]
+        CRI["ConflictResolverImpl"]
+        AuI["AuditServiceImpl"]
+        MeI["MetricsServiceImpl"]
+    end
+
+    subgraph event["event"]
+        SE["SecurityEvent"]
+        SL["SecurityListener"]
+    end
+
+    subgraph listener["listener"]
+        OHL["OnosHostListener"]
+        ODL["OnosDeviceListener"]
+    end
+
+    subgraph template["template"]
+        FT["FlowTemplates"]
+        MT["MeterTemplates"]
+        APT["ActionProfileTemplates"]
+    end
+
+    subgraph config["config"]
+        SC["SecurityConfig"]
+        PARR["ProtectedAssetsRegistry"]
+    end
+
+    api --> service
+    impl --> service
+    impl --> model
+    impl --> template
+    impl --> event
+    listener --> service
+    api --> model
+    config --> model
+```
+
+---
+
+## 3. Security State Machine
+
+```mermaid
+stateDiagram-v2
+    [*] --> UNKNOWN: Host Discovered
+
+    UNKNOWN --> LEARNING: Begin Observation
+
+    LEARNING --> TRUSTED: Trust >= 80 (sustained)
+    LEARNING --> MONITORED: Trust 50-79
+
+    TRUSTED --> MONITORED: Trust drops below 80 (sustained)
+    MONITORED --> TRUSTED: Trust >= 80 (sustained)
+    MONITORED --> RATE_LIMITED: Trust drops below 50 (sustained)
+
+    RATE_LIMITED --> MONITORED: Trust rises above 50 (sustained)
+    RATE_LIMITED --> ISOLATED: Trust drops below 20 (sustained)
+
+    ISOLATED --> RATE_LIMITED: Trust rises above 20 (sustained)
+    ISOLATED --> BLOCKED: Trust drops below 5 OR critical attack
+
+    BLOCKED --> RECOVERING: No attacks for recovery_timeout
+    RECOVERING --> TRUSTED: Trust >= 80 after recovery period
+    RECOVERING --> BLOCKED: New attack during recovery
+
+    TRUSTED --> BLOCKED: Emergency Block (admin/critical)
+    MONITORED --> BLOCKED: Emergency Block
+    RATE_LIMITED --> BLOCKED: Emergency Block
+    ISOLATED --> BLOCKED: Emergency Block
+```
+
+---
+
+## 4. Enforcement Pipeline Sequence
+
+```mermaid
+sequenceDiagram
+    participant F as Flask
+    participant R as REST API
+    participant A as Auth+Validate
+    participant C as ConflictResolver
+    participant S as SecurityManager
+    participant P as PolicyEngine
+    participant SIM as SimulationEngine
+    participant E as EnforcementEngine
+    participant V as VerificationEngine
+    participant RB as RollbackEngine
+    participant ST as SecurityStore
+    participant AU as AuditService
+    participant EB as EventBus
+
+    F->>R: POST /api/v1/security/enforce
+    R->>A: Validate + Normalize
+    A->>C: Check conflicts
+    C->>S: Resolved request (TX-ID assigned)
+    S->>P: Evaluate (trust, context, FSM)
+    P-->>S: ExecutionPlan + policyVersion
+    S->>SIM: Simulate plan (dry-run)
+    alt Simulation fails
+        SIM-->>R: Error (zero side effects)
+    else Simulation passes
+        SIM-->>S: Plan approved
+        S->>E: Execute plan (parallel groups)
+        E->>V: Verify all steps
+        alt Verification passes
+            V-->>S: PASSED
+            S->>ST: Persist new state
+            S->>AU: Write audit entry
+            S->>EB: Publish SecurityEvent
+            S-->>R: EnforcementResponse (success)
+        else Verification fails
+            V->>RB: Rollback (LIFO undo)
+            RB-->>S: Rolled back
+            S-->>R: EnforcementResponse (failed, rolled back)
+        end
+    end
+    R-->>F: JSON Response
+```
+
+---
+
+## 5. Block Enforcement Detail
+
+```mermaid
+sequenceDiagram
+    participant EE as EnforcementEngine
+    participant FM as FlowManager
+    participant MM as MeterManager
+    participant IM as IntentManager
+    participant FRS as FlowRuleService
+    participant MS as MeterService
+
+    Note over EE: HARD_BLOCK profile selected
+    
+    par Cleanup (parallel)
+        EE->>FM: removeAllFlows(mac)
+        FM->>FRS: removeFlowRulesById(appId, mac)
+        EE->>MM: removeMeter(mac)
+        MM->>MS: withdraw(meterRequest)
+        EE->>IM: removeIntents(mac)
+    end
+
+    Note over EE: Barrier - wait for cleanup
+
+    par Install (parallel)
+        EE->>FM: installBlockFlows(HARD_BLOCK, device, mac)
+        FM->>FRS: applyFlowRules(IPv4_DROP)
+        FM->>FRS: applyFlowRules(ARP_DROP)
+        FM->>FRS: applyFlowRules(IPv6_DROP)
+        FM->>FRS: applyFlowRules(ICMP_DROP)
+        FM->>FRS: applyFlowRules(DHCP_DROP)
+        FM->>FRS: applyFlowRules(DNS_DROP)
+    end
+
+    Note over EE: Verify all 6 flows installed
+```
+
+---
+
+## 6. Rollback Sequence
+
+```mermaid
+sequenceDiagram
+    participant EE as EnforcementEngine
+    participant FM as FlowManager
+    participant MM as MeterManager
+    participant VE as VerificationEngine
+    participant RB as RollbackEngine
+
+    EE->>MM: createMeter(device, 1024kbps)
+    MM-->>EE: meterId=42 ✓
+    EE->>RB: push(undo: removeMeter 42)
+    
+    EE->>FM: installRateLimitFlow(device, mac, meterId=42)
+    FM-->>EE: flowId=abc ✓
+    EE->>RB: push(undo: removeFlow abc)
+
+    EE->>VE: verify(flows=[abc], meters=[42])
+    VE-->>EE: FAIL (flow abc not found in datapath)
+
+    Note over RB: LIFO Undo Stack
+    RB->>FM: removeFlow(abc)
+    RB->>MM: removeMeter(42)
+    RB-->>EE: Rollback complete
+```
+
+---
+
+## 7. Storage Schema
+
+```mermaid
+erDiagram
+    HOST_STORE {
+        MacAddress mac PK
+        IpAddress ip
+        SecurityState state
+        float trustScore
+        float behaviourScore
+        float riskScore
+        int policyVersion
+        String actionProfile
+        long firstSeen
+        long lastSeen
+        String deviceType
+        String manufacturer
+    }
+
+    POLICY_STORE {
+        String policyId PK
+        int version
+        String action
+        float trustMin
+        float trustMax
+        String profile
+        long createdAt
+    }
+
+    AUDIT_STORE {
+        String transactionId PK
+        MacAddress mac
+        String source
+        SecurityState fromState
+        SecurityState toState
+        String action
+        String profile
+        int policyVersion
+        int flowsInstalled
+        int metersCreated
+        long latencyMs
+        String result
+        long timestamp
+    }
+
+    FLOW_REGISTRY {
+        FlowId flowId PK
+        MacAddress mac FK
+        DeviceId deviceId
+        int priority
+        String action
+        String transactionId FK
+        long installedAt
+    }
+
+    HOST_STORE ||--o{ FLOW_REGISTRY : "has flows"
+    HOST_STORE ||--o{ AUDIT_STORE : "has audit trail"
+```
+
+---
+
+## 8. Flow Lifecycle
+
+```mermaid
+stateDiagram-v2
+    [*] --> PLANNED: ExecutionPlanner creates step
+    PLANNED --> SIMULATED: SimulationEngine validates
+    SIMULATED --> INSTALLING: EnforcementEngine submits
+    INSTALLING --> INSTALLED: FlowRuleService confirms
+    INSTALLED --> VERIFIED: VerificationEngine reads back
+    VERIFIED --> ACTIVE: Flow in datapath confirmed
+    
+    INSTALLING --> FAILED: FlowRuleService error
+    INSTALLED --> DRIFT_DETECTED: StateSynchronizer finds mismatch
+    DRIFT_DETECTED --> INSTALLING: Auto-repair
+    FAILED --> ROLLED_BACK: RollbackEngine undoes
+    ACTIVE --> REMOVING: Allow/policy change
+    REMOVING --> REMOVED: Flow deleted
+    REMOVED --> [*]
+```
+
+---
+
+## 9. Meter Lifecycle
+
+```mermaid
+stateDiagram-v2
+    [*] --> REQUESTED: EnforcementEngine needs meter
+    REQUESTED --> CREATING: MeterManager.submit()
+    CREATING --> CREATED: MeterService confirms
+    CREATED --> ATTACHED: Flow references meter
+    ATTACHED --> ACTIVE: Verification passes
+    
+    CREATING --> FAILED: MeterService error
+    FAILED --> ROLLED_BACK: RollbackEngine
+    ACTIVE --> WITHDRAWING: Policy change
+    WITHDRAWING --> WITHDRAWN: MeterService.withdraw()
+    WITHDRAWN --> [*]
+```
+
+---
+
+## 10. State Synchronizer Loop
+
+```mermaid
+flowchart TD
+    A["Timer fires (every 60s)"] --> B["Read SecurityStore\n(desired state per host)"]
+    B --> C["Read FlowRuleService\n(actual flows in OVS)"]
+    C --> D["Read MeterService\n(actual meters)"]
+    D --> E{"Desired == Actual?"}
+    E -->|Yes| F["No action"]
+    E -->|No| G["Log DRIFT_DETECTED"]
+    G --> H["Re-install missing\nflows/meters"]
+    H --> I["Verify repair"]
+    I --> J["Publish SecurityEvent\nSTATE_REPAIRED"]
+```
+
+---
+
+## 11. Class Dependency Diagram (Core)
+
+```mermaid
+graph TD
+    AppComponent --> SecurityManager
+    AppComponent --> SecurityWebResource
+    AppComponent --> OnosHostListener
+    AppComponent --> OnosDeviceListener
+
+    SecurityWebResource --> SecurityService
+
+    SecurityManager -.implements.-> SecurityService
+    SecurityManager --> ConflictResolverImpl
+    SecurityManager --> PolicyEngineImpl
+    SecurityManager --> SimulationEngine
+    SecurityManager --> EnforcementEngineImpl
+    SecurityManager --> HostRegistryImpl
+    SecurityManager --> TrustManagerImpl
+    SecurityManager --> SecurityStoreImpl
+    SecurityManager --> AuditServiceImpl
+    SecurityManager --> MetricsServiceImpl
+
+    PolicyEngineImpl -.implements.-> PolicyService
+    EnforcementEngineImpl -.implements.-> EnforcementService
+
+    EnforcementEngineImpl --> FlowManagerImpl
+    EnforcementEngineImpl --> MeterManagerImpl
+    EnforcementEngineImpl --> IntentManagerImpl
+    EnforcementEngineImpl --> VerificationEngine
+    EnforcementEngineImpl --> RollbackEngine
+
+    FlowManagerImpl --> FlowTemplates
+    MeterManagerImpl --> MeterTemplates
+    FlowManagerImpl --> FlowRuleService
+    MeterManagerImpl --> MeterService
+    IntentManagerImpl --> IntentService
+
+    SecurityStoreImpl --> StorageService
+    HostRegistryImpl --> HostService
+    HostRegistryImpl --> DeviceService
+
+    ReplayEngine --> SecurityStoreImpl
+    ReplayEngine --> EnforcementEngineImpl
+    StateSynchronizer --> SecurityStoreImpl
+    StateSynchronizer --> FlowRuleService
+    SchedulerImpl --> SecurityManager
+```
+
+---
+
+## 12. End-to-End Sequence: Phone Connects
+
+```mermaid
+sequenceDiagram
+    participant Phone
+    participant AP as TP-Link AP
+    participant OVS as OVS (s1)
+    participant ONOS as ONOS Core
+    participant SEC as Security Platform
+    participant Flask as Flask ML
+    participant Dash as Dashboard
+
+    Phone->>AP: Wi-Fi Association
+    AP->>OVS: Frame (DHCP Discover)
+    OVS->>ONOS: Packet-In (new host)
+    ONOS->>SEC: HostEvent(HOST_ADDED)
+    SEC->>SEC: Create HostSecurityRecord
+    SEC->>SEC: State: UNKNOWN → LEARNING
+    SEC->>SEC: Apply LEARNING policy (observe, no block)
+    
+    Note over Phone,OVS: Phone gets IP via DHCP (10.10.10.103)
+    
+    Flask->>SEC: POST /enforce {mac, trust:92, reason:"clean"}
+    SEC->>SEC: PolicyEngine: LEARNING → TRUSTED
+    SEC->>SEC: No enforcement needed (TRUSTED = normal forwarding)
+    SEC-->>Flask: {txId, oldState:LEARNING, newState:TRUSTED}
+    
+    Note over Phone: Normal Internet access
+    
+    Flask->>SEC: POST /enforce {mac, trust:15, reason:"DDoS detected"}
+    SEC->>SEC: PolicyEngine: TRUSTED → ISOLATED (QUARANTINE profile)
+    SEC->>SEC: SimulationEngine: plan OK
+    SEC->>SEC: EnforcementEngine: install isolation flows
+    SEC->>SEC: VerificationEngine: PASSED
+    SEC->>SEC: EventBus: STATE_CHANGED
+    SEC-->>Flask: {txId, TRUSTED→ISOLATED, flows:5, verification:PASSED}
+    Flask-->>Dash: Host state updated
+```
+
+---
+
+This document is the architectural contract. No structural changes after this point — only implementation details within the defined module boundaries.

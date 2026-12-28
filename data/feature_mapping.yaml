@@ -1,0 +1,161 @@
+features:
+  - name: "Flow Duration"
+    type: "numeric"
+    unit: "microseconds"
+    aliases: ["Flow Duration", "FlowDuration", "flow_duration"]
+  - name: "Tot Fwd Pkts"
+    type: "numeric"
+    unit: "count"
+    aliases: ["Total Fwd Packets", "Tot Fwd Pkts", "Total Fwd Pkts", "total_fwd_packets"]
+  - name: "Tot Bwd Pkts"
+    type: "numeric"
+    unit: "count"
+    aliases: ["Total Backward Packets", "Tot Bwd Pkts", "Total Bwd Pkts", "total_bwd_packets"]
+  - name: "TotLen Fwd Pkts"
+    type: "numeric"
+    unit: "bytes"
+    aliases: ["Total Length of Fwd Packets", "TotLen Fwd Pkts", "Fwd Total Bytes", "total_length_of_fwd_packets"]
+  - name: "TotLen Bwd Pkts"
+    type: "numeric"
+    unit: "bytes"
+    aliases: ["Total Length of Bwd Packets", "TotLen Bwd Pkts", "Bwd Total Bytes", "total_length_of_bwd_packets"]
+  - name: "Fwd Pkt Len Max"
+    type: "numeric"
+    unit: "bytes"
+    aliases: ["Fwd Packet Length Max", "Fwd Pkt Len Max", "fwd_packet_length_max"]
+  - name: "Fwd Pkt Len Min"
+    type: "numeric"
+    unit: "bytes"
+    aliases: ["Fwd Packet Length Min", "Fwd Pkt Len Min", "fwd_packet_length_min"]
+  - name: "Fwd Pkt Len Mean"
+    type: "numeric"
+    unit: "bytes"
+    aliases: ["Fwd Packet Length Mean", "Fwd Pkt Len Mean", "fwd_packet_length_mean"]
+  - name: "Fwd Pkt Len Std"
+    type: "numeric"
+    unit: "bytes"
+    aliases: ["Fwd Packet Length Std", "Fwd Pkt Len Std", "fwd_packet_length_std"]
+  - name: "Bwd Pkt Len Max"
+    type: "numeric"
+    unit: "bytes"
+    aliases: ["Bwd Packet Length Max", "Bwd Pkt Len Max", "bwd_packet_length_max"]
+  - name: "Bwd Pkt Len Min"
+    type: "numeric"
+    unit: "bytes"
+    aliases: ["Bwd Packet Length Min", "Bwd Pkt Len Min", "bwd_packet_length_min"]
+  - name: "Bwd Pkt Len Mean"
+    type: "numeric"
+    unit: "bytes"
+    aliases: ["Bwd Packet Length Mean", "Bwd Pkt Len Mean", "bwd_packet_length_mean"]
+  - name: "Bwd Pkt Len Std"
+    type: "numeric"
+    unit: "bytes"
+    aliases: ["Bwd Packet Length Std", "Bwd Pkt Len Std", "bwd_packet_length_std"]
+  - name: "Flow Byts/s"
+    type: "numeric"
+    unit: "bytes/second"
+    aliases: ["Flow Bytes/s", "Flow Byts/s", "flow_bytes_s"]
+  - name: "Flow Pkts/s"
+    type: "numeric"
+    unit: "packets/second"
+    aliases: ["Flow Packets/s", "Flow Pkts/s", "flow_packets_s"]
+  - name: "Flow IAT Mean"
+    type: "numeric"
+    unit: "microseconds"
+    aliases: ["Flow IAT Mean", "flow_iat_mean"]
+  - name: "Flow IAT Std"
+    type: "numeric"
+    unit: "microseconds"
+    aliases: ["Flow IAT Std", "flow_iat_std"]
+  - name: "Flow IAT Max"
+    type: "numeric"
+    unit: "microseconds"
+    aliases: ["Flow IAT Max", "flow_iat_max"]
+  - name: "Flow IAT Min"
+    type: "numeric"
+    unit: "microseconds"
+    aliases: ["Flow IAT Min", "flow_iat_min"]
+  - name: "Fwd IAT Tot"
+    type: "numeric"
+    unit: "microseconds"
+    aliases: ["Fwd IAT Total", "Fwd IAT Tot", "fwd_iat_total"]
+  - name: "Fwd IAT Mean"
+    type: "numeric"
+    unit: "microseconds"
+    aliases: ["Fwd IAT Mean", "fwd_iat_mean"]
+  - name: "Fwd IAT Std"
+    type: "numeric"
+    unit: "microseconds"
+    aliases: ["Fwd IAT Std", "fwd_iat_std"]
+  - name: "Fwd IAT Max"
+    type: "numeric"
+    unit: "microseconds"
+    aliases: ["Fwd IAT Max", "fwd_iat_max"]
+  - name: "Fwd IAT Min"
+    type: "numeric"
+    unit: "microseconds"
+    aliases: ["Fwd IAT Min", "fwd_iat_min"]
+  - name: "Bwd IAT Tot"
+    type: "numeric"
+    unit: "microseconds"
+    aliases: ["Bwd IAT Total", "Bwd IAT Tot", "bwd_iat_total"]
+  - name: "Bwd IAT Mean"
+    type: "numeric"
+    unit: "microseconds"
+    aliases: ["Bwd IAT Mean", "bwd_iat_mean"]
+  - name: "Bwd IAT Std"
+    type: "numeric"
+    unit: "microseconds"
+    aliases: ["Bwd IAT Std", "bwd_iat_std"]
+  - name: "Bwd IAT Max"
+    type: "numeric"
+    unit: "microseconds"
+    aliases: ["Bwd IAT Max", "bwd_iat_max"]
+  - name: "Bwd IAT Min"
+    type: "numeric"
+    unit: "microseconds"
+    aliases: ["Bwd IAT Min", "bwd_iat_min"]
+  - name: "Fwd PSH Flags"
+    type: "numeric"
+    unit: "count"
+    aliases: ["Fwd PSH Flags", "fwd_psh_flags"]
+  - name: "Bwd PSH Flags"
+    type: "numeric"
+    unit: "count"
+    aliases: ["Bwd PSH Flags", "bwd_psh_flags"]
+  - name: "Fwd URG Flags"
+    type: "numeric"
+    unit: "count"
+    aliases: ["Fwd URG Flags", "fwd_urg_flags"]
+  - name: "Bwd URG Flags"
+    type: "numeric"
+    unit: "count"
+    aliases: ["Bwd URG Flags", "bwd_urg_flags"]
+  - name: "Fwd Header Len"
+    type: "numeric"
+    unit: "bytes"
+    aliases: ["Fwd Header Length", "Fwd Header Len", "fwd_header_length"]
+  - name: "Bwd Header Len"
+    type: "numeric"
+    unit: "bytes"
+    aliases: ["Bwd Header Length", "Bwd Header Len", "bwd_header_length"]
+  - name: "Fwd Pkts/s"
+    type: "numeric"
+    unit: "packets/second"
+    aliases: ["Fwd Packets/s", "Fwd Pkts/s", "fwd_packets_s"]
+  - name: "Bwd Pkts/s"
+    type: "numeric"
+    unit: "packets/second"
+    aliases: ["Bwd Packets/s", "Bwd Pkts/s", "bwd_packets_s"]
+  - name: "Pkt Len Min"
+    type: "numeric"
+    unit: "bytes"
+    aliases: ["Min Packet Length", "Pkt Len Min", "Flow Pkt Len Min", "min_packet_length"]
+  - name: "Pkt Len Max"
+    type: "numeric"
+    unit: "bytes"
+    aliases: ["Max Packet Length", "Pkt Len Max", "Flow Pkt Len Max", "max_packet_length"]
+  - name: "Pkt Len Mean"
+    type: "numeric"
+    unit: "bytes"
+    aliases: ["Packet Length Mean", "Pkt Len Mean", "Flow Pkt Len Mean", "packet_length_mean"]

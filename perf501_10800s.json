@@ -1,0 +1,137 @@
+{
+  "rate": 100,
+  "duration": 10800,
+  "throughput": {
+    "sent": 4300,
+    "success": 4300,
+    "fail": 0,
+    "timeout": 0
+  },
+  "latency": {
+    "avg": 19.42965729068863,
+    "p95": 42.240342998411506,
+    "p99": 54.25321599977906
+  },
+  "resource_telemetry": [
+    {
+      "cpu": {
+        "value": 3.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 0.0,
+        "valid": "INVALID"
+      },
+      "threads": {
+        "value": 472,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "gc_time": {
+        "value": 0.0,
+        "valid": "INVALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 3.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 0.0,
+        "valid": "INVALID"
+      },
+      "threads": {
+        "value": 471,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "gc_time": {
+        "value": 0.0,
+        "valid": "INVALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 3.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 0.0,
+        "valid": "INVALID"
+      },
+      "threads": {
+        "value": 471,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "gc_time": {
+        "value": 0.0,
+        "valid": "INVALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 3.1,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 0.0,
+        "valid": "INVALID"
+      },
+      "threads": {
+        "value": 471,
+        "valid": "VALID"
+      },
+      "gc_count": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "gc_time": {
+        "value": 0.0,
+        "valid": "INVALID"
+      },
+      "queue_depth": {
+        "value": 0,
+        "valid": "INVALID"
+      },
+      "repository_size": {
+        "value": 0,
+        "valid": "INVALID"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+====================================================================
+  SDN SENTINEL — Phase 5D: DPI Packet Capture Pipeline
+  Read-only. No side effects. Safe to run repeatedly.
+  Report File: /home/mahanth-s/sdnproject/verification/reports/2026-07-06_15-09_packet_capture.txt
+====================================================================
+
+  ── 10-Stage Pipeline Verification ──
+
+  1. Packet Captured (agent running)  ✅ PASS         3 traffic_agent process(es)
+  2. Capture Interface (carrier UP)   ✅ PASS         carrier=1 operstate=up
+  3. Flow Extracted (flows_exported > 0) ✅ PASS         captured=18293 ignored=18443 exported=32
+  4. Feature Vector (backend /flows)  ✅ PASS         30 active flow(s)
+  5. Inference Completed (predictions exist) ❌ FAIL         no predictions found
+    └─ Failure Reason: ML never received flows
+  6. SQLite Updated (trust varies)    ✅ PASS         10 rows sampled, all_frozen_at_70=False
+  7. SOCStore Updated (trust varies)  ✅ PASS         16 hosts, all_frozen_at_70=False
+  8. Policy Queue (enforcement_state reacts) ✅ PASS         0 host(s) with non-normal enforcement
+  9. WebSocket Broadcast (endpoint reachable) ✅ PASS         {'ws_clients': -1}
+  10. Frontend Received (ws_clients > 0) ❌ FAIL         ws_clients=0
+    └─ Failure Reason: No WebSocket clients connected — dashboard may not be receiving updates
+
+====================================================================
+  Overall: PASS=8 FAIL=2
+====================================================================

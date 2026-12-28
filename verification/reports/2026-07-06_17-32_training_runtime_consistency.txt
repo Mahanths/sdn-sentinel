@@ -1,0 +1,34 @@
+========================================================================
+  SDN SENTINEL — Phase 5C: Training vs Runtime Consistency
+========================================================================
+
+  ── Feature List: Training vs Runtime ── ✅ PASS
+  training_count                : 40
+  runtime_count                 : 40
+  count_match                   : True
+  ordering_mismatches           : []
+  missing_in_runtime            : []
+  extra_in_runtime              : []
+
+  ── Feature List: Dataset vs Training ── ✅ PASS
+  dataset_source                : /home/mahanth-s/CICIDS2018_ML
+  files_found                   : 18
+  files                         : ['Tuesday-WorkingHours.pcap_ISCX.csv', 'Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv', 'Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv', 'Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv', 'Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv']
+  missing_from_dataset          : []
+  extra_in_dataset              : ['Destination Port', 'Packet Length Std', 'Packet Length Variance', 'FIN Flag Count', 'SYN Flag Count', 'RST Flag Count', 'PSH Flag Count', 'ACK Flag Count', 'URG Flag Count', 'CWE Flag Count', 'ECE Flag Count', 'Down/Up Ratio', 'Average Packet Size', 'Avg Fwd Segment Size', 'Avg Bwd Segment Size', 'Fwd Header Length.1', 'Fwd Avg Bytes/Bulk', 'Fwd Avg Packets/Bulk', 'Fwd Avg Bulk Rate', 'Bwd Avg Bytes/Bulk', 'Bwd Avg Packets/Bulk', 'Bwd Avg Bulk Rate', 'Subflow Fwd Packets', 'Subflow Fwd Bytes', 'Subflow Bwd Packets', 'Subflow Bwd Bytes', 'Init_Win_bytes_forward', 'Init_Win_bytes_backward', 'act_data_pkt_fwd', 'min_seg_size_forward', 'Active Mean', 'Active Std', 'Active Max', 'Active Min', 'Idle Mean', 'Idle Std', 'Idle Max', 'Idle Min']
+  conclusion                    : Dataset source: /home/mahanth-s/CICIDS2018_ML
+Files loaded: ['Tuesday-WorkingHours.pcap_ISCX.csv', 'Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv', 'Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv']
+Feature count: 40
+Missing columns: 0
+Extra columns: 38
+
+  ── NaN/Inf Handling ── ✅ PASS
+  training_replaces_inf         : True
+  training_fills_nan_with_0     : True
+  runtime_replaces_inf          : False
+  runtime_fills_nan_with_means  : True
+  conclusion                    : TRAINING: Replace inf→nan, fillna(0).
+RUNTIME: fillna(training_means).
+⚠️ MISMATCH: Training fills NaN with 0, runtime fills with training means. Zero-fill vs mean-fill produces different scaled values for missing features.
+
+========================================================================

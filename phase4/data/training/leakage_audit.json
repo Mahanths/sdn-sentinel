@@ -1,0 +1,18 @@
+{
+  "pcap_intersections": {
+    "TRAIN_vs_VAL": [],
+    "TRAIN_vs_TEST": [],
+    "VAL_vs_TEST": []
+  },
+  "session_intersections": {
+    "TRAIN_vs_VAL": [],
+    "TRAIN_vs_TEST": [],
+    "VAL_vs_TEST": []
+  },
+  "cross_partition_duplicates": 0,
+  "exact_feature_duplicates_across_splits": {
+    "TRAIN_vs_VAL_matches": 13180,
+    "TRAIN_vs_TEST_matches": 13810,
+    "VAL_vs_TEST_matches": 8712
+  }
+}

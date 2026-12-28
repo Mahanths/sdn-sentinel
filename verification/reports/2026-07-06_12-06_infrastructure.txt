@@ -1,0 +1,22 @@
+====================================================================
+  SDN SENTINEL — Phase 2: Infrastructure Diagnostics Verification
+  Read-only. No side effects. Safe to run repeatedly.
+  Report File: verification/reports/2026-07-06_12-06_infrastructure.txt
+====================================================================
+
+
+  ── Verification Results ──
+  State File (runtime/sdn_state.json) .......... ⚠️ WARNING  Loaded | last_check=2026-07-05T18:29:29Z (43593s ago) | overall=NOT_READY
+  OVS Bridge (s1) Kernel State ................. ✅ PASS     Bridge s1 exists and link state is UP/ACTIVE
+  OVS OpenFlow Controller Connection ........... ✅ PASS     s1 is connected to ONOS (is_connected: true)
+  Capture Interface Existence .................. ✅ PASS     Interface 'enx00e04c3a1890' present in Linux kernel
+  Capture Interface Link Carrier ............... ✅ PASS     carrier=1 ('1'=UP, '0'=DOWN)
+  OVS Bridge Port Attachment ................... ✅ PASS     Interface 'enx00e04c3a1890' attached to bridge s1: True
+  Linux Kernel IP Forwarding ................... ✅ PASS     /proc/sys/net/ipv4/ip_forward = 1
+  Backend Infrastructure Telemetry ............. ✅ PASS     bridge_attached=False | carrier=False | bridge_up=False
+  Telemetry vs Kernel Accuracy ................. ❌ FAIL     CONTRADICTION: Backend reports bridge_port_attached=False, but actual kernel/OVS state is True!
+
+====================================================================
+  Overall Summary: PASS : 7 | WARNING : 1 | FAIL : 1 | UNKNOWN : 0
+====================================================================
+

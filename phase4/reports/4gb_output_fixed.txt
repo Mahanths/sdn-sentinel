@@ -1,0 +1,24 @@
+[!] Baseline frozen to scratch/baseline_thresholds.json: {'pps_p99': 136.5, 'new_flow_p99': 50, 'src_p99': 10, 'syn_p99': 50, 'udp_p99': 50}
+
+[!] SWItCHING TO DETECT MODE
+
+[ATTACK DETECTED] Time: 1787059623.7 | Dst: 10.0.0.2 | Reasons: PPS+NewFlows+Sources Volumetric Flood, SYN Flood Spike
+  -> PPS: 5000.0 | 1-pkt %: 100.0% | 1-pkt flow %: 100.0%
+[ATTACK DETECTED] Time: 1787059624.7 | Dst: 10.0.0.2 | Reasons: PPS+NewFlows+Sources Volumetric Flood, SYN Flood Spike
+  -> PPS: 5000.0 | 1-pkt %: 100.0% | 1-pkt flow %: 100.0%
+[ATTACK DETECTED] Time: 1787059625.7 | Dst: 10.0.0.2 | Reasons: PPS+NewFlows+Sources Volumetric Flood, SYN Flood Spike
+  -> PPS: 5000.0 | 1-pkt %: 100.0% | 1-pkt flow %: 100.0%
+[ATTACK DETECTED] Time: 1787059631.7 | Dst: 10.0.0.2 | Reasons: PPS+NewFlows+Sources Volumetric Flood, UDP 1-packet Flood
+  -> PPS: 5000.0 | 1-pkt %: 100.0% | 1-pkt flow %: 100.0%
+[ATTACK DETECTED] Time: 1787059632.7 | Dst: 10.0.0.2 | Reasons: PPS+NewFlows+Sources Volumetric Flood, UDP 1-packet Flood
+  -> PPS: 5000.0 | 1-pkt %: 100.0% | 1-pkt flow %: 100.0%
+[ATTACK DETECTED] Time: 1787059633.7 | Dst: 10.0.0.2 | Reasons: PPS+NewFlows+Sources Volumetric Flood, UDP 1-packet Flood
+  -> PPS: 5000.0 | 1-pkt %: 100.0% | 1-pkt flow %: 100.0%
+
+--- Aggregator Final Stats ---
+Total Packets: 37451
+Exec Time: 7.35s
+Throughput: 5097 pps
+Peak RSS: 78.0 MB
+Peak Dest State Size: 3
+Peak Source State Size: 4829

@@ -1,0 +1,34 @@
+========================================================================
+  SDN SENTINEL — Phase 5C: Threshold Verification
+========================================================================
+
+  ── Anomaly Score: Training vs Runtime Method ── ❌ FAIL
+  training_method                         : −score_samples(), normalized [0,1]
+  training_normalizes_scores              : True
+  training_appends_score_to_xgb           : True
+  runtime_method                          : decision_function() → positive=normal, negative=anomalous
+  runtime_is_anomaly_when_score_lt_0      : True
+  INVERSION_DETECTED                      : True
+  conclusion                              : 🔴 CRITICAL MISMATCH DETECTED:
+  Training appended IF scores in range [0,1] where HIGH=anomalous.
+  Runtime appends decision_function() output in (~-0.5, +0.5) where NEGATIVE=anomalous.
+  XGBoost learned to associate HIGH score values with attacks.
+  At runtime, a DoS attack gets a positive decision_function score (~0.04),
+  which the XGBoost interprets as BENIGN because it was trained on [0,1] scores
+  where high values are anomalous.
+  This is the root cause of the DoS → Benign misclassification.
+
+  ── XGBoost Probability Threshold ── ✅ PASS
+  uses_direct_xgb_predict                 : True
+  confidence_from                         : np.max(predict_proba())
+  explicit_threshold_applied              : False
+  conclusion                              : Runtime uses XGBoost.predict() directly (argmax of proba). No explicit probability threshold is applied — the label is whatever class has highest probability. This is correct behavior, but depends on the XGBoost model receiving the SAME format of anomaly score it was trained on.
+
+  ── is_anomaly Flag Logic ── ✅ PASS
+  runtime_is_anomaly_condition            : decision_function() < 0
+  training_is_anomaly_condition           : normalized_score > 0 (all scores after normalization are >= 0)
+  conclusion                              : The is_anomaly boolean flag is directionally correct (negative decision_function → anomaly).
+However, the is_anomaly flag is NOT what's fed to XGBoost.
+What's fed to XGBoost is the raw float score — and this raw float has completely different scale and sign than what XGBoost was trained on.
+
+========================================================================

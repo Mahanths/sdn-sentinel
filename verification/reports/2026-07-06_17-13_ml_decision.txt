@@ -1,0 +1,15 @@
+========================================================================
+  SDN SENTINEL — Phase 5B: ML Decision Verification
+  Evidence ID: EVID-20260706-171345787546
+  Report: /home/mahanth-s/sdnproject/verification/reports/2026-07-06_17-13_ml_decision.txt
+========================================================================
+
+  ── ML Decision Verification ── ❌ FAIL
+  Conclusion:
+Model Loaded ........ PASS
+Expected Features ... 40
+Observed Features ... 40
+Scaler .............. PASS (applied internally)
+Anomaly Score ....... 0.0398 (Is Anomaly: False)
+Confidence .......... 98.3%
+Decision ............ Benign

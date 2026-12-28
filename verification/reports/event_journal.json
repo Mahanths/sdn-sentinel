@@ -1,0 +1,80 @@
+{
+  "report_type": "event_journal",
+  "generated_at": "2026-07-06T09:39:49Z",
+  "summary": {
+    "pass": 7,
+    "fail": 0
+  },
+  "results": [
+    {
+      "check": "Journal file readable",
+      "pass": true,
+      "observed": "100 entries",
+      "detail": ""
+    },
+    {
+      "check": "Journal status distribution",
+      "pass": true,
+      "observed": "{'failed': 9, 'rollback': 9, 'pending': 45, 'success': 37}"
+    },
+    {
+      "check": "Backend /hosts reachable (enforcement states)",
+      "pass": true,
+      "observed": "16 device policies"
+    },
+    {
+      "check": "ONOS sentinel flows readable",
+      "pass": true,
+      "observed": "0 sentinel flow(s)"
+    },
+    {
+      "check": "No SUCCESS/FAILED inconsistencies",
+      "pass": true,
+      "observed": "0 inconsistency(-ies) found",
+      "detail": ""
+    },
+    {
+      "check": "No orphaned PENDING transactions",
+      "pass": true,
+      "observed": "0 orphaned transaction(s)",
+      "detail": ""
+    },
+    {
+      "check": "Journal FAILED rate < 30%",
+      "pass": true,
+      "observed": "9.0% failed (9/100)",
+      "detail": ""
+    }
+  ],
+  "raw_evidence": {
+    "journal_entry_count": 100,
+    "status_distribution": {
+      "failed": 9,
+      "rollback": 9,
+      "pending": 45,
+      "success": 37
+    },
+    "active_policies": {
+      "00:00:00:00:00:88": "normal",
+      "08:00:27:be:7e:83": "normal",
+      "24:6a:0e:dd:dd:d1": "normal",
+      "2a:fd:34:f4:0d:ec": "normal",
+      "4e:48:66:0e:61:dc": "normal",
+      "50:d4:f7:72:be:cd": "normal",
+      "5a:44:94:c8:27:1c": "normal",
+      "62:b0:8d:3b:57:b3": "normal",
+      "6e:8c:20:2a:6f:11": "normal",
+      "72:80:0f:be:26:e8": "normal",
+      "9a:34:46:78:b6:93": "normal",
+      "b4:8c:9d:02:06:b5": "normal",
+      "bc:c7:da:20:25:48": "normal",
+      "c6:20:48:7b:a7:8c": "normal",
+      "d8:78:c9:7d:87:9c": "normal",
+      "ea:56:04:c1:31:3b": "normal"
+    },
+    "onos_sentinel_flow_count": 0,
+    "inconsistencies": [],
+    "orphaned_pending": [],
+    "fail_rate_pct": 9.0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "devices": [
+    {
+      "id": "of:0000000000000001",
+      "type": "SWITCH",
+      "available": true,
+      "role": "MASTER",
+      "mfr": "Nicira, Inc.",
+      "hw": "Open vSwitch",
+      "sw": "3.3.4",
+      "serial": "None",
+      "driver": "default",
+      "chassisId": "1",
+      "lastUpdate": "1785671973215",
+      "humanReadableLastUpdate": "connected 13m18s ago",
+      "annotations": {
+        "channelId": "172.17.0.1:52500",
+        "datapathDescription": "None",
+        "managementAddress": "172.17.0.1",
+        "protocol": "OF_13"
+      }
+    }
+  ]
+}

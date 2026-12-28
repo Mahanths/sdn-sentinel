@@ -1,0 +1,18 @@
+{
+  "experiment_id": "LIVE-003-ATTACK",
+  "traffic_type": "controlled ICMP attack-like traffic from Ubuntu 10.10.10.1 to phone 10.10.10.103",
+  "start_time": "2026-09-05T15:33:12.060792",
+  "interface": "enx00e04c3a1890",
+  "total_packets_observed": 299,
+  "total_bytes_observed": 41490,
+  "total_inference_windows": 277,
+  "windows_classified_ATTACK": 0,
+  "windows_classified_BENIGN": 277,
+  "min_if_score": -0.07415789729905287,
+  "max_if_score": 0.1439734648053746,
+  "min_xgb_prob": 0.00012260301446076483,
+  "max_xgb_prob": 0.8483310341835022,
+  "end_time": "2026-09-05T15:33:42.089477",
+  "median_latency_ms": 4.801511764526367,
+  "max_latency_ms": 35.773277282714844
+}

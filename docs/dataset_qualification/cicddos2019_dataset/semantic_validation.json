@@ -1,0 +1,14 @@
+{
+  "dataset_id": "DS-0026",
+  "status": "Qualified (Partial Schema) with preprocessing",
+  "confidence": 85.0,
+  "dimensions": {
+    "Semantic": 80.0,
+    "Type": 100.0,
+    "Unit": 100.0,
+    "Range": 80.0,
+    "Distribution": 100.0
+  },
+  "missing_features": 4,
+  "preprocessing_actions_required": 2
+}

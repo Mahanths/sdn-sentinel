@@ -1,0 +1,38 @@
+[
+  {
+    "flow_id": "flowA_empty",
+    "packets": []
+  },
+  {
+    "flow_id": "flowB_single",
+    "packets": [
+      { "timestamp": 0, "direction": "forward", "length": 60, "headerLength": 20, "psh": false, "urg": false }
+    ]
+  },
+  {
+    "flow_id": "flowC_fwd_only",
+    "packets": [
+      { "timestamp": 0, "direction": "forward", "length": 60, "headerLength": 20, "psh": false, "urg": false },
+      { "timestamp": 10, "direction": "forward", "length": 120, "headerLength": 20, "psh": true, "urg": false },
+      { "timestamp": 30, "direction": "forward", "length": 80, "headerLength": 20, "psh": false, "urg": false }
+    ]
+  },
+  {
+    "flow_id": "flowD_bwd_only",
+    "packets": [
+      { "timestamp": 0, "direction": "backward", "length": 70, "headerLength": 20, "psh": false, "urg": false },
+      { "timestamp": 20, "direction": "backward", "length": 140, "headerLength": 20, "psh": false, "urg": true }
+    ]
+  },
+  {
+    "flow_id": "flowE_normal_tcp",
+    "packets": [
+      { "timestamp": 0, "direction": "forward", "length": 60, "headerLength": 20, "psh": false, "urg": false },
+      { "timestamp": 10, "direction": "backward", "length": 60, "headerLength": 20, "psh": false, "urg": false },
+      { "timestamp": 20, "direction": "forward", "length": 1500, "headerLength": 32, "psh": true, "urg": false },
+      { "timestamp": 25, "direction": "backward", "length": 60, "headerLength": 20, "psh": false, "urg": false },
+      { "timestamp": 50, "direction": "forward", "length": 1500, "headerLength": 32, "psh": true, "urg": false },
+      { "timestamp": 55, "direction": "backward", "length": 60, "headerLength": 20, "psh": false, "urg": false }
+    ]
+  }
+]

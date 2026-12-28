@@ -1,0 +1,18 @@
+{
+  "experiment_id": "LIVE-001",
+  "traffic_type": "normal physical machine browsing and OS telemetry",
+  "start_time": "2026-09-05T01:37:41.682069",
+  "interface": "ens33",
+  "total_packets_observed": 1000,
+  "total_bytes_observed": 2282744,
+  "total_inference_windows": 998,
+  "windows_classified_ATTACK": 0,
+  "windows_classified_BENIGN": 998,
+  "min_if_score": -0.06488574656840607,
+  "max_if_score": 0.10679732753803362,
+  "min_xgb_prob": 0.00019734697707463056,
+  "max_xgb_prob": 0.11977935582399368,
+  "end_time": "2026-09-05T01:38:11.757434",
+  "median_latency_ms": 19.525647163391113,
+  "max_latency_ms": 96.85897827148438
+}

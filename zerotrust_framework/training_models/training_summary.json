@@ -1,0 +1,13 @@
+{
+  "training_samples": 3300,
+  "validation_samples": 3300,
+  "testing_samples": 15400,
+  "total_samples": 22000,
+  "n_features": 8,
+  "training_accuracy": 1.0,
+  "validation_accuracy": 0.9993939393939394,
+  "testing_accuracy": 0.9996103896103896,
+  "testing_precision": 0.9996107415830511,
+  "testing_recall": 0.9996103896103896,
+  "testing_f1": 0.999610514741987
+}

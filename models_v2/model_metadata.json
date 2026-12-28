@@ -1,0 +1,9 @@
+{
+  "model_version": "v2.1",
+  "feature_version": "40_features_v2",
+  "if_min": 0.31400548678981244,
+  "if_max": 0.7476697897199002,
+  "normalization": "minmax",
+  "threshold": 0.5,
+  "contamination": 0.08
+}

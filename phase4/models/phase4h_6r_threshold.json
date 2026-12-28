@@ -1,0 +1,13 @@
+{
+    "threshold": 0.028278492391109467,
+    "objective": "minimize FNR subject to FP = 0",
+    "validation_metrics": {
+        "t": 0.028278492391109467,
+        "fnr": 0.00010120433154539014,
+        "recall": 0.9998987956684546,
+        "precision": 1.0,
+        "f1": 0.9999493952735186,
+        "tp": 256880,
+        "fn": 26
+    }
+}

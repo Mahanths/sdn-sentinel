@@ -1,0 +1,47 @@
+{
+  "dataset_id": "DS-0020",
+  "dataset_name": "TEST-DATA",
+  "provenance": {
+    "source_name": "/home/mahanth-s/datasets",
+    "source_directory": "/home/mahanth-s/datasets",
+    "discovery_timestamp": "2026-07-23T19:11:35.284212",
+    "original_filename": "TEST-DATA.csv",
+    "copied_filename": "TEST-DATA.csv",
+    "sha256": "97adb8262f73f8fe15cdeee699cd38afecd11f5789bdf03b73c4a3545e47776e",
+    "size_bytes": 17032487,
+    "audit_version": "1.1"
+  },
+  "rows": 180000,
+  "columns": 26,
+  "representation": "Unknown",
+  "label_metadata": {
+    "total_unique": 6,
+    "type": "Multiclass",
+    "suspected_benign": [
+      "NORMAL_ICMP",
+      "NORMAL_TCP",
+      "NORMAL_UDP"
+    ],
+    "suspected_attack": [
+      "DDOS_ICMP",
+      "DDOS_TCP",
+      "DDOS_UDP"
+    ],
+    "suspected_unknown": [],
+    "label_column": "label"
+  },
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "qualified": "Pending",
+  "parsing_statistics": {
+    "parsing_time_sec": 0.25,
+    "hashing_time_sec": 0.02,
+    "rows_per_sec": 720565
+  },
+  "quality_score_informational": {
+    "Integrity": "20/20",
+    "Completeness": "20/20",
+    "Documentation": "10/10",
+    "Parse Success": "20/20"
+  }
+}

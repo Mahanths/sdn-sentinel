@@ -1,0 +1,20 @@
+{
+  "experiment_id": "e193afcb-0356-4782-8074-315d7e5ee435",
+  "experiment_type": "udp",
+  "start_time": "2026-08-15T18:22:49.176218+00:00",
+  "end_time": "2026-08-15T18:23:52.259211+00:00",
+  "duration": 60,
+  "git_commit": "abf5c16ccca3402f54f7396b045df388c357d615",
+  "telemetry_service_build_version": "1.0-SNAPSHOT",
+  "volumetric_component_version": "1.0.0",
+  "capture_interface": "mirror0",
+  "target_ip": "10.0.0.2",
+  "target_port": "80/53/all",
+  "traffic_generator": "hping3",
+  "generator_command": "sudo -n ip netns exec h1 hping3 --udp -p 53 --flood 10.0.0.2 & sleep 60; sudo -n ip netns exec h1 pkill hping3",
+  "observation_mode": "LIVE_CAPTURE",
+  "enforcement_enabled": false,
+  "queue_capacity": 4096,
+  "source_ip_capacity": 1000,
+  "destination_port_capacity": 100
+}

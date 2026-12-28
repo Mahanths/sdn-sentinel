@@ -1,0 +1,50 @@
+        "action": "normal",
+        "status": "pending",
+        "details": "Autonomous enforcement transaction started (old_state=normal)"
+    },
+    {
+        "timestamp": "2026-07-08T08:01:05Z",
+        "tx_id": "tx-1783497664-10.10.10.254",
+        "mac": "50:d4:f7:72:be:cd",
+        "ip": "10.10.10.254",
+        "action": "normal",
+        "status": "failed",
+        "details": "Autonomous enforcement failed: ONOS Install Failed. Starting rollback."
+    },
+    {
+        "timestamp": "2026-07-08T08:01:05Z",
+        "tx_id": "tx-1783497664-10.10.10.254",
+        "mac": "50:d4:f7:72:be:cd",
+        "ip": "10.10.10.254",
+        "action": "normal",
+        "status": "rollback",
+        "details": "Rollback to normal completed"
+    },
+    {
+        "timestamp": "2026-07-08T08:01:06Z",
+        "tx_id": "tx-1783497666-10.10.10.254",
+        "mac": "50:d4:f7:72:be:cd",
+        "ip": "10.10.10.254",
+        "action": "degraded",
+        "status": "pending",
+        "details": "Autonomous enforcement transaction started (old_state=degraded)"
+    },
+    {
+        "timestamp": "2026-07-08T08:01:06Z",
+        "tx_id": "tx-1783497666-10.10.10.254",
+        "mac": "50:d4:f7:72:be:cd",
+        "ip": "10.10.10.254",
+        "action": "degraded",
+        "status": "failed",
+        "details": "Autonomous enforcement failed: ONOS Install Failed. Starting rollback."
+    },
+    {
+        "timestamp": "2026-07-08T08:01:06Z",
+        "tx_id": "tx-1783497666-10.10.10.254",
+        "mac": "50:d4:f7:72:be:cd",
+        "ip": "10.10.10.254",
+        "action": "degraded",
+        "status": "rollback",
+        "details": "Rollback to degraded completed"
+    }
+]

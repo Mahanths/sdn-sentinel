@@ -1,0 +1,46 @@
+======================================================================
+  SDN SENTINEL — Data Plane Forwarding Pipeline Verification
+  Read-only. No side effects. Safe to run repeatedly.
+  Report File: /home/mahanth-s/sdnproject/verification/reports/2026-07-06_15-15_forwarding_pipeline.txt
+======================================================================
+
+  ── Forwarding Chain Verification ──
+
+  OVS bridge s1 exists                           ✅ PASS         rc=0
+  OVS bridge s1 link state UP                    ✅ PASS         operstate=unknown
+  OVS fail-mode (expect: secure)                 ✅ PASS         fail-mode=secure
+  OVS controller is_connected                    ✅ PASS         is_connected=True
+  OpenFlow flow table readable                   ✅ PASS         total_flows=9 normal_flows=0 sentinel_flows=5
+  NORMAL forwarding rule exists                  ❌ FAIL         NORMAL action flows=0
+    └─ Root Cause: NO NORMAL forwarding rule — hosts cannot communicate without controller-installed flows
+  NORMAL rule packet counter >0                  ❌ FAIL         no NORMAL flows to check
+    └─ Root Cause: No NORMAL rule exists — install one first
+  veth pair ovs-wan/ovs-router                   ✅ PASS         ovs-wan=up; ovs-router=up
+  ovs-wan attached to s1 bridge                  ✅ PASS         ports=enx00e04c3a1890,ovs-wan
+  IP forwarding enabled                          ✅ PASS         ip_forward=1
+  NAT MASQUERADE rule present                    ✅ PASS         MASQUERADE=found
+  iptables FORWARD rules present                 ✅ PASS         FORWARD rules present=yes
+  Gateway 10.10.10.1 reachable                   ✅ PASS         ping 10.10.10.1 via ovs-router: OK (2 packets transmitted, 2 received, 0% packet loss, time 1056ms)
+  Internet 8.8.8.8 reachable                     ❌ FAIL         ping 8.8.8.8 via ovs-router: FAIL (2 packets transmitted, 0 received, 100% packet loss, time 1020ms)
+    └─ Root Cause: No Internet via ovs-router — NAT or routing broken
+  DNS resolution via 8.8.8.8                     ✅ PASS         dig @8.8.8.8 google.com: resolved
+  ONOS fwd application ACTIVE                    ✅ PASS         state=ACTIVE
+  Verifier contradiction check                   ✅ PASS         No contradiction (data plane and control plane agree)
+
+  ── Root Cause Summary ──
+  [1] ❌ NORMAL forwarding rule exists
+       NO NORMAL forwarding rule — hosts cannot communicate without controller-installed flows
+  [2] ❌ NORMAL rule packet counter >0
+       No NORMAL rule exists — install one first
+  [3] ❌ Internet 8.8.8.8 reachable
+       No Internet via ovs-router — NAT or routing broken
+
+  OVS fail-mode : secure
+  Total OVS flows: 9
+  NORMAL flows   : 0
+  NORMAL pkt cnt : None
+  Controller conn: True
+
+======================================================================
+  Overall: PASS=14 FAIL=3
+======================================================================

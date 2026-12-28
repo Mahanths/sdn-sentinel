@@ -1,0 +1,533 @@
+{
+  "families": {
+    "SYN": {
+      "VarLen": {
+        "mean": 3738.5464846331065,
+        "std": 200215.9166548224
+      },
+      "MaxIAT": {
+        "mean": 8.907851515911997,
+        "std": 26.457921911236657
+      },
+      "PktCount": {
+        "mean": 1.8471718690128807,
+        "std": 6.337406449668134
+      },
+      "Bytes": {
+        "mean": 266.55407197807057,
+        "std": 9306.36789721051
+      },
+      "W_NewFlows": {
+        "mean": 655.4582603825861,
+        "std": 225.42449404117897
+      },
+      "classifier": {
+        "roc_auc": 0.9999927008,
+        "pr_auc": 0.9999929115940198,
+        "top_features": [
+          "FwdCount",
+          "MeanLen",
+          "PktCount"
+        ]
+      }
+    },
+    "SSDP": {
+      "VarLen": {
+        "mean": 6126.426091489636,
+        "std": 37411.13593435865
+      },
+      "MaxIAT": {
+        "mean": 2.4315895190622787,
+        "std": 10.531939845541848
+      },
+      "PktCount": {
+        "mean": 2.1270820890570046,
+        "std": 6.240329060438199
+      },
+      "Bytes": {
+        "mean": 487.4938615701108,
+        "std": 1994.744515375873
+      },
+      "W_NewFlows": {
+        "mean": 22.380980821554186,
+        "std": 4.486979282722944
+      },
+      "classifier": {
+        "roc_auc": 0.9999853248390737,
+        "pr_auc": 0.9999505092203494,
+        "top_features": [
+          "W_NewFlows",
+          "MinLen",
+          "VarLen"
+        ]
+      }
+    },
+    "TLS": {
+      "VarLen": {
+        "mean": 25.570499622740567,
+        "std": 24.355958355749756
+      },
+      "MaxIAT": {
+        "mean": 1.514179837811053,
+        "std": 8.04340720262399
+      },
+      "PktCount": {
+        "mean": 1.6016755240625922,
+        "std": 0.670631488057229
+      },
+      "Bytes": {
+        "mean": 110.81923531148509,
+        "std": 42.394881176556844
+      },
+      "W_NewFlows": {
+        "mean": 22.11337466784765,
+        "std": 3.327904428888532
+      },
+      "classifier": {
+        "roc_auc": 0.999999878210806,
+        "pr_auc": 0.9999997752368901,
+        "top_features": [
+          "FwdCount",
+          "MeanLen",
+          "PktCount"
+        ]
+      }
+    },
+    "MIRAI": {
+      "VarLen": {
+        "mean": 3881.304332381939,
+        "std": 52948.54972513289
+      },
+      "MaxIAT": {
+        "mean": 0.30552116859961714,
+        "std": 3.3340072853748044
+      },
+      "PktCount": {
+        "mean": 3.5188377966561606,
+        "std": 6.954038462131099
+      },
+      "Bytes": {
+        "mean": 491.56033313156195,
+        "std": 2526.5450087997074
+      },
+      "W_NewFlows": {
+        "mean": 22.15832098353128,
+        "std": 4.222114770834191
+      },
+      "classifier": {
+        "roc_auc": 0.9999349961385124,
+        "pr_auc": 0.9999328673955274,
+        "top_features": [
+          "W_NewFlows",
+          "FwdCount",
+          "W_RSTPerSec"
+        ]
+      }
+    },
+    "NMAP_SCANS": {
+      "VarLen": {
+        "mean": 2.505191538695827,
+        "std": 4.143103312730135
+      },
+      "MaxIAT": {
+        "mean": 0.0027508744342603685,
+        "std": 0.025269443902433353
+      },
+      "PktCount": {
+        "mean": 1.4975918884664132,
+        "std": 0.5011027271083291
+      },
+      "Bytes": {
+        "mean": 85.87457776991776,
+        "std": 30.176399293432322
+      },
+      "W_NewFlows": {
+        "mean": 2955.5654080820586,
+        "std": 1370.0161604789341
+      },
+      "classifier": {
+        "roc_auc": 0.9999999412,
+        "pr_auc": 0.9999999412962841,
+        "top_features": [
+          "W_NewFlows",
+          "MeanLen",
+          "FwdCount"
+        ]
+      }
+    },
+    "SLOWLORIS": {
+      "VarLen": {
+        "mean": 24.5,
+        "std": 24.50382902245051
+      },
+      "MaxIAT": {
+        "mean": 0.0011907146126031633,
+        "std": 0.006722383822942792
+      },
+      "PktCount": {
+        "mean": 1.5,
+        "std": 0.5000781433153165
+      },
+      "Bytes": {
+        "mean": 104.0,
+        "std": 30.004688598918992
+      },
+      "W_NewFlows": {
+        "mean": 100.5,
+        "std": 57.743328326651294
+      },
+      "classifier": {
+        "roc_auc": 0.9999991,
+        "pr_auc": 0.9999860161591051,
+        "top_features": [
+          "PktCount",
+          "MeanLen",
+          "Dur"
+        ]
+      }
+    },
+    "SLOWHTTP_HEADERS": {
+      "VarLen": {
+        "mean": 24.648386068493345,
+        "std": 24.4835650760649
+      },
+      "MaxIAT": {
+        "mean": 0.010634702325863487,
+        "std": 0.10353181808467687
+      },
+      "PktCount": {
+        "mean": 1.5141574154920794,
+        "std": 0.5272801371014677
+      },
+      "Bytes": {
+        "mean": 104.9507296993888,
+        "std": 32.03147921899632
+      },
+      "W_NewFlows": {
+        "mean": 144.8236247973057,
+        "std": 51.470531806016304
+      },
+      "classifier": {
+        "roc_auc": 0.9999995609330173,
+        "pr_auc": 0.9999972664209086,
+        "top_features": [
+          "W_NewFlows",
+          "MeanLen",
+          "FwdCount"
+        ]
+      }
+    },
+    "SLOWHTTP_BODY": {
+      "VarLen": {
+        "mean": 24.489473757154936,
+        "std": 24.500318468379884
+      },
+      "MaxIAT": {
+        "mean": 0.0024626420087553577,
+        "std": 0.025336454018385857
+      },
+      "PktCount": {
+        "mean": 1.5003118373456406,
+        "std": 0.5005298116656962
+      },
+      "Bytes": {
+        "mean": 104.02569539728078,
+        "std": 30.04736510983006
+      },
+      "W_NewFlows": {
+        "mean": 145.9008357240863,
+        "std": 51.880286644018746
+      },
+      "classifier": {
+        "roc_auc": 0.9999996158163901,
+        "pr_auc": 0.9999976069042016,
+        "top_features": [
+          "W_NewFlows",
+          "MeanLen",
+          "PktCount"
+        ]
+      }
+    },
+    "HULK": {
+      "VarLen": {
+        "mean": 25.339810704465023,
+        "std": 24.389706710698647
+      },
+      "MaxIAT": {
+        "mean": 1.1730522713900906,
+        "std": 7.063005058559452
+      },
+      "PktCount": {
+        "mean": 1.5793719520532337,
+        "std": 0.6357986438126365
+      },
+      "Bytes": {
+        "mean": 109.32509912948362,
+        "std": 39.9137345010339
+      },
+      "W_NewFlows": {
+        "mean": 17.998723850325874,
+        "std": 2.4390843308895525
+      },
+      "classifier": {
+        "roc_auc": 0.9999997447700653,
+        "pr_auc": 0.9999994184395545,
+        "top_features": [
+          "FwdCount",
+          "MeanLen",
+          "PktCount"
+        ]
+      }
+    },
+    "HTTP_FLOOD": {
+      "VarLen": {
+        "mean": 24.5,
+        "std": 25.30349119522179
+      },
+      "MaxIAT": {
+        "mean": 0.0483160614967346,
+        "std": 0.054530594786867635
+      },
+      "PktCount": {
+        "mean": 1.5,
+        "std": 0.5163977794943222
+      },
+      "Bytes": {
+        "mean": 104.0,
+        "std": 30.983866769659336
+      },
+      "W_NewFlows": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "classifier": {
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "top_features": [
+          "MinIAT",
+          "TCPWin",
+          "VarLen"
+        ]
+      }
+    },
+    "UDP_FLOOD": {
+      "VarLen": {
+        "mean": 194.48446911142776,
+        "std": 6974.039525123174
+      },
+      "MaxIAT": {
+        "mean": 0.006673756444626716,
+        "std": 0.42544531236222183
+      },
+      "PktCount": {
+        "mean": 1.0206384295693696,
+        "std": 0.7218091402664699
+      },
+      "Bytes": {
+        "mean": 1448.6244937660272,
+        "std": 261.3176504056921
+      },
+      "W_NewFlows": {
+        "mean": 688.87493736552,
+        "std": 64.57664338675546
+      },
+      "classifier": {
+        "roc_auc": 0.9999986216000001,
+        "pr_auc": 0.999998617018784,
+        "top_features": [
+          "W_NewFlows",
+          "MinLen",
+          "PktCount"
+        ]
+      }
+    },
+    "ICMP_FLOOD": {
+      "VarLen": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "MaxIAT": {
+        "mean": 0.013662483812889025,
+        "std": 0.0036941585833259586
+      },
+      "PktCount": {
+        "mean": 10620.127490013492,
+        "std": 7104.947261762369
+      },
+      "Bytes": {
+        "mean": 15314223.840599455,
+        "std": 10245333.951461338
+      },
+      "W_NewFlows": {
+        "mean": 0.010542049152138832,
+        "std": 0.10213218561243428
+      },
+      "classifier": {
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "top_features": [
+          "MinLen",
+          "VarLen",
+          "MaxIAT"
+        ]
+      }
+    },
+    "DNS_AMP": {
+      "VarLen": {
+        "mean": 0.006069802731411229,
+        "std": 0.623256730957746
+      },
+      "MaxIAT": {
+        "mean": 0.7707423725375999,
+        "std": 6.116435447956818
+      },
+      "PktCount": {
+        "mean": 1.0249905159332322,
+        "std": 0.15940653174429265
+      },
+      "Bytes": {
+        "mean": 68.68185698027314,
+        "std": 10.734677410943585
+      },
+      "W_NewFlows": {
+        "mean": 34.57359635811836,
+        "std": 2.8763897154990103
+      },
+      "classifier": {
+        "roc_auc": 0.9999999905159332,
+        "pr_auc": 0.9999999775201546,
+        "top_features": [
+          "W_NewFlows",
+          "MeanLen",
+          "MaxIAT"
+        ]
+      }
+    },
+    "SQLI": {
+      "VarLen": {
+        "mean": 24.5,
+        "std": 24.587971557730032
+      },
+      "MaxIAT": {
+        "mean": 0.01692271743501933,
+        "std": 0.04445554861989177
+      },
+      "PktCount": {
+        "mean": 1.5,
+        "std": 0.5017953379128578
+      },
+      "Bytes": {
+        "mean": 104.0,
+        "std": 30.107720274771467
+      },
+      "W_NewFlows": {
+        "mean": 5.0285714285714285,
+        "std": 2.8333645686769495
+      },
+      "classifier": {
+        "roc_auc": 1.0,
+        "pr_auc": 1.0000000000000002,
+        "top_features": [
+          "IsRST",
+          "MeanLen",
+          "PktCount"
+        ]
+      }
+    },
+    "XSS": {
+      "VarLen": {
+        "mean": 25.16732965331933,
+        "std": 24.418957416748995
+      },
+      "MaxIAT": {
+        "mean": 1.5150264150304817,
+        "std": 9.515661506929302
+      },
+      "PktCount": {
+        "mean": 1.5656707263646719,
+        "std": 0.6252955691289654
+      },
+      "Bytes": {
+        "mean": 108.40392534828705,
+        "std": 39.1564106134132
+      },
+      "W_NewFlows": {
+        "mean": 9.583106983264699,
+        "std": 1.2170804730504068
+      },
+      "classifier": {
+        "roc_auc": 0.9999995776745816,
+        "pr_auc": 0.9999981485544901,
+        "top_features": [
+          "FwdCount",
+          "MeanLen",
+          "PktCount"
+        ]
+      }
+    },
+    "FULL_PORTSCAN": {
+      "VarLen": {
+        "mean": 7.393799247537009,
+        "std": 2007.2593498434228
+      },
+      "MaxIAT": {
+        "mean": 0.002411152511218774,
+        "std": 0.005594707349010493
+      },
+      "PktCount": {
+        "mean": 1.4986323657714165,
+        "std": 0.5013418649677718
+      },
+      "Bytes": {
+        "mean": 87.97105567214507,
+        "std": 34.366794063827726
+      },
+      "W_NewFlows": {
+        "mean": 2480.9282109929495,
+        "std": 937.9327747187174
+      },
+      "classifier": {
+        "roc_auc": 0.999999959,
+        "pr_auc": 0.9999999568897139,
+        "top_features": [
+          "W_NewFlows",
+          "MeanLen",
+          "FwdCount"
+        ]
+      }
+    },
+    "BOT_C2": {
+      "VarLen": {
+        "mean": 42588.34031315285,
+        "std": 178674.73028060928
+      },
+      "MaxIAT": {
+        "mean": 0.907759880227242,
+        "std": 5.762439832087036
+      },
+      "PktCount": {
+        "mean": 4.068357221609702,
+        "std": 7.435442942175582
+      },
+      "Bytes": {
+        "mean": 1225.2414553472988,
+        "std": 4000.44545713615
+      },
+      "W_NewFlows": {
+        "mean": 4.4518821861710505,
+        "std": 2.470064950199369
+      },
+      "classifier": {
+        "roc_auc": 0.9995307355489054,
+        "pr_auc": 0.9965515198244326,
+        "top_features": [
+          "FwdCount",
+          "PktCount",
+          "MeanLen"
+        ]
+      }
+    }
+  },
+  "verdict": "MIXED",
+  "reasoning": "DDoS floods inherently use identical small packets (like 54/64 bytes) causing VarLen=0. This is a real behavioral trait of a flood. However, because it is SO perfectly uniform across 1M rows, the model relies on it too heavily. It is a mix of legitimate behavior and tool-generation bias."
+}

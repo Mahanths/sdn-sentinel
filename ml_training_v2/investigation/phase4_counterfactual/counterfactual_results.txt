@@ -1,0 +1,3 @@
+1. Isolation Forest Only (Threshold 0.5): Class 1
+2. Current Ensemble: Class 0, P(Attack) = 0.000064
+3. Counterfactual Ensemble (Zeros + Anomaly Score): Class 0, P(Attack) = 0.000025

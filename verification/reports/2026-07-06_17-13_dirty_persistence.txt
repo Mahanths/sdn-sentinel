@@ -1,0 +1,21 @@
+========================================================================
+  SDN SENTINEL — Phase 5B: Dirty Persistence Verification
+  Evidence ID: EVID-20260706-171345334790
+  Report: /home/mahanth-s/sdnproject/verification/reports/2026-07-06_17-13_dirty_persistence.txt
+========================================================================
+
+  ── api_server.py _persist_to_sql implementation ── ❌ FAIL
+  Expected   : _persist_to_sql serializes trust_history and checks dirty flag
+  Observed   : writes_trust_history=False, checks_dirty=False
+  Conclusion : CRITICAL DISCOVERY: _persist_to_sql in api_server.py does NOT serialize `trust_history` to the database, nor does it appear to clear a `dirty` flag. Even if dirty=True is set, the history is dropped from SQL.
+  Next Stage : Patch api_server.py _persist_to_sql
+
+  ── SQLite Host Table Schema ── ✅ PASS
+  Expected   : Host table contains trust_history column
+  Observed   : has_trust_history=True
+  Conclusion : Host table HAS trust_history column.
+  Next Stage : None
+
+========================================================================
+  Overall: PASS=1 FAIL=1
+========================================================================

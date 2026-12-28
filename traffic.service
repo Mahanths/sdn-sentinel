@@ -1,0 +1,10 @@
+[Unit]
+Description=Mininet Traffic Gen
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /home/mahanth-s/sdnproject/scripts/mininet_traffic.py --mode benign --duration 15
+User=root
+
+[Install]
+WantedBy=multi-user.target

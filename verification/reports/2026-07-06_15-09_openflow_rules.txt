@@ -1,0 +1,19 @@
+====================================================================
+  SDN SENTINEL — Phase 5A: OpenFlow Rule Existence & Priority
+  Read-only. No side effects. Safe to run repeatedly.
+  Report File: /home/mahanth-s/sdnproject/verification/reports/2026-07-06_15-09_openflow_rules.txt
+====================================================================
+
+  ── Verification Results ──
+  OVS dump-flows reachable                      ✅ PASS         rc=0
+  Sentinel-cookie flows in OVS                  ✅ PASS         count=4
+  DROP rules exist in OVS                       ❌ FAIL         count=0
+  ONOS sentinel flows exist                     ❌ FAIL         count=0
+  No NORMAL rule priority conflict              ✅ PASS         conflicts=0
+
+  ── Blocked Host Rule Audit ──
+  (no blocked hosts found in backend)
+
+====================================================================
+  Overall: PASS=3 FAIL=2
+====================================================================

@@ -1,0 +1,77 @@
+============================================================
+BENIGN DATASET BUILD REPORT & AUDIT
+============================================================
+
+1. INVENTORY & PROVENANCE
+- Total source PCAPs analyzed: 25
+- Accepted PCAPs: 24
+- Rejected PCAPs: 1
+- Duplicate source PCAPs: 0
+- Final Dataset SHA256: fd373fda77e6b05367b1bf558bfc1a9756229faa6a1727316bccf23305220ab6
+
+2. EXTRACTION STATISTICS
+- Total raw packets: 65534
+- Parser failures (dpkt): 0
+- Extraction logic failures: 88
+- Final Valid Observations: 65446
+
+Dropped Row Accounting:
+- NaN features: 0
+- Inf features: 0
+- Malformed vectors: 0
+
+3. SCHEMA COMPLIANCE CHECK
+- Exact column count = 41: True
+- Exact canonical feature names/order: True
+- All 40 features numeric: True
+- Label is exactly 41st column: True
+- Every Label is 0: True
+- Attack vs Benign exact schema match: True
+
+4. FEATURE DISTRIBUTION COMPARISON (ATTACK vs BENIGN)
+Feature          | Attack Mean  | Benign Mean  | A_Min/Max            | B_Min/Max            | Flags
+------------------------------------------------------------------------------------------------------------------------
+PktLen           | 505.51       | 2151.65      | 54.0/24906.0         | 54.0/65549.0         | -
+IPHdrLen         | 20.00        | 20.00        | 20.0/20.0            | 20.0/20.0            | Constant in ATTACK, Constant in BENIGN, Identical Distributions
+TransHdrLen      | 15.76        | 32.11        | 0.0/44.0             | 8.0/40.0             | -
+Proto            | 7.55         | 6.24         | 1.0/17.0             | 1.0/17.0             | -
+IsSYN            | 0.27         | 0.09         | 0.0/1.0              | 0.0/1.0              | -
+IsACK            | 0.32         | 0.83         | 0.0/1.0              | 0.0/1.0              | -
+IsRST            | 0.32         | 0.11         | 0.0/1.0              | 0.0/1.0              | -
+IsPSH            | 0.02         | 0.25         | 0.0/1.0              | 0.0/1.0              | -
+TCPWin           | 3002.90      | 11538.06     | 0.0/65535.0          | 0.0/65495.0          | -
+TTL              | 61.31        | 63.25        | 37.0/254.0           | 1.0/64.0             | -
+PktCount         | 1607.17      | 9.99         | 1.0/27884.0          | 1.0/418.0            | -
+Dur              | 9.78         | 0.05         | 0.0/139.99144315719604 | 0.0/26.625195026397705 | -
+FwdCount         | 806.48       | 9.98         | 0.0/13974.0          | 1.0/418.0            | -
+BwdCount         | 800.69       | 0.01         | 0.0/13910.0          | 0.0/4.0              | -
+Bytes            | 2315941.13   | 120458.18    | 54.0/40208728.0      | 66.0/12479481.0      | -
+MinLen           | 503.61       | 66.97        | 54.0/1442.0          | 54.0/1156.0          | -
+MaxLen           | 510.05       | 7550.68      | 54.0/24906.0         | 66.0/65549.0         | -
+MeanLen          | 505.55       | 1254.00      | 54.0/1971.16         | 66.0/31589.511392405064 | -
+VarLen           | 1219.53      | 28654898.79  | 0.0/20621871.5444    | 0.0/1050818797.9106296 | -
+MeanIAT          | 0.73         | 0.00         | 0.0/115.4104390144348 | 0.0/4.266689499219258 | -
+MaxIAT           | 1.67         | 0.03         | 0.0/115.4104390144348 | 0.0/26.62172484397888 | -
+MinIAT           | 0.06         | 0.00         | 0.0/115.4104390144348 | 0.0/1.024641990661621 | -
+FwdPSH           | 0.05         | 2.51         | 0.0/125.0            | 0.0/105.0            | -
+BwdPSH           | 0.01         | 0.00         | 0.0/90.0             | 0.0/0.0              | Constant in BENIGN
+W_PktsPerSec     | 1186.80      | 1798.65      | 1.0/6101.0           | 1.0/4176.0           | -
+W_BytesPerSec    | 251970.75    | 3217326.14   | 54.0/1084384.0       | 70.0/12480611.0      | -
+W_UniqueSrcIP    | 1.05         | 1.04         | 1.0/10.0             | 1.0/2.0              | -
+W_UniqueSrcPort  | 595.30       | 161.56       | 1.0/6007.0           | 1.0/375.0            | -
+W_NewFlows       | 1156.18      | 162.31       | 0.0/6100.0           | 0.0/373.0            | -
+W_1PktRatio      | 0.83         | 0.04         | 0.0/1.0              | 0.0/1.0              | -
+W_SYNPerSec      | 422.65       | 159.33       | 0.0/6100.0           | 0.0/373.0            | -
+W_SYNRatio       | 0.28         | 0.09         | 0.0/1.0              | 0.0/1.0              | -
+W_ACKPerSec      | 521.17       | 1517.96      | 0.0/6007.0           | 0.0/3490.0           | -
+W_RSTPerSec      | 521.12       | 234.57       | 0.0/6006.0           | 0.0/588.0            | -
+W_UDPPerSec      | 118.21       | 3.06         | 0.0/756.0            | 0.0/128.0            | -
+W_ICMPPerSec     | 15.08        | 1.42         | 0.0/164.0            | 0.0/96.0             | -
+W_UniqueDstPort  | 479.79       | 162.53       | 1.0/6100.0           | 1.0/375.0            | -
+W_Entropy        | 0.01         | 0.01         | 0.0/2.3071885761626683 | 0.0/0.9937489109291138 | -
+W_FlowDensity    | 15.97        | 12.32        | 1.0/344.0            | 1.0/216.0            | -
+W_ICMPRatio      | 0.15         | 0.00         | 0.0/1.0              | 0.0/0.7407407407407407 | -
+
+============================================================
+BENIGN_DATASET_BUILD = PASS
+============================================================

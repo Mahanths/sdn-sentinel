@@ -1,0 +1,14 @@
+{
+  "dataset_id": "DS-0005",
+  "status": "Qualified with preprocessing",
+  "confidence": 85.0,
+  "dimensions": {
+    "Semantic": 100.0,
+    "Type": 100.0,
+    "Unit": 100.0,
+    "Range": 60.0,
+    "Distribution": 100.0
+  },
+  "missing_features": 0,
+  "preprocessing_actions_required": 4
+}

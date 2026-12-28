@@ -1,0 +1,9 @@
+==========================================================================================
+  SDN SENTINEL — Phase 5C: Live Feature Capture Analysis
+==========================================================================================
+
+  ❌ No live feature vectors available.
+     Run with --capture during an active hping3/nmap attack,
+     OR ensure the traffic_agent is running and submitting flows.
+  Capture file: /home/mahanth-s/sdnproject/verification/reports/live_feature_capture.json
+==========================================================================================

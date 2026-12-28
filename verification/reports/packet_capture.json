@@ -1,0 +1,413 @@
+{
+  "report_type": "packet_capture_pipeline",
+  "generated_at": "2026-07-06T09:39:49Z",
+  "summary": {
+    "pass": 8,
+    "fail": 2
+  },
+  "results": [
+    {
+      "stage": "1. Packet Captured (agent running)",
+      "pass": true,
+      "observed": "3 traffic_agent process(es)",
+      "detail": ""
+    },
+    {
+      "stage": "2. Capture Interface (carrier UP)",
+      "pass": true,
+      "observed": "carrier=1 operstate=up",
+      "detail": ""
+    },
+    {
+      "stage": "3. Flow Extracted (flows_exported > 0)",
+      "pass": true,
+      "observed": "captured=18293 ignored=18443 exported=32",
+      "detail": ""
+    },
+    {
+      "stage": "4. Feature Vector (backend /flows)",
+      "pass": true,
+      "observed": "30 active flow(s)",
+      "detail": ""
+    },
+    {
+      "stage": "5. Inference Completed (predictions exist)",
+      "pass": false,
+      "observed": "no predictions found",
+      "detail": "ML never received flows"
+    },
+    {
+      "stage": "6. SQLite Updated (trust varies)",
+      "pass": true,
+      "observed": "10 rows sampled, all_frozen_at_70=False",
+      "detail": ""
+    },
+    {
+      "stage": "7. SOCStore Updated (trust varies)",
+      "pass": true,
+      "observed": "16 hosts, all_frozen_at_70=False",
+      "detail": ""
+    },
+    {
+      "stage": "8. Policy Queue (enforcement_state reacts)",
+      "pass": true,
+      "observed": "0 host(s) with non-normal enforcement"
+    },
+    {
+      "stage": "9. WebSocket Broadcast (endpoint reachable)",
+      "pass": true,
+      "observed": "{'ws_clients': -1}",
+      "detail": ""
+    },
+    {
+      "stage": "10. Frontend Received (ws_clients > 0)",
+      "pass": false,
+      "observed": "ws_clients=0",
+      "detail": "No WebSocket clients connected \u2014 dashboard may not be receiving updates"
+    }
+  ],
+  "raw_evidence": {
+    "config": {
+      "anomaly_threshold": 0.75,
+      "autonomous_blocking": true,
+      "startup_grace_period": 30,
+      "enable_onos": true,
+      "capture_interface": "enx00e04c3a1890",
+      "monitored_subnets": [
+        "10.10.10.0/24"
+      ],
+      "health_refresh_interval": 2.0,
+      "onos_conn_cache_ttl": 5.0,
+      "flow_verify_retries": 10,
+      "flow_verify_retry_delay": 0.2
+    },
+    "agent_procs": [
+      "7641 sudo -n -E PYTHONPATH=. ./venv/bin/python3 -u brain/traffic_agent.py",
+      "7642 sudo -n -E PYTHONPATH=. ./venv/bin/python3 -u brain/traffic_agent.py",
+      "7643 ./venv/bin/python3 -u brain/traffic_agent.py"
+    ],
+    "iface_detail": "carrier=1 operstate=up",
+    "agent_stats": {
+      "packets_captured": 18293,
+      "packets_ignored": 18443,
+      "flows_exported": 32,
+      "capture_interface": "enx00e04c3a1890",
+      "monitored_subnets": [
+        "10.10.10.0/24"
+      ],
+      "last_flow_timestamp": 1783330782.6650658
+    },
+    "agent_stats_age": 6.9764180183410645,
+    "backend_flow_count": 30,
+    "sample_flows": [
+      {
+        "timestamp": "2026-07-06T09:39:32Z",
+        "src_ip": "10.10.10.104",
+        "dst_ip": "10.10.10.1",
+        "source_ip": "10.10.10.104",
+        "destination_ip": "10.10.10.1",
+        "device_id": "ea:56:04:c1:31:3b",
+        "src_id": "ea:56:04:c1:31:3b",
+        "dst_id": "6e:8c:20:2a:6f:11",
+        "prediction": "Benign",
+        "confidence": "86.44%",
+        "anomaly_score": "0.136",
+        "is_attack": false,
+        "features": {
+          "Flow Duration": 7090153.932571411,
+          "Tot Fwd Pkts": 4.0,
+          "Tot Bwd Pkts": 0.0,
+          "TotLen Fwd Pkts": 296.0,
+          "TotLen Bwd Pkts": 0.0,
+          "Fwd Pkt Len Max": 74.0,
+          "Fwd Pkt Len Min": 74.0,
+          "Fwd Pkt Len Mean": 74.0,
+          "Fwd Pkt Len Std": 0.0,
+          "Bwd Pkt Len Max": 0.0,
+          "Bwd Pkt Len Min": 0.0,
+          "Bwd Pkt Len Mean": 0.0,
+          "Bwd Pkt Len Std": 0.0,
+          "Flow Byts/s": 41.74803577115689,
+          "Flow Pkts/s": 0.5641626455561742,
+          "Flow IAT Mean": 2363384.64419047,
+          "Flow IAT Std": 1270644.6782822676,
+          "Flow IAT Max": 4064109.5638275146,
+          "Flow IAT Min": 1010570.2877044678,
+          "Fwd IAT Tot": 7090153.932571411,
+          "Fwd IAT Mean": 2363384.64419047,
+          "Fwd IAT Std": 1270644.6782822676,
+          "Fwd IAT Max": 4064109.5638275146,
+          "Fwd IAT Min": 1010570.2877044678,
+          "Bwd IAT Tot": 0.0,
+          "Bwd IAT Mean": 0.0,
+          "Bwd IAT Std": 0.0,
+          "Bwd IAT Max": 0.0,
+          "Bwd IAT Min": 0.0,
+          "Fwd PSH Flags": 0.0,
+          "Bwd PSH Flags": 0.0,
+          "Fwd URG Flags": 0.0,
+          "Bwd URG Flags": 0.0,
+          "Fwd Header Len": 160.0,
+          "Bwd Header Len": 0.0,
+          "Fwd Pkts/s": 0.5641626455561742,
+          "Bwd Pkts/s": 0.0,
+          "Pkt Len Min": 74.0,
+          "Pkt Len Max": 74.0,
+          "Pkt Len Mean": 74.0
+        },
+        "last_seen": 1783330772.561838,
+        "first_seen": 1783330772.561838,
+        "time": "2026-07-06T09:39:32Z",
+        "flow_id": "10.10.10.104-10.10.10.1-2026-07-06T09:39:32Z"
+      },
+      {
+        "timestamp": "2026-07-06T09:39:22Z",
+        "src_ip": "10.10.10.1",
+        "dst_ip": "10.10.10.102",
+        "source_ip": "10.10.10.1",
+        "destination_ip": "10.10.10.102",
+        "device_id": "6e:8c:20:2a:6f:11",
+        "src_id": "6e:8c:20:2a:6f:11",
+        "dst_id": "24:6a:0e:dd:dd:d1",
+        "prediction": "Benign",
+        "confidence": "80.32%",
+        "anomaly_score": "0.197",
+        "is_attack": false,
+        "features": {
+          "Flow Duration": 810.6231689453125,
+          "Tot Fwd Pkts": 1.0,
+          "Tot Bwd Pkts": 1.0,
+          "TotLen Fwd Pkts": 42.0,
+          "TotLen Bwd Pkts": 60.0,
+          "Fwd Pkt Len Max": 42.0,
+          "Fwd Pkt Len Min": 42.0,
+          "Fwd Pkt Len Mean": 42.0,
+          "Fwd Pkt Len Std": 0.0,
+          "Bwd Pkt Len Max": 60.0,
+          "Bwd Pkt Len Min": 60.0,
+          "Bwd Pkt Len Mean": 60.0,
+          "Bwd Pkt Len Std": 0.0,
+          "Flow Byts/s": 102000.0,
+          "Flow Pkts/s": 2000.0,
+          "Flow IAT Mean": 810.6231689453125,
+          "Flow IAT Std": 0.0,
+          "Flow IAT Max": 810.6231689453125,
+          "Flow IAT Min": 810.6231689453125,
+          "Fwd IAT Tot": 0.0,
+          "Fwd IAT Mean": 0.0,
+          "Fwd IAT Std": 0.0,
+          "Fwd IAT Max": 0.0,
+          "Fwd IAT Min": 0.0,
+          "Bwd IAT Tot": 0.0,
+          "Bwd IAT Mean": 0.0,
+          "Bwd IAT Std": 0.0,
+          "Bwd IAT Max": 0.0,
+          "Bwd IAT Min": 0.0,
+          "Fwd PSH Flags": 0.0,
+          "Bwd PSH Flags": 0.0,
+          "Fwd URG Flags": 0.0,
+          "Bwd URG Flags": 0.0,
+          "Fwd Header Len": 20.0,
+          "Bwd Header Len": 20.0,
+          "Fwd Pkts/s": 1000.0,
+          "Bwd Pkts/s": 1000.0,
+          "Pkt Len Min": 42.0,
+          "Pkt Len Max": 60.0,
+          "Pkt Len Mean": 51.0
+        },
+        "last_seen": 1783330762.5045142,
+        "first_seen": 1783330762.5045142,
+        "time": "2026-07-06T09:39:22Z",
+        "flow_id": "10.10.10.1-10.10.10.102-2026-07-06T09:39:22Z"
+      },
+      {
+        "timestamp": "2026-07-06T09:39:02Z",
+        "src_ip": "10.10.10.104",
+        "dst_ip": "10.10.10.1",
+        "source_ip": "10.10.10.104",
+        "destination_ip": "10.10.10.1",
+        "device_id": "ea:56:04:c1:31:3b",
+        "src_id": "ea:56:04:c1:31:3b",
+        "dst_id": "6e:8c:20:2a:6f:11",
+        "prediction": "Benign",
+        "confidence": "86.44%",
+        "anomaly_score": "0.136",
+        "is_attack": false,
+        "features": {
+          "Flow Duration": 7079145.669937134,
+          "Tot Fwd Pkts": 4.0,
+          "Tot Bwd Pkts": 0.0,
+          "TotLen Fwd Pkts": 296.0,
+          "TotLen Bwd Pkts": 0.0,
+          "Fwd Pkt Len Max": 74.0,
+          "Fwd Pkt Len Min": 74.0,
+          "Fwd Pkt Len Mean": 74.0,
+          "Fwd Pkt Len Std": 0.0,
+          "Bwd Pkt Len Max": 0.0,
+          "Bwd Pkt Len Min": 0.0,
+          "Bwd Pkt Len Mean": 0.0,
+          "Bwd Pkt Len Std": 0.0,
+          "Flow Byts/s": 41.81295509386356,
+          "Flow Pkts/s": 0.5650399337008588,
+          "Flow IAT Mean": 2359715.223312378,
+          "Flow IAT Std": 1259600.8464702656,
+          "Flow IAT Max": 4045507.4310302734,
+          "Flow IAT Min": 1018351.5548706055,
+          "Fwd IAT Tot": 7079145.669937134,
+          "Fwd IAT Mean": 2359715.223312378,
+          "Fwd IAT Std": 1259600.8464702656,
+          "Fwd IAT Max": 4045507.4310302734,
+          "Fwd IAT Min": 1018351.5548706055,
+          "Bwd IAT Tot": 0.0,
+          "Bwd IAT Mean": 0.0,
+          "Bwd IAT Std": 0.0,
+          "Bwd IAT Max": 0.0,
+          "Bwd IAT Min": 0.0,
+          "Fwd PSH Flags": 0.0,
+          "Bwd PSH Flags": 0.0,
+          "Fwd URG Flags": 0.0,
+          "Bwd URG Flags": 0.0,
+          "Fwd Header Len": 160.0,
+          "Bwd Header Len": 0.0,
+          "Fwd Pkts/s": 0.5650399337008588,
+          "Bwd Pkts/s": 0.0,
+          "Pkt Len Min": 74.0,
+          "Pkt Len Max": 74.0,
+          "Pkt Len Mean": 74.0
+        },
+        "last_seen": 1783330742.348418,
+        "first_seen": 1783330742.348418,
+        "time": "2026-07-06T09:39:02Z",
+        "flow_id": "10.10.10.104-10.10.10.1-2026-07-06T09:39:02Z"
+      }
+    ],
+    "prediction_count": 0,
+    "sample_labels": [],
+    "prediction_endpoint": null,
+    "sqlite_sample": [
+      {
+        "mac": "08:00:27:be:7e:83",
+        "trust": 70.0,
+        "status": "Normal"
+      },
+      {
+        "mac": "24:6a:0e:dd:dd:d1",
+        "trust": 70.0,
+        "status": "Normal"
+      },
+      {
+        "mac": "2a:fd:34:f4:0d:ec",
+        "trust": 68.23513826999401,
+        "status": "Monitor"
+      },
+      {
+        "mac": "62:b0:8d:3b:57:b3",
+        "trust": 70.0,
+        "status": "Normal"
+      },
+      {
+        "mac": "00:00:00:00:00:88",
+        "trust": 68.23513673656517,
+        "status": "Monitor"
+      },
+      {
+        "mac": "4e:48:66:0e:61:dc",
+        "trust": 68.23513633969759,
+        "status": "Monitor"
+      },
+      {
+        "mac": "c6:20:48:7b:a7:8c",
+        "trust": 68.23513584319089,
+        "status": "Monitor"
+      },
+      {
+        "mac": "b4:8c:9d:02:06:b5",
+        "trust": 68.23513549867602,
+        "status": "Monitor"
+      },
+      {
+        "mac": "d8:78:c9:7d:87:9c",
+        "trust": 68.23513513220682,
+        "status": "Monitor"
+      },
+      {
+        "mac": "bc:c7:da:20:25:48",
+        "trust": 68.23513454112741,
+        "status": "Monitor"
+      }
+    ],
+    "sqlite_all_trust_70": false,
+    "socstore_scores": [
+      [
+        "00:00:00:00:00:88",
+        67.9
+      ],
+      [
+        "08:00:27:be:7e:83",
+        70.0
+      ],
+      [
+        "24:6a:0e:dd:dd:d1",
+        70.0
+      ],
+      [
+        "2a:fd:34:f4:0d:ec",
+        67.9
+      ],
+      [
+        "4e:48:66:0e:61:dc",
+        67.9
+      ],
+      [
+        "50:d4:f7:72:be:cd",
+        70.0
+      ],
+      [
+        "5a:44:94:c8:27:1c",
+        67.9
+      ],
+      [
+        "62:b0:8d:3b:57:b3",
+        70.0
+      ],
+      [
+        "6e:8c:20:2a:6f:11",
+        70.0
+      ],
+      [
+        "72:80:0f:be:26:e8",
+        67.9
+      ],
+      [
+        "9a:34:46:78:b6:93",
+        67.9
+      ],
+      [
+        "b4:8c:9d:02:06:b5",
+        67.9
+      ],
+      [
+        "bc:c7:da:20:25:48",
+        67.9
+      ],
+      [
+        "c6:20:48:7b:a7:8c",
+        67.9
+      ],
+      [
+        "d8:78:c9:7d:87:9c",
+        67.9
+      ],
+      [
+        "ea:56:04:c1:31:3b",
+        70.0
+      ]
+    ],
+    "socstore_all_trust_70": false,
+    "non_normal_enforcement_count": 0,
+    "ws_info": {
+      "ws_clients": -1
+    },
+    "ws_clients": 0
+  }
+}

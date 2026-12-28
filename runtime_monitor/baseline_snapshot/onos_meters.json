@@ -1,0 +1,88 @@
+{
+  "meters": [
+    {
+      "id": "4",
+      "life": 787,
+      "packets": 0,
+      "bytes": 0,
+      "referenceCount": 0,
+      "unit": "KB_PER_SEC",
+      "burst": false,
+      "deviceId": "of:0000000000000001",
+      "appId": "org.sdnsentinel.security",
+      "state": "ADDED",
+      "bands": [
+        {
+          "type": "DROP",
+          "rate": 1024,
+          "packets": 0,
+          "bytes": 0,
+          "burstSize": 512
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "life": 787,
+      "packets": 0,
+      "bytes": 0,
+      "referenceCount": 0,
+      "unit": "KB_PER_SEC",
+      "burst": true,
+      "deviceId": "of:0000000000000001",
+      "appId": "org.onosproject.rest",
+      "state": "ADDED",
+      "bands": [
+        {
+          "type": "DROP",
+          "rate": 1024,
+          "packets": 0,
+          "bytes": 0,
+          "burstSize": 256
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "life": 787,
+      "packets": 0,
+      "bytes": 0,
+      "referenceCount": 0,
+      "unit": "KB_PER_SEC",
+      "burst": false,
+      "deviceId": "of:0000000000000001",
+      "appId": "org.sdnsentinel.security",
+      "state": "ADDED",
+      "bands": [
+        {
+          "type": "DROP",
+          "rate": 1024,
+          "packets": 0,
+          "bytes": 0,
+          "burstSize": 512
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "life": 787,
+      "packets": 0,
+      "bytes": 0,
+      "referenceCount": 0,
+      "unit": "KB_PER_SEC",
+      "burst": false,
+      "deviceId": "of:0000000000000001",
+      "appId": "org.sdnsentinel.security",
+      "state": "ADDED",
+      "bands": [
+        {
+          "type": "DROP",
+          "rate": 1024,
+          "packets": 0,
+          "bytes": 0,
+          "burstSize": 512
+        }
+      ]
+    }
+  ]
+}

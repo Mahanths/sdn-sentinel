@@ -1,0 +1,29 @@
+{
+  "dataset": "DS-0013",
+  "required_actions": [
+    {
+      "feature": "Flow Duration",
+      "operation": "clean",
+      "rule": "drop_negative",
+      "reason": "Negative values detected in strictly positive feature"
+    },
+    {
+      "feature": "Flow IAT Mean",
+      "operation": "clean",
+      "rule": "drop_negative",
+      "reason": "Negative values detected in strictly positive feature"
+    },
+    {
+      "feature": "Flow IAT Max",
+      "operation": "clean",
+      "rule": "drop_negative",
+      "reason": "Negative values detected in strictly positive feature"
+    },
+    {
+      "feature": "Flow IAT Min",
+      "operation": "clean",
+      "rule": "drop_negative",
+      "reason": "Negative values detected in strictly positive feature"
+    }
+  ]
+}

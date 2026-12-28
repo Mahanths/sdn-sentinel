@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "benchmark_id": "PERF-601",
+    "confidence": "MEASURED",
+    "timestamp": "2026-07-15T10:08:04.985963Z"
+  },
+  "topology": {
+    "switches": 1,
+    "hosts": 2
+  },
+  "load": {
+    "rate": 50,
+    "duration": 120
+  },
+  "throughput": {
+    "sent": 950,
+    "success": 950,
+    "success_rate_percent": 100.0
+  },
+  "latency": {
+    "min": 2.409499000350479,
+    "median": 22.8163495003173,
+    "avg": 94.36518901264782,
+    "p95": 525.1494821504821,
+    "p99": 2028.1949247804005,
+    "max": 2057.6104009996925,
+    "stdev": 321.44833919311975
+  },
+  "resource_telemetry": [
+    {
+      "cpu": {
+        "value": 7.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1749.76611328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 416,
+        "valid": "VALID"
+      }
+    },
+    {
+      "cpu": {
+        "value": 7.6,
+        "valid": "VALID"
+      },
+      "heap_mb": {
+        "value": 1893.76611328125,
+        "valid": "VALID"
+      },
+      "threads": {
+        "value": 415,
+        "valid": "VALID"
+      }
+    }
+  ]
+}

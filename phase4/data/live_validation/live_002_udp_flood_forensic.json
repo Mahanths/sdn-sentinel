@@ -1,0 +1,86 @@
+PHASE 3B-FORENSIC-002 — LIVE UDP FLOOD CORRELATION REPORT
+
+1. LIVE-002 LOGGING
+The LIVE-002 runtime script dynamically generated Feature 41 and the XGBoost probabilities in-memory but only aggregated the final totals into LIVE-002_report.json (along with a few sampled prints to stdout). The complete 1,
+249 individual inference records (timestamps, features, labels) were NOT persisted to disk.
+
+2. CORRELATION WITH UDP FLOOD
+Because the per-window data was not persisted, exact packet-by-packet correlation is not possible. However, the macro-level statistics demonstrate that the UDP flood was not captured by the ML pipeline at all (see section 4).
+
+3. WERE UDP FLOOD PACKETS OBSERVED?
+No. The 1,
+251 packets captured on `ens33` over the 30-second window correspond entirely to ambient background traffic (e.g., ~41 packets/second), not the 4.8 million generated UDP flood packets. The expected extreme spikes in W_UDPPerSec and W_PktsPerSec did not materialize in the captured data. 
+
+4. EXPLANATION OF 4.8M vs 1,
+251 DISCREPANCY
+The discrepancy is caused by the Linux Kernel's local routing bypass. 
+- Generated traffic target: 192.168.29.98
+- ML Pipeline Capture Interface: ens33
+Because 192.168.29.98 is the local IP address assigned to ens33 on this exact machine, the kernel routes traffic destined for it entirely through the loopback interface (`dev lo`). The physical `ens33` interface never sees these packets, meaning the `tcpdump` process feeding the ML pipeline was entirely blind to the attack.
+
+5. ANALYSIS OF 17 ATTACK DECISIONS
+Because the UDP flood categorically did not traverse `ens33`, we can classify all 17 detections definitively:
+Classification: C. UNRELATED BACKGROUND TRAFFIC
+These were false positives triggered by anomalous ambient background noise on the physical interface during the 30-second window, wholly unrelated to the `hping3` command. 
+
+6. BENIGN DECISIONS DURING THE FLOOD
+Since the UDP flood packets were not observed, the pipeline did not erroneously classify the attack as BENIGN. There is no ML detection failure here, only a traffic generation/routing mismatch.
+
+7. FEATURE-NAME WARNING
+The warning "X does not have valid feature names, but IsolationForest was fitted with feature names" occurred because the Isolation Forest was trained on a Pandas DataFrame containing the 40 canonical column names, but the LIVE-002 script passed a raw 1D numpy array of length 40. 
+- IF Input: Exactly 40 canonical features (verified).
+- XGB Input: Exactly 41 features (verified). 
+The contract was perfectly upheld; this is purely a scikit-learn DataFrame metadata warning.
+
+8. IMPORTANT TARGET-ADDRESS ISSUE
+The target address `192.168.29.98` belongs to the VM running the experiment. As proven by `ip route get 192.168.29.98`, packets generated locally to this IP remain on a host-local loopback path. They do NOT traverse OVS or the SDN topology.
+
+9. RESULT CLASSIFICATION
+Verdict: INVALID
+The generated UDP flood did not traverse the ML observation path, rendering the live evaluation of the ML pipeline invalid.
+
+10. CONCLUSION
+To genuinely test the pipeline, attack traffic must either be sent to a non-local IP that traverses the monitored bridge, or the attack must be generated from an external device targeting this machine.
+PHASE 3B-FORENSIC-002 — LIVE UDP FLOOD CORRELATION REPORT
+
+1. LIVE-002 LOGGING
+The LIVE-002 runtime script dynamically generated Feature 41 and the XGBoost probabilities in-memory but only aggregated the final totals into LIVE-002_report.json (along with a few sampled prints to stdout). The complete 1,
+249 individual inference records (timestamps, features, labels) were NOT persisted to disk.
+
+2. CORRELATION WITH UDP FLOOD
+Because the per-window data was not persisted, exact packet-by-packet correlation is not possible. However, the macro-level statistics demonstrate that the UDP flood was not captured by the ML pipeline at all (see section 4).
+
+3. WERE UDP FLOOD PACKETS OBSERVED?
+No. The 1,
+251 packets captured on `ens33` over the 30-second window correspond entirely to ambient background traffic (e.g., ~41 packets/second), not the 4.8 million generated UDP flood packets. The expected extreme spikes in W_UDPPerSec and W_PktsPerSec did not materialize in the captured data. 
+
+4. EXPLANATION OF 4.8M vs 1,
+251 DISCREPANCY
+The discrepancy is caused by the Linux Kernel's local routing bypass. 
+- Generated traffic target: 192.168.29.98
+- ML Pipeline Capture Interface: ens33
+Because 192.168.29.98 is the local IP address assigned to ens33 on this exact machine, the kernel routes traffic destined for it entirely through the loopback interface (`dev lo`). The physical `ens33` interface never sees these packets, meaning the `tcpdump` process feeding the ML pipeline was entirely blind to the attack.
+
+5. ANALYSIS OF 17 ATTACK DECISIONS
+Because the UDP flood categorically did not traverse `ens33`, we can classify all 17 detections definitively:
+Classification: C. UNRELATED BACKGROUND TRAFFIC
+These were false positives triggered by anomalous ambient background noise on the physical interface during the 30-second window, wholly unrelated to the `hping3` command. 
+
+6. BENIGN DECISIONS DURING THE FLOOD
+Since the UDP flood packets were not observed, the pipeline did not erroneously classify the attack as BENIGN. There is no ML detection failure here, only a traffic generation/routing mismatch.
+
+7. FEATURE-NAME WARNING
+The warning "X does not have valid feature names, but IsolationForest was fitted with feature names" occurred because the Isolation Forest was trained on a Pandas DataFrame containing the 40 canonical column names, but the LIVE-002 script passed a raw 1D numpy array of length 40. 
+- IF Input: Exactly 40 canonical features (verified).
+- XGB Input: Exactly 41 features (verified). 
+The contract was perfectly upheld; this is purely a scikit-learn DataFrame metadata warning.
+
+8. IMPORTANT TARGET-ADDRESS ISSUE
+The target address `192.168.29.98` belongs to the VM running the experiment. As proven by `ip route get 192.168.29.98`, packets generated locally to this IP remain on a host-local loopback path. They do NOT traverse OVS or the SDN topology.
+
+9. RESULT CLASSIFICATION
+Verdict: INVALID
+The generated UDP flood did not traverse the ML observation path, rendering the live evaluation of the ML pipeline invalid.
+
+10. CONCLUSION
+To genuinely test the pipeline, attack traffic must either be sent to a non-local IP that traverses the monitored bridge, or the attack must be generated from an external device targeting this machine.

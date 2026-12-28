@@ -1,0 +1,31 @@
+{
+  "dataset": "BENIGN",
+  "total_rows": 1000000,
+  "sources": [
+    {
+      "session": "001",
+      "filename": "BENIGN_SESSION_001.csv",
+      "rows": 250000,
+      "sha256": "ca77c2ee7bec6004d295ac010e972e9dda6a35156cbaff325a895cf6ae6f48e0"
+    },
+    {
+      "session": "002",
+      "filename": "BENIGN_SESSION_002.csv",
+      "rows": 250000,
+      "sha256": "a9fc1aa8143c0b56f94c5e8f02755ad59c1bc497a2b9b079a3f77a986bbf8250"
+    },
+    {
+      "session": "003",
+      "filename": "BENIGN_SESSION_003.csv",
+      "rows": 250000,
+      "sha256": "e39754308fd5b2a7672a879825cb1159552558aab2a1ccbd380b6fe39ece0587"
+    },
+    {
+      "session": "004",
+      "filename": "BENIGN_SESSION_004.csv",
+      "rows": 250000,
+      "sha256": "771b1606eb0552fcc9a575395c22bda3da2d1803c60ffed36181d5e01a114b8d"
+    }
+  ],
+  "sha256": "6d01b87625fe0a119ab69d26dfabbf87f0ceca2a31fb456b4ce7705f988b3b40"
+}

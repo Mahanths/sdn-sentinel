@@ -1,0 +1,10 @@
+[Unit]
+Description=Telemetry Service
+
+[Service]
+ExecStart=/bin/bash -c '/usr/bin/java -jar /home/mahanth-s/sdnproject/telemetry-service/target/telemetry-service-1.0-SNAPSHOT-jar-with-dependencies.jar > /tmp/telemetry-service.log 2>&1'
+User=root
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

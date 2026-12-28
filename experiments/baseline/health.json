@@ -1,0 +1,6 @@
+{
+  "onos_rest_api_healthy": true,
+  "ovs_connected": false,
+  "executor_queue_depth": 0,
+  "active_errors": false
+}

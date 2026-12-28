@@ -1,0 +1,55 @@
+==========================================================================================
+  SDN SENTINEL — Phase 5C: Feature Mapping Verification
+==========================================================================================
+
+     #  Training Feature             Runtime Feature              Scaler Feature                 Status
+  ------------------------------------------------------------------------------------
+     1  Flow Duration                Flow Duration                Flow Duration                    ✅ OK
+     2  Tot Fwd Pkts                 Tot Fwd Pkts                 Tot Fwd Pkts                     ✅ OK
+     3  Tot Bwd Pkts                 Tot Bwd Pkts                 Tot Bwd Pkts                     ✅ OK
+     4  TotLen Fwd Pkts              TotLen Fwd Pkts              TotLen Fwd Pkts                  ✅ OK
+     5  TotLen Bwd Pkts              TotLen Bwd Pkts              TotLen Bwd Pkts                  ✅ OK
+     6  Fwd Pkt Len Max              Fwd Pkt Len Max              Fwd Pkt Len Max                  ✅ OK
+     7  Fwd Pkt Len Min              Fwd Pkt Len Min              Fwd Pkt Len Min                  ✅ OK
+     8  Fwd Pkt Len Mean             Fwd Pkt Len Mean             Fwd Pkt Len Mean                 ✅ OK
+     9  Fwd Pkt Len Std              Fwd Pkt Len Std              Fwd Pkt Len Std                  ✅ OK
+    10  Bwd Pkt Len Max              Bwd Pkt Len Max              Bwd Pkt Len Max                  ✅ OK
+    11  Bwd Pkt Len Min              Bwd Pkt Len Min              Bwd Pkt Len Min                  ✅ OK
+    12  Bwd Pkt Len Mean             Bwd Pkt Len Mean             Bwd Pkt Len Mean                 ✅ OK
+    13  Bwd Pkt Len Std              Bwd Pkt Len Std              Bwd Pkt Len Std                  ✅ OK
+    14  Flow Byts/s                  Flow Byts/s                  Flow Byts/s                      ✅ OK
+    15  Flow Pkts/s                  Flow Pkts/s                  Flow Pkts/s                      ✅ OK
+    16  Flow IAT Mean                Flow IAT Mean                Flow IAT Mean                    ✅ OK
+    17  Flow IAT Std                 Flow IAT Std                 Flow IAT Std                     ✅ OK
+    18  Flow IAT Max                 Flow IAT Max                 Flow IAT Max                     ✅ OK
+    19  Flow IAT Min                 Flow IAT Min                 Flow IAT Min                     ✅ OK
+    20  Fwd IAT Tot                  Fwd IAT Tot                  Fwd IAT Tot                      ✅ OK
+    21  Fwd IAT Mean                 Fwd IAT Mean                 Fwd IAT Mean                     ✅ OK
+    22  Fwd IAT Std                  Fwd IAT Std                  Fwd IAT Std                      ✅ OK
+    23  Fwd IAT Max                  Fwd IAT Max                  Fwd IAT Max                      ✅ OK
+    24  Fwd IAT Min                  Fwd IAT Min                  Fwd IAT Min                      ✅ OK
+    25  Bwd IAT Tot                  Bwd IAT Tot                  Bwd IAT Tot                      ✅ OK
+    26  Bwd IAT Mean                 Bwd IAT Mean                 Bwd IAT Mean                     ✅ OK
+    27  Bwd IAT Std                  Bwd IAT Std                  Bwd IAT Std                      ✅ OK
+    28  Bwd IAT Max                  Bwd IAT Max                  Bwd IAT Max                      ✅ OK
+    29  Bwd IAT Min                  Bwd IAT Min                  Bwd IAT Min                      ✅ OK
+    30  Fwd PSH Flags                Fwd PSH Flags                Fwd PSH Flags                    ✅ OK
+    31  Bwd PSH Flags                Bwd PSH Flags                Bwd PSH Flags                    ✅ OK
+    32  Fwd URG Flags                Fwd URG Flags                Fwd URG Flags                    ✅ OK
+    33  Bwd URG Flags                Bwd URG Flags                Bwd URG Flags                    ✅ OK
+    34  Fwd Header Len               Fwd Header Len               Fwd Header Len                   ✅ OK
+    35  Bwd Header Len               Bwd Header Len               Bwd Header Len                   ✅ OK
+    36  Fwd Pkts/s                   Fwd Pkts/s                   Fwd Pkts/s                       ✅ OK
+    37  Bwd Pkts/s                   Bwd Pkts/s                   Bwd Pkts/s                       ✅ OK
+    38  Pkt Len Min                  Pkt Len Min                  Pkt Len Min                      ✅ OK
+    39  Pkt Len Max                  Pkt Len Max                  Pkt Len Max                      ✅ OK
+    40  Pkt Len Mean                 Pkt Len Mean                 Pkt Len Mean                     ✅ OK
+
+==========================================================================================
+  Total Features Checked : 40
+  Position Mismatches    : 0
+  Scaler has Names       : Yes
+
+  ✅ All 40 feature positions match between training, runtime, and scaler.
+
+==========================================================================================

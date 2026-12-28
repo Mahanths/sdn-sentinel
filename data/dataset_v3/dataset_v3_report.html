@@ -1,0 +1,462 @@
+<h1>Dataset V3 - Master Benign Audit Report</h1>
+<h2>Files Processed</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Filename</th>
+      <th>Hash</th>
+      <th>Total Rows</th>
+      <th>Benign Rows</th>
+      <th>Attack Rows Removed</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Tuesday-WorkingHours.pcap_ISCX.csv</td>
+      <td>52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851</td>
+      <td>445909</td>
+      <td>432074</td>
+      <td>13835</td>
+    </tr>
+    <tr>
+      <td>Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv</td>
+      <td>ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b</td>
+      <td>286467</td>
+      <td>127537</td>
+      <td>158930</td>
+    </tr>
+    <tr>
+      <td>Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv</td>
+      <td>6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5</td>
+      <td>288602</td>
+      <td>288566</td>
+      <td>36</td>
+    </tr>
+    <tr>
+      <td>Monday-WorkingHours.pcap_ISCX.csv</td>
+      <td>852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34</td>
+      <td>529918</td>
+      <td>529918</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv</td>
+      <td>d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d</td>
+      <td>170366</td>
+      <td>168186</td>
+      <td>2180</td>
+    </tr>
+    <tr>
+      <td>Friday-WorkingHours-Morning.pcap_ISCX.csv</td>
+      <td>53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000</td>
+      <td>191033</td>
+      <td>189067</td>
+      <td>1966</td>
+    </tr>
+    <tr>
+      <td>Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv</td>
+      <td>6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee</td>
+      <td>225745</td>
+      <td>97718</td>
+      <td>128027</td>
+    </tr>
+  </tbody>
+</table><h2>Cleaning Stats</h2>
+<p>Total Raw Benign Rows: 1833066</p>
+<p>Duplicates Removed: 452963</p>
+<p>NaN/Inf Rows Removed: 45</p>
+<p><strong>Final Clean Rows: 1380058</strong></p>
+<h2>Feature Statistics (Sample)</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Flow Duration</th>
+      <th>Tot Fwd Pkts</th>
+      <th>Tot Bwd Pkts</th>
+      <th>TotLen Fwd Pkts</th>
+      <th>TotLen Bwd Pkts</th>
+      <th>Fwd Pkt Len Max</th>
+      <th>Fwd Pkt Len Min</th>
+      <th>Fwd Pkt Len Mean</th>
+      <th>Fwd Pkt Len Std</th>
+      <th>Bwd Pkt Len Max</th>
+      <th>Bwd Pkt Len Min</th>
+      <th>Bwd Pkt Len Mean</th>
+      <th>Bwd Pkt Len Std</th>
+      <th>Flow Byts/s</th>
+      <th>Flow Pkts/s</th>
+      <th>Flow IAT Mean</th>
+      <th>Flow IAT Std</th>
+      <th>Flow IAT Max</th>
+      <th>Flow IAT Min</th>
+      <th>Fwd IAT Tot</th>
+      <th>Fwd IAT Mean</th>
+      <th>Fwd IAT Std</th>
+      <th>Fwd IAT Max</th>
+      <th>Fwd IAT Min</th>
+      <th>Bwd IAT Tot</th>
+      <th>Bwd IAT Mean</th>
+      <th>Bwd IAT Std</th>
+      <th>Bwd IAT Max</th>
+      <th>Bwd IAT Min</th>
+      <th>Fwd PSH Flags</th>
+      <th>Bwd PSH Flags</th>
+      <th>Fwd URG Flags</th>
+      <th>Bwd URG Flags</th>
+      <th>Fwd Header Len</th>
+      <th>Bwd Header Len</th>
+      <th>Fwd Pkts/s</th>
+      <th>Bwd Pkts/s</th>
+      <th>Pkt Len Min</th>
+      <th>Pkt Len Max</th>
+      <th>Pkt Len Mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>count</th>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1380058.0</td>
+      <td>1.380058e+06</td>
+      <td>1380058.0</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+      <td>1.380058e+06</td>
+    </tr>
+    <tr>
+      <th>mean</th>
+      <td>1.459967e+07</td>
+      <td>1.318130e+01</td>
+      <td>1.537281e+01</td>
+      <td>8.143358e+02</td>
+      <td>2.391597e+04</td>
+      <td>2.996963e+02</td>
+      <td>2.788906e+01</td>
+      <td>8.384086e+01</td>
+      <td>9.685325e+01</td>
+      <td>5.178253e+02</td>
+      <td>6.265493e+01</td>
+      <td>2.081440e+02</td>
+      <td>1.613903e+02</td>
+      <td>4.037307e+05</td>
+      <td>6.651823e+03</td>
+      <td>1.199690e+06</td>
+      <td>2.064071e+06</td>
+      <td>5.816294e+06</td>
+      <td>1.956278e+05</td>
+      <td>1.416221e+07</td>
+      <td>2.521707e+06</td>
+      <td>1.594588e+06</td>
+      <td>5.607208e+06</td>
+      <td>1.544146e+06</td>
+      <td>1.322681e+07</td>
+      <td>2.352772e+06</td>
+      <td>1.253501e+06</td>
+      <td>4.872194e+06</td>
+      <td>1.509703e+06</td>
+      <td>3.948892e-02</td>
+      <td>0.0</td>
+      <td>1.304293e-05</td>
+      <td>0.0</td>
+      <td>-5.347759e+04</td>
+      <td>-4.807988e+03</td>
+      <td>4.179894e+03</td>
+      <td>2.484237e+03</td>
+      <td>2.391951e+01</td>
+      <td>6.449894e+02</td>
+      <td>1.389064e+02</td>
+    </tr>
+    <tr>
+      <th>std</th>
+      <td>3.358334e+07</td>
+      <td>9.340366e+02</td>
+      <td>1.246645e+03</td>
+      <td>1.292578e+04</td>
+      <td>2.825578e+06</td>
+      <td>9.124530e+02</td>
+      <td>7.650088e+01</td>
+      <td>2.354728e+02</td>
+      <td>3.632312e+02</td>
+      <td>9.010843e+02</td>
+      <td>7.810038e+01</td>
+      <td>3.128056e+02</td>
+      <td>3.051976e+02</td>
+      <td>5.774672e+06</td>
+      <td>4.773302e+04</td>
+      <td>4.728747e+06</td>
+      <td>6.666316e+06</td>
+      <td>1.617316e+07</td>
+      <td>3.098061e+06</td>
+      <td>3.347604e+07</td>
+      <td>1.073591e+07</td>
+      <td>5.150001e+06</td>
+      <td>1.631984e+07</td>
+      <td>1.044493e+07</td>
+      <td>3.260811e+07</td>
+      <td>1.062287e+07</td>
+      <td>4.436371e+06</td>
+      <td>1.540949e+07</td>
+      <td>1.035525e+07</td>
+      <td>1.947552e-01</td>
+      <td>0.0</td>
+      <td>3.611477e-03</td>
+      <td>0.0</td>
+      <td>3.015174e+07</td>
+      <td>2.079794e+06</td>
+      <td>3.995682e+04</td>
+      <td>1.648410e+04</td>
+      <td>2.652097e+01</td>
+      <td>1.207079e+03</td>
+      <td>2.054350e+02</td>
+    </tr>
+    <tr>
+      <th>min</th>
+      <td>-1.300000e+01</td>
+      <td>1.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>-2.610000e+08</td>
+      <td>-2.000000e+06</td>
+      <td>-1.300000e+01</td>
+      <td>0.000000e+00</td>
+      <td>-1.300000e+01</td>
+      <td>-1.400000e+01</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.0</td>
+      <td>0.000000e+00</td>
+      <td>0.0</td>
+      <td>-3.221223e+10</td>
+      <td>-1.073741e+09</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+    </tr>
+    <tr>
+      <th>25%</th>
+      <td>2.328400e+04</td>
+      <td>2.000000e+00</td>
+      <td>1.000000e+00</td>
+      <td>5.200000e+01</td>
+      <td>9.200000e+01</td>
+      <td>3.400000e+01</td>
+      <td>0.000000e+00</td>
+      <td>3.200000e+01</td>
+      <td>0.000000e+00</td>
+      <td>5.600000e+01</td>
+      <td>0.000000e+00</td>
+      <td>5.000000e+01</td>
+      <td>0.000000e+00</td>
+      <td>1.827568e+02</td>
+      <td>2.520735e+00</td>
+      <td>5.572500e+03</td>
+      <td>5.848362e+01</td>
+      <td>2.250025e+04</td>
+      <td>3.000000e+00</td>
+      <td>1.000000e+00</td>
+      <td>1.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>1.000000e+00</td>
+      <td>1.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.0</td>
+      <td>0.000000e+00</td>
+      <td>0.0</td>
+      <td>4.000000e+01</td>
+      <td>3.200000e+01</td>
+      <td>1.420716e+00</td>
+      <td>6.690783e-01</td>
+      <td>0.000000e+00</td>
+      <td>6.200000e+01</td>
+      <td>4.800000e+01</td>
+    </tr>
+    <tr>
+      <th>50%</th>
+      <td>6.387850e+04</td>
+      <td>2.000000e+00</td>
+      <td>2.000000e+00</td>
+      <td>8.000000e+01</td>
+      <td>1.920000e+02</td>
+      <td>4.600000e+01</td>
+      <td>3.000000e+01</td>
+      <td>4.300000e+01</td>
+      <td>0.000000e+00</td>
+      <td>1.140000e+02</td>
+      <td>4.800000e+01</td>
+      <td>1.050000e+02</td>
+      <td>0.000000e+00</td>
+      <td>4.054706e+03</td>
+      <td>6.158773e+01</td>
+      <td>2.895495e+04</td>
+      <td>1.709773e+04</td>
+      <td>5.704850e+04</td>
+      <td>4.000000e+00</td>
+      <td>4.900000e+01</td>
+      <td>4.900000e+01</td>
+      <td>0.000000e+00</td>
+      <td>4.900000e+01</td>
+      <td>3.000000e+00</td>
+      <td>4.000000e+00</td>
+      <td>4.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>4.000000e+00</td>
+      <td>3.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.0</td>
+      <td>0.000000e+00</td>
+      <td>0.0</td>
+      <td>6.400000e+01</td>
+      <td>6.400000e+01</td>
+      <td>3.201639e+01</td>
+      <td>2.158615e+01</td>
+      <td>3.000000e+01</td>
+      <td>1.200000e+02</td>
+      <td>7.033333e+01</td>
+    </tr>
+    <tr>
+      <th>75%</th>
+      <td>5.155822e+06</td>
+      <td>7.000000e+00</td>
+      <td>5.000000e+00</td>
+      <td>4.370000e+02</td>
+      <td>5.960000e+02</td>
+      <td>2.410000e+02</td>
+      <td>4.300000e+01</td>
+      <td>5.635714e+01</td>
+      <td>7.885727e+01</td>
+      <td>3.410000e+02</td>
+      <td>1.080000e+02</td>
+      <td>1.930000e+02</td>
+      <td>1.248094e+02</td>
+      <td>2.424892e+04</td>
+      <td>2.233577e+02</td>
+      <td>4.392307e+05</td>
+      <td>1.349756e+06</td>
+      <td>4.894365e+06</td>
+      <td>1.260000e+02</td>
+      <td>3.375267e+06</td>
+      <td>5.570349e+05</td>
+      <td>1.356579e+05</td>
+      <td>2.663427e+06</td>
+      <td>4.900000e+01</td>
+      <td>2.563632e+05</td>
+      <td>4.375751e+04</td>
+      <td>2.861504e+04</td>
+      <td>1.348562e+05</td>
+      <td>4.800000e+01</td>
+      <td>0.000000e+00</td>
+      <td>0.0</td>
+      <td>0.000000e+00</td>
+      <td>0.0</td>
+      <td>1.600000e+02</td>
+      <td>1.320000e+02</td>
+      <td>1.301827e+02</td>
+      <td>8.215703e+01</td>
+      <td>4.300000e+01</td>
+      <td>7.460000e+02</td>
+      <td>1.256000e+02</td>
+    </tr>
+    <tr>
+      <th>max</th>
+      <td>1.200000e+08</td>
+      <td>2.197590e+05</td>
+      <td>2.919220e+05</td>
+      <td>1.290000e+07</td>
+      <td>6.554530e+08</td>
+      <td>2.482000e+04</td>
+      <td>2.325000e+03</td>
+      <td>4.672000e+03</td>
+      <td>7.125597e+03</td>
+      <td>1.314000e+04</td>
+      <td>2.896000e+03</td>
+      <td>3.787340e+03</td>
+      <td>4.113240e+03</td>
+      <td>2.071000e+09</td>
+      <td>4.000000e+06</td>
+      <td>1.200000e+08</td>
+      <td>8.480026e+07</td>
+      <td>1.200000e+08</td>
+      <td>1.200000e+08</td>
+      <td>1.200000e+08</td>
+      <td>1.200000e+08</td>
+      <td>8.460293e+07</td>
+      <td>1.200000e+08</td>
+      <td>1.200000e+08</td>
+      <td>1.200000e+08</td>
+      <td>1.200000e+08</td>
+      <td>8.441801e+07</td>
+      <td>1.200000e+08</td>
+      <td>1.200000e+08</td>
+      <td>1.000000e+00</td>
+      <td>0.0</td>
+      <td>1.000000e+00</td>
+      <td>0.0</td>
+      <td>4.644908e+06</td>
+      <td>5.838440e+06</td>
+      <td>3.000000e+06</td>
+      <td>2.000000e+06</td>
+      <td>1.408000e+03</td>
+      <td>2.482000e+04</td>
+      <td>3.337143e+03</td>
+    </tr>
+  </tbody>
+</table>

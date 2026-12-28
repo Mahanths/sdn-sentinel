@@ -1,0 +1,337 @@
+{
+    "mutual_information": {
+        "Init Fwd Win Byts": 0.27609155225642446,
+        "Subflow Fwd Bytes": 0.20290537193900526,
+        "Fwd Packet Length Max": 0.2028571577339493,
+        "Subflow Bwd Bytes": 0.20284259280181915,
+        "Packet Length Std": 0.20141535945604683,
+        "Bwd Packet Length Mean": 0.2009538969730289,
+        "Pkt Len Var": 0.20066088794078207,
+        "Bwd Pkt Len Max": 0.19573261856806368,
+        "Packet Length Mean": 0.1948120236194697,
+        "Pkt Len Max": 0.19392557104521368,
+        "Fwd Packet Length Mean": 0.18829035506220793,
+        "TotLen Fwd Pkts": 0.17205683224194113,
+        "Fwd Seg Size Avg": 0.16833232532274311,
+        "Bwd Seg Size Avg": 0.16326878442498738,
+        "TotLen Bwd Pkts": 0.16196845943208915,
+        "Pkt Size Avg": 0.1528337558928181,
+        "Fwd Header Len": 0.1513447093403968,
+        "Fwd IAT Max": 0.14753495786993565,
+        "Bwd Packet Length Std": 0.14050973942707512,
+        "Flow IAT Max": 0.1404162316864519,
+        "Fwd IAT Mean": 0.13935539274487496,
+        "Fwd IAT Total": 0.13702596290627134,
+        "Init Bwd Win Byts": 0.13636234874444453,
+        "Fwd Packets/s": 0.1310909268917011,
+        "Bwd Pkts/s": 0.12770967577676506,
+        "Fwd Packet Length Std": 0.12477505012774137,
+        "Flow Duration": 0.12446632677771752,
+        "Bwd Header Length": 0.12193067463292362,
+        "Flow IAT Mean": 0.11844031823018653,
+        "Flow Pkts/s": 0.11731687522385603,
+        "Flow Bytes/s": 0.10739381718311547,
+        "Flow IAT Min": 0.09261550683234243,
+        "Fwd IAT Min": 0.09146328277078974,
+        "Fwd Seg Size Min": 0.08665967373634853,
+        "Flow IAT Std": 0.08319162338350461,
+        "Subflow Bwd Pkts": 0.07960604677008232,
+        "Tot Bwd Pkts": 0.07800194368004609,
+        "Fwd IAT Std": 0.07626724267809792,
+        "Bwd IAT Max": 0.07498323085017788,
+        "Bwd IAT Tot": 0.07395511049361914,
+        "Bwd IAT Min": 0.06821881037758426,
+        "Bwd IAT Mean": 0.05891071407398152,
+        "Fwd Packet Length Min": 0.05491061187477708,
+        "Bwd Packet Length Min": 0.05320571696358267,
+        "Bwd IAT Std": 0.05155398558019764,
+        "Pkt Len Min": 0.050082743530509344,
+        "Subflow Fwd Packets": 0.044196363919967396,
+        "Avg Bwd Segment Size": 0.04346102327055501,
+        "Total Length of Bwd Packets": 0.04342790900474469,
+        "Total Fwd Packets": 0.042085252595350564,
+        "Total Length of Fwd Packets": 0.03953066517837578,
+        "Idle Max": 0.03931979498008409,
+        "Fwd Act Data Pkts": 0.03783504056885367,
+        "Idle Min": 0.037409327383536084,
+        "Idle Mean": 0.03508599345423846,
+        "Active Min": 0.029480144021593047,
+        "Active Mean": 0.026955377939010816,
+        "Active Max": 0.026710094909284,
+        "Avg Fwd Segment Size": 0.026706776308182745,
+        "ACK Flag Cnt": 0.024399327567192763,
+        "Active Std": 0.012383016260615998,
+        "Idle Std": 0.012258761471597657,
+        "PSH Flag Cnt": 0.009181088713499763,
+        "Down/Up Ratio": 0.007679785332084688,
+        "SYN Flag Cnt": 0.007254387451006261,
+        "Fwd PSH Flags": 0.0057292338003416265,
+        "URG Flag Count": 0.0010687677480791802,
+        "RST Flag Cnt": 0.0006420434059459801,
+        "ECE Flag Count": 0.0005820098625104464,
+        "Fwd URG Flags": 0.0,
+        "FIN Flag Cnt": 0.0,
+        "CWE Flag Count": 0.0
+    },
+    "vif": {
+        "Total Fwd Packets": 6.556587112462419e+22,
+        "Subflow Fwd Packets": 6.556587035272632e+22,
+        "SYN Flag Cnt": 7650059819146.338,
+        "Fwd PSH Flags": 1653927813796.1292,
+        "Bwd Packet Length Mean": 4418302030.634575,
+        "Fwd Packet Length Mean": 4268051459.620718,
+        "Avg Bwd Segment Size": 3307022624.043781,
+        "Avg Fwd Segment Size": 2643687223.2163167,
+        "Fwd Seg Size Avg": 1671181185.684278,
+        "Subflow Fwd Bytes": 1476025709.6179676,
+        "TotLen Fwd Pkts": 1472287022.2352715,
+        "Bwd Seg Size Avg": 1246401701.1632543,
+        "Subflow Bwd Bytes": 14690677.311470391,
+        "Total Length of Bwd Packets": 13801312.58278842,
+        "Total Length of Fwd Packets": 3797486.5654679737,
+        "TotLen Bwd Pkts": 842490.3182999362,
+        "RST Flag Cnt": 63905.85780600684,
+        "ECE Flag Count": 63905.394793173204,
+        "Bwd Header Length": 10027.629556290787,
+        "Flow IAT Min": 5346.952706198342,
+        "Idle Mean": 4486.86932777363,
+        "Flow IAT Mean": 3991.815083160768,
+        "Flow Pkts/s": 3265.23065424007,
+        "Idle Min": 3092.4577768778217,
+        "Fwd IAT Min": 2647.9004108169383,
+        "Fwd Packets/s": 2258.6118152158615,
+        "Fwd IAT Mean": 1945.8432932480587,
+        "Active Mean": 1512.4573105206541,
+        "Idle Max": 1491.3864979710283,
+        "Active Min": 1363.6865679364405,
+        "Flow Duration": 1153.0874797701836,
+        "Fwd IAT Total": 1099.161772467548,
+        "Flow IAT Max": 1013.258439352011,
+        "Fwd IAT Max": 951.3153034845598,
+        "Fwd Header Len": 620.3490278422323,
+        "Flow IAT Std": 457.35900885300146,
+        "Active Std": 429.4371101862727,
+        "Fwd Act Data Pkts": 383.30610657477166,
+        "Bwd Pkts/s": 360.34899826014555,
+        "Packet Length Std": 329.8700770730151,
+        "Fwd IAT Std": 328.9561363254522,
+        "Pkt Len Max": 223.90658872400147,
+        "Bwd Pkt Len Max": 200.2051353389689,
+        "Bwd IAT Min": 178.1316052493243,
+        "Bwd Packet Length Std": 175.11455379023386,
+        "Bwd IAT Mean": 156.88678585495498,
+        "Active Max": 138.3799905683603,
+        "Packet Length Mean": 106.63883727062553,
+        "Bwd IAT Std": 84.96905745562358,
+        "Bwd IAT Max": 77.51661688734538,
+        "Fwd Packet Length Std": 62.179281869970794,
+        "Pkt Size Avg": 54.59804781930557,
+        "Idle Std": 47.53488467720697,
+        "Fwd Packet Length Max": 37.37493601375129,
+        "Bwd IAT Tot": 33.047960451626444,
+        "Pkt Len Var": 11.485256105620717,
+        "PSH Flag Cnt": 9.2328464885307,
+        "ACK Flag Cnt": 7.775469864484828,
+        "Pkt Len Min": 5.862560760145209,
+        "Bwd Packet Length Min": 5.546315644448922,
+        "Fwd Packet Length Min": 4.678496878051334,
+        "Down/Up Ratio": 3.281760544059466,
+        "Fwd Seg Size Min": 3.14635004688486,
+        "Init Bwd Win Byts": 2.6228074345431316,
+        "Init Fwd Win Byts": 1.6067043032518156,
+        "URG Flag Count": 1.3640482414304262,
+        "FIN Flag Cnt": 1.2898128708691148,
+        "Flow Bytes/s": 1.213461123902448,
+        "Fwd URG Flags": -1.436390145597418e+16,
+        "CWE Flag Count": -1.4363901456455734e+16,
+        "Subflow Bwd Pkts": -1.3944718646285599e+19,
+        "Tot Bwd Pkts": -1.394471984281853e+19
+    },
+    "high_corr_pairs": [
+        {
+            "Feature 1": "SYN Flag Cnt",
+            "Feature 2": "Fwd PSH Flags",
+            "Correlation": 1.0
+        },
+        {
+            "Feature 1": "CWE Flag Count",
+            "Feature 2": "Fwd URG Flags",
+            "Correlation": 1.0
+        },
+        {
+            "Feature 1": "Subflow Fwd Packets",
+            "Feature 2": "Total Fwd Packets",
+            "Correlation": 1.0
+        },
+        {
+            "Feature 1": "Subflow Bwd Pkts",
+            "Feature 2": "Tot Bwd Pkts",
+            "Correlation": 1.0
+        },
+        {
+            "Feature 1": "ECE Flag Count",
+            "Feature 2": "RST Flag Cnt",
+            "Correlation": 0.9999921756123501
+        },
+        {
+            "Feature 1": "Bwd Header Length",
+            "Feature 2": "Tot Bwd Pkts",
+            "Correlation": 0.9999369772611123
+        },
+        {
+            "Feature 1": "Subflow Bwd Pkts",
+            "Feature 2": "Bwd Header Length",
+            "Correlation": 0.999936977261112
+        },
+        {
+            "Feature 1": "TotLen Fwd Pkts",
+            "Feature 2": "Subflow Fwd Bytes",
+            "Correlation": 0.9987122770987681
+        },
+        {
+            "Feature 1": "Fwd IAT Total",
+            "Feature 2": "Flow Duration",
+            "Correlation": 0.9966672084404502
+        },
+        {
+            "Feature 1": "Idle Min",
+            "Feature 2": "Idle Mean",
+            "Correlation": 0.9948482371452593
+        },
+        {
+            "Feature 1": "Fwd Act Data Pkts",
+            "Feature 2": "Total Fwd Packets",
+            "Correlation": 0.994295602878651
+        },
+        {
+            "Feature 1": "Fwd Act Data Pkts",
+            "Feature 2": "Subflow Fwd Packets",
+            "Correlation": 0.994295602878651
+        },
+        {
+            "Feature 1": "Idle Max",
+            "Feature 2": "Idle Mean",
+            "Correlation": 0.9942170397661086
+        },
+        {
+            "Feature 1": "Subflow Bwd Bytes",
+            "Feature 2": "Tot Bwd Pkts",
+            "Correlation": 0.9928850500407244
+        },
+        {
+            "Feature 1": "Subflow Bwd Bytes",
+            "Feature 2": "Subflow Bwd Pkts",
+            "Correlation": 0.9928850500407244
+        },
+        {
+            "Feature 1": "Subflow Bwd Bytes",
+            "Feature 2": "Bwd Header Length",
+            "Correlation": 0.9928264868550993
+        },
+        {
+            "Feature 1": "Fwd IAT Max",
+            "Feature 2": "Flow IAT Max",
+            "Correlation": 0.992823036897823
+        },
+        {
+            "Feature 1": "Flow IAT Min",
+            "Feature 2": "Flow IAT Mean",
+            "Correlation": 0.9862573409348903
+        },
+        {
+            "Feature 1": "Bwd Packet Length Std",
+            "Feature 2": "Bwd Pkt Len Max",
+            "Correlation": 0.9799712774355953
+        },
+        {
+            "Feature 1": "Packet Length Std",
+            "Feature 2": "Pkt Len Max",
+            "Correlation": 0.9798537194379053
+        },
+        {
+            "Feature 1": "Fwd IAT Min",
+            "Feature 2": "Fwd IAT Mean",
+            "Correlation": 0.9789256375853822
+        },
+        {
+            "Feature 1": "Idle Min",
+            "Feature 2": "Idle Max",
+            "Correlation": 0.9788001688406692
+        },
+        {
+            "Feature 1": "Fwd IAT Mean",
+            "Feature 2": "Flow IAT Mean",
+            "Correlation": 0.9766809572101728
+        },
+        {
+            "Feature 1": "Fwd IAT Min",
+            "Feature 2": "Flow IAT Mean",
+            "Correlation": 0.9744866642386573
+        },
+        {
+            "Feature 1": "Subflow Bwd Bytes",
+            "Feature 2": "Total Length of Bwd Packets",
+            "Correlation": 0.970794787608258
+        },
+        {
+            "Feature 1": "Fwd Act Data Pkts",
+            "Feature 2": "Subflow Fwd Bytes",
+            "Correlation": 0.967260715434183
+        },
+        {
+            "Feature 1": "Fwd Packet Length Std",
+            "Feature 2": "Fwd Packet Length Max",
+            "Correlation": 0.9639682061063147
+        },
+        {
+            "Feature 1": "TotLen Fwd Pkts",
+            "Feature 2": "Fwd Act Data Pkts",
+            "Correlation": 0.961707086871784
+        },
+        {
+            "Feature 1": "Subflow Fwd Bytes",
+            "Feature 2": "Total Fwd Packets",
+            "Correlation": 0.9607122342932345
+        },
+        {
+            "Feature 1": "Subflow Fwd Bytes",
+            "Feature 2": "Subflow Fwd Packets",
+            "Correlation": 0.9607122342932345
+        },
+        {
+            "Feature 1": "Fwd IAT Min",
+            "Feature 2": "Flow IAT Min",
+            "Correlation": 0.9591484576548109
+        },
+        {
+            "Feature 1": "TotLen Fwd Pkts",
+            "Feature 2": "Total Fwd Packets",
+            "Correlation": 0.9548060996601903
+        },
+        {
+            "Feature 1": "TotLen Fwd Pkts",
+            "Feature 2": "Subflow Fwd Packets",
+            "Correlation": 0.9548060996601903
+        },
+        {
+            "Feature 1": "Fwd Header Len",
+            "Feature 2": "Total Fwd Packets",
+            "Correlation": 0.9513687293757471
+        },
+        {
+            "Feature 1": "Subflow Fwd Packets",
+            "Feature 2": "Fwd Header Len",
+            "Correlation": 0.9513687293757471
+        },
+        {
+            "Feature 1": "Fwd Packets/s",
+            "Feature 2": "Flow Pkts/s",
+            "Correlation": 0.9508029486646261
+        },
+        {
+            "Feature 1": "Pkt Len Max",
+            "Feature 2": "Bwd Pkt Len Max",
+            "Correlation": 0.9505237366909649
+        }
+    ]
+}

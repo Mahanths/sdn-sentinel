@@ -1,0 +1,11 @@
+{
+  "idle_timeout_ms": 2000,
+  "executor": {
+    "workers": 2,
+    "queue_capacity": 512,
+    "rejection_policy": "CallerRunsPolicy"
+  },
+  "model_version": "v3_frozen",
+  "feature_schema": "40_features_frozen",
+  "capture_interface": "mirror0"
+}

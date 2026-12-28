@@ -1,0 +1,48 @@
+22:49:05.165 [main] INFO org.sdnsentinel.telemetry.TelemetryServiceApp - Starting Telemetry Service...
+22:49:08.088 [main] INFO org.sdnsentinel.telemetry.MLEngine - Initialized Phase 5 MLEngine (REST Bridge to Python Backend).
+==================================
+Telemetry Service
+==================================
+Mode                      OFFLINE
+Interface                 mirror0
+CSV                       ENABLED
+Python ML                 SKIPPED
+ONOS                      READY
+Workers                   8
+Max Workers               16
+Queue                     2048
+Cleanup                   ENABLED
+Idle Timeout (ms)         2000
+Shutdown Timeout (s)      10
+Prediction Endpoint       /onos/sdnsentinel/prediction/ingest
+Minimum SYNs              1
+Shadow Mode               FALSE
+Dump Features             TRUE
+==================================
+22:49:08.107 [main] INFO org.sdnsentinel.telemetry.CaptureManager - Starting offline capture from file: ../synflood.pcap
+22:49:08.177 [main] INFO org.pcap4j.core.NativeMappings - Pcap4J successfully loaded a native pcap library: libpcap version 1.10.4 (with TPACKET_V3)
+22:49:08.181 [main] INFO org.pcap4j.util.PropertiesLoader - [org/pcap4j/pcap4j.properties] Could not get value by org.pcap4j.dlt.raw, use default value: 12
+22:49:08.183 [main] INFO org.sdnsentinel.telemetry.CaptureManager - Capture started.
+22:49:08.183 [pool-1-thread-1] INFO org.sdnsentinel.telemetry.VolumetricAssembler - VolumetricAssembler started. Ingest URL: http://127.0.0.1:5000/volumetric/ingest
+22:49:08.183 [main] INFO org.pcap4j.core.PcapHandle - Starting loop.
+22:49:08.192 [main] INFO org.pcap4j.packet.factory.PacketFactories - A PacketFactoryBinderProvider implementation is found. ClassLoader: jdk.internal.loader.ClassLoaders$AppClassLoader@30946e09, URL: file:/home/mahanth-s/sdnproject/telemetry-service/target/telemetry-service-1.0-SNAPSHOT-jar-with-dependencies.jar
+22:49:08.215 [main] INFO org.pcap4j.util.PropertiesLoader - [org/pcap4j/pcap4j.properties] Could not get value by org.pcap4j.af.inet, use default value: 2
+22:49:08.215 [main] INFO org.pcap4j.util.PropertiesLoader - [org/pcap4j/pcap4j.properties] Could not get value by org.pcap4j.af.inet6, use default value: 10
+22:49:08.215 [main] INFO org.pcap4j.util.PropertiesLoader - [org/pcap4j/pcap4j.properties] Could not get value by org.pcap4j.af.packet, use default value: 17
+22:49:08.215 [main] INFO org.pcap4j.util.PropertiesLoader - [org/pcap4j/pcap4j.properties] Could not get value by org.pcap4j.af.link, use default value: 18
+22:49:08.226 [main] INFO org.pcap4j.packet.factory.PacketFactories - Succeeded in PacketFactoryBinderProvider.getBinder()
+22:49:08.308 [main] INFO org.pcap4j.core.PcapHandle - Finished loop.
+22:49:08.308 [main] INFO org.sdnsentinel.telemetry.CaptureManager - Capture loop finished.
+22:49:08.308 [main] INFO org.sdnsentinel.telemetry.CaptureManager - Offline capture complete. Exiting...
+22:49:08.310 [Telemetry-Shutdown-Hook] INFO org.sdnsentinel.telemetry.TelemetryServiceApp - Shutdown signal received. Initiating graceful shutdown sequence...
+22:49:08.310 [Telemetry-Shutdown-Hook] INFO org.sdnsentinel.telemetry.TelemetryServiceApp - 1/4: Stopping packet capture...
+22:49:08.310 [Telemetry-Shutdown-Hook] INFO org.sdnsentinel.telemetry.CaptureManager - Breaking capture loop...
+22:49:08.310 [Telemetry-Shutdown-Hook] INFO org.pcap4j.core.PcapHandle - Break loop.
+22:49:08.311 [Telemetry-Shutdown-Hook] INFO org.sdnsentinel.telemetry.CaptureManager - Total Volumetric Packets Dropped: 5896
+22:49:08.311 [Telemetry-Shutdown-Hook] INFO org.sdnsentinel.telemetry.TelemetryServiceApp - 2/4: Flushing all active flows...
+22:49:08.311 [Telemetry-Shutdown-Hook] INFO org.sdnsentinel.telemetry.FlowAssembler - Flushing all 0 remaining flows...
+22:49:08.311 [Telemetry-Shutdown-Hook] INFO org.sdnsentinel.telemetry.FlowAssembler - Waiting up to 10 seconds for 0 remaining ML tasks to finish...
+22:49:08.311 [Telemetry-Shutdown-Hook] INFO org.sdnsentinel.telemetry.TelemetryServiceApp - 3/4: Shutting down internal flow assembler subsystems...
+22:49:08.311 [Telemetry-Shutdown-Hook] INFO org.sdnsentinel.telemetry.FlowAssembler - Shutting down FlowAssembler...
+22:49:08.311 [Telemetry-Shutdown-Hook] INFO org.sdnsentinel.telemetry.TelemetryServiceApp - 4/4: Flushing final metrics...
+22:49:08.311 [Telemetry-Shutdown-Hook] INFO org.sdnsentinel.telemetry.TelemetryServiceApp - Telemetry Service shutdown complete.

@@ -1,0 +1,40 @@
+{
+  "A_ATTACK_CSV_STRUCTURAL_AUDIT": {
+    "status": "PASS",
+    "sha256": "aeefa30eb3945089fb80979f73c75a446371ddfbc40cf63b629c395f1da93cab",
+    "row_count": 1000000,
+    "col_count": 41
+  },
+  "B_CANONICAL_FEATURE_CONTRACT_AUDIT": {
+    "status": "PASS"
+  },
+  "C_EXTRACTOR_SEMANTIC_AUDIT": {
+    "status": "PASS"
+  },
+  "D_PROVENANCE_AUDIT": {
+    "status": "PASS",
+    "accepted_pcaps": 136,
+    "rejected_pcaps": 20
+  },
+  "E_DUPLICATION_IDENTITY_AUDIT": {
+    "status": "PASS",
+    "identity_collisions": 0
+  },
+  "F_ATTACK_FAMILY_DISTRIBUTION": {
+    "status": "PASS"
+  },
+  "G_ATTACK_FEATURE_SANITY_AUDIT": {
+    "status": "PASS"
+  },
+  "H_BENIGN_DATASET_CONTRACT_CHECK": {
+    "status": "FAIL",
+    "reason": "Column schema mismatch. BENIGN.csv uses old verbose headers."
+  },
+  "I_CRITICAL_HYBRID_ML_CONTRACT_CHECK": {
+    "status": "PASS"
+  },
+  "J_BLIND_TEST_PROTECTION": {
+    "status": "PASS"
+  },
+  "DATASET_ACCEPTANCE": "FAIL"
+}

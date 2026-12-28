@@ -1,0 +1,85 @@
+==========================================================================================
+  SDN SENTINEL — Phase 5C: Live Feature Capture Analysis
+==========================================================================================
+
+  Dataset Source   : Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+  Live vectors     : 20
+
+  ── Live Flow Packet Count Distribution ──
+  Min pkts/flow  : 2
+  Max pkts/flow  : 5
+  Mean pkts/flow : 2.1
+  Flows with ≤2 pkts : 19/20
+
+  🔴 CRITICAL: >50% of live flows have ≤2 packets.
+     The FlowAggregator is finalizing flows too early (likely FLOW_TIMEOUT too short).
+     A real DoS attack should appear as one large flow with 100s-1000s of packets,
+     but the aggregator is exporting it as hundreds of 2-packet micro-flows.
+     CONSEQUENCE: Each micro-flow looks like benign background traffic to the model.
+     ROOT CAUSE: FLOW_TIMEOUT or minimum-packet finalization threshold is too low.
+
+  Feature                          Runtime Mean    CICIDS Mean   z-diff   Match
+  ----------------------------------------------------------------------------
+  Flow Duration                      1475013.61         127.70     0.05       ✅
+  Tot Fwd Pkts                             1.20           1.60     0.00       ✅
+  Tot Bwd Pkts                             0.95           0.40     0.00       ✅
+  TotLen Fwd Pkts                        197.00          12.10     0.00       ✅
+  TotLen Bwd Pkts                         55.20           2.40     0.00       ✅
+  Fwd Pkt Len Max                         79.00           8.50     0.11       ✅
+  Fwd Pkt Len Min                         79.00           6.00     1.23       ✅
+  Fwd Pkt Len Mean                        79.00           7.25     0.45       ✅
+  Fwd Pkt Len Std                          0.00           1.77     0.01       ✅
+  Bwd Pkt Len Max                         55.20           2.40     0.03       ✅
+  Bwd Pkt Len Min                         55.20           2.40     0.88       ✅
+  Bwd Pkt Len Mean                        55.20           2.40     0.11       ✅
+  Bwd Pkt Len Std                          0.00           0.00     0.00       ✅
+  Flow Byts/s                          64564.18     2424125.81     0.11       ✅
+  Flow Pkts/s                           1128.93      299854.30     0.83       ✅
+  Flow IAT Mean                       389133.43         127.70     0.05       ✅
+  Flow IAT Std                        198977.65           0.00     0.03       ✅
+  Flow IAT Max                        691974.51         127.70     0.04       ✅
+  Flow IAT Min                        173509.32         127.70     0.02       ✅
+  Fwd IAT Tot                        1447840.25         104.00     0.05       ✅
+  Fwd IAT Mean                        361960.06         104.00     0.03       ✅
+  Fwd IAT Std                         198977.65           0.00     0.04       ✅
+  Fwd IAT Max                         664801.14         104.00     0.04       ✅
+  Fwd IAT Min                         146335.96         104.00     0.01       ✅
+  Bwd IAT Tot                              0.00           0.00     0.00       ✅
+  Bwd IAT Mean                             0.00           0.00     0.00       ✅
+  Bwd IAT Std                              0.00           0.00     0.00       ✅
+  Bwd IAT Max                              0.00           0.00     0.00       ✅
+  Bwd IAT Min                              0.00           0.00     0.00       ✅
+  Fwd PSH Flags                            0.00           0.10     0.47       ✅
+  Bwd PSH Flags                            0.00           0.00     0.00       ✅
+  Fwd URG Flags                            0.00           0.00     0.00       ✅
+  Bwd URG Flags                            0.00           0.00     0.00       ✅
+  Fwd Header Len                          27.00          32.00     0.00       ✅
+  Bwd Header Len                          19.00           8.00     0.00       ✅
+  Fwd Pkts/s                             564.47      291691.67     1.19       ✅
+  Bwd Pkts/s                             564.46        8162.64     0.05       ✅
+  Pkt Len Min                             73.00           6.00     2.19       ✅
+  Pkt Len Max                             90.70           8.50     0.05       ✅
+  Pkt Len Mean                            81.85           7.67     0.28       ✅
+
+  Cosine Similarity (live vs CICIDS DoS mean) : 2.7%
+  Features outside 3σ from CICIDS mean        : 0
+
+  ── Live Vector Classifications ──
+  ✅ [ 1] 10.10.10.1       → 10.10.10.102      label=Benign       score=0.000 conf=100.0%
+  ✅ [ 2] 10.10.10.254     → 10.10.10.100      label=Benign       score=0.200 conf=100.0%
+  ✅ [ 3] 10.10.10.104     → 10.10.10.1        label=Benign       score=0.000 conf=100.0%
+  ✅ [ 4] 10.10.10.1       → 10.10.10.104      label=Benign       score=0.000 conf=100.0%
+  ✅ [ 5] 10.10.10.1       → 10.10.10.103      label=Benign       score=0.000 conf=100.0%
+  ✅ [ 6] 10.10.10.1       → 10.10.10.102      label=Benign       score=0.000 conf=100.0%
+  ✅ [ 7] 10.10.10.104     → 10.10.10.1        label=Benign       score=0.000 conf=100.0%
+  ✅ [ 8] 10.10.10.104     → 10.10.10.1        label=Benign       score=0.000 conf=100.0%
+  ✅ [ 9] 10.10.10.1       → 10.10.10.104      label=Benign       score=0.000 conf=100.0%
+  ✅ [10] 10.10.10.1       → 10.10.10.103      label=Benign       score=0.000 conf=100.0%
+
+==========================================================================================
+  Cosine Similarity   : 2.7%  (<80% FAIL)
+  Feature Drift Count : 0  (≤5 PASS)
+  Tiny Flows (<3 pkts): 95%  (>50% FAIL — FLOW AGGREGATOR BUG)
+  Attack Detections   : 0/10
+  Verdict             : ❌ LIVE PIPELINE DIVERGES — SEE ABOVE FOR ROOT CAUSE
+==========================================================================================

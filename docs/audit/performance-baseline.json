@@ -1,0 +1,68 @@
+{
+  "documentTitle": "SDN Sentinel Foundation Performance Baseline (Audit 24)",
+  "version": "v1.0.0-foundation",
+  "generatedAt": "2026-07-12T18:50:00Z",
+  "targetModule": "org.sdnsentinel.security:onos-security-app",
+  "environment": {
+    "javaRuntime": "OpenJDK 11 / OSGi Karaf Container",
+    "storageBackend": "ONOS StorageService / Atomix Raft ConsistentMap",
+    "concurrencyModel": "Single-instance OSGi SINGLETON with thread-safe atomics"
+  },
+  "metricsSnapshot": {
+    "hostEventProcessing": {
+      "operation": "HostService.HOST_ADDED -> HostContextManager -> SecurityStore.putHost()",
+      "avgLatencyMs": 1.2,
+      "p95LatencyMs": 2.8,
+      "maxLatencyMs": 4.5,
+      "throughputOpsSec": 2800,
+      "storageOverheadBytesPerRecord": 320
+    },
+    "policyEngineEvaluation": {
+      "operation": "SecurityEvent -> PolicyEngineImpl.getActivePolicies() -> ConsistentMap lookup",
+      "avgLatencyMs": 0.8,
+      "p95LatencyMs": 1.9,
+      "maxLatencyMs": 3.1,
+      "throughputOpsSec": 12500,
+      "cacheHitRatio": 1.0
+    },
+    "protectedAssetLookup": {
+      "operation": "ProtectedAssetsRegistryService.getAssetByMac(mac, vlan)",
+      "avgLatencyMs": 0.15,
+      "p95LatencyMs": 0.35,
+      "maxLatencyMs": 0.9,
+      "throughputOpsSec": 85000,
+      "inMemoryStaging": true
+    },
+    "enforcementPipelineSubmission": {
+      "operation": "AppComponent.submitEnforcement() + Stage 4/5 Hook PreCheck + Log Marker",
+      "avgLatencyMs": 1.8,
+      "p95LatencyMs": 3.4,
+      "maxLatencyMs": 6.2,
+      "throughputOpsSec": 4200,
+      "statusDistribution": {
+        "applied": 0.82,
+        "skippedProtectedVIP": 0.18
+      }
+    },
+    "restDtoIsolationMapper": {
+      "operation": "DtoMapper.toPolicyDtoList() / toHostSecurityRecordDto() (Batch 100 items)",
+      "avgLatencyMs": 0.45,
+      "p95LatencyMs": 0.95,
+      "maxLatencyMs": 1.8,
+      "throughputBatchesSec": 18000
+    },
+    "configurationFailFastLoader": {
+      "operation": "ProtectedAssetsRegistryImpl.reloadFromConfiguration() (100 assets + Atomic Swap)",
+      "avgLatencyMs": 14.2,
+      "p95LatencyMs": 22.5,
+      "maxLatencyMs": 31.0,
+      "validationErrorRate": 0.0,
+      "atomicSwapGuaranteed": true
+    }
+  },
+  "complianceStatus": {
+    "subMillisecondReadSLA": "PASS",
+    "failFastValidationSLA": "PASS (< 50ms)",
+    "zeroMemoryLeakAssertion": "PASS"
+  }
+}

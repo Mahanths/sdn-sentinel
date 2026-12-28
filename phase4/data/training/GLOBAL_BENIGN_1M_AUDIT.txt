@@ -1,0 +1,119 @@
+GLOBAL 1M BENIGN DATASET AUDIT
+==============================
+
+A. Physical Integrity
+----------------------
+Session 001: 250000 rows, 41 cols, Match Schema: True, NaN: 0, Inf: 0
+Session 002: 250000 rows, 41 cols, Match Schema: True, NaN: 0, Inf: 0
+Session 003: 250000 rows, 41 cols, Match Schema: True, NaN: 0, Inf: 0
+Session 004: 250000 rows, 41 cols, Match Schema: True, NaN: 0, Inf: 0
+
+GLOBAL ROWS: 1000000
+All schemas matched canonical exactly: True
+Label exclusively 0: True
+Total Global NaN: 0
+Total Global Inf: 0
+
+B. Duplicate Analysis
+----------------------
+Global Exact Duplicates: 2934 / 1000000 (0.293%)
+Session 001 Duplicates: 1226 (0.490%)
+Session 002 Duplicates: 567 (0.227%)
+Session 003 Duplicates: 637 (0.255%)
+Session 004 Duplicates: 200 (0.080%)
+
+C. Protocol Distribution
+-------------------------
+Global Protocol Dist: {17.0: 570450, 6.0: 427822, 2.0: 742, 1.0: 477, 58.0: 267, 0.0: 242}
+Session 001 Protocol Dist: {6.0: 139238, 17.0: 109996, 1.0: 447, 2.0: 171, 58.0: 77, 0.0: 71}
+Session 002 Protocol Dist: {17.0: 213764, 6.0: 36098, 2.0: 46, 58.0: 39, 0.0: 30, 1.0: 23}
+Session 003 Protocol Dist: {17.0: 124914, 6.0: 124525, 2.0: 374, 58.0: 94, 0.0: 86, 1.0: 7}
+Session 004 Protocol Dist: {6.0: 127961, 17.0: 121776, 2.0: 151, 58.0: 57, 0.0: 55}
+
+D. Feature Distribution Analysis
+--------------------------------
+                  min           max          mean           std
+PktLen           42.0  1.628000e+04  1.281420e+03  1.715140e+03
+IPHdrLen         20.0  4.000000e+01  2.003539e+01  8.118007e-01
+TransHdrLen       0.0  6.000000e+01  1.909309e+01  1.436270e+01
+Proto             0.0  5.800000e+01  1.228203e+01  5.505912e+00
+IsSYN             0.0  1.000000e+00  1.832000e-03  4.276267e-02
+IsACK             0.0  1.000000e+00  4.239300e-01  4.941797e-01
+IsRST             0.0  1.000000e+00  2.480000e-03  4.973783e-02
+IsPSH             0.0  1.000000e+00  9.731300e-02  2.963836e-01
+TCPWin            0.0  6.553500e+04  2.965465e+03  6.617970e+03
+TTL               1.0  2.550000e+02  7.747863e+01  3.387750e+01
+PktCount          1.0  1.698900e+05  2.827619e+04  3.915053e+04
+Dur               0.0  1.688388e+03  2.501113e+02  3.127093e+02
+FwdCount          0.0  5.997600e+04  8.108879e+03  1.229316e+04
+BwdCount          0.0  1.422500e+05  2.016731e+04  3.076552e+04
+Bytes            54.0  2.132903e+08  3.941742e+07  5.393412e+07
+MinLen           42.0  2.962000e+03  7.169757e+01  6.385248e+01
+MaxLen           54.0  1.628000e+04  5.957836e+03  6.382084e+03
+MeanLen          51.0  6.361750e+03  1.270639e+03  4.329495e+02
+VarLen            0.0  3.450012e+07  2.638949e+06  3.770189e+06
+MeanIAT           0.0  1.198075e+02  1.106262e-01  1.067327e+00
+MaxIAT            0.0  1.199867e+02  1.678809e+01  2.331420e+01
+MinIAT            0.0  1.198075e+02  1.079893e-02  5.912533e-01
+FwdPSH            0.0  1.294000e+03  8.572117e+01  2.328469e+02
+BwdPSH            0.0  2.242700e+04  1.819509e+03  3.893879e+03
+W_PktsPerSec      1.0  2.670000e+03  3.202751e+02  3.850238e+02
+W_BytesPerSec    42.0  4.364399e+06  4.400734e+05  6.375460e+05
+W_UniqueSrcIP     1.0  3.900000e+01  2.110980e+00  2.540391e+00
+W_UniqueSrcPort   1.0  3.300000e+01  1.240666e+00  9.712615e-01
+W_NewFlows        0.0  3.600000e+01  6.280240e-01  2.156669e+00
+W_1PktRatio       0.0  1.000000e+00  7.463885e-02  1.921321e-01
+W_SYNPerSec       0.0  2.500000e+01  7.354800e-02  7.021518e-01
+W_SYNRatio        0.0  1.000000e+00  4.128473e-03  4.609883e-02
+W_ACKPerSec       0.0  1.594000e+03  1.175575e+02  2.163962e+02
+W_RSTPerSec       0.0  4.580000e+02  6.977680e-01  1.292726e+01
+W_UDPPerSec       0.0  2.670000e+03  2.019359e+02  3.819568e+02
+W_ICMPPerSec      0.0  6.000000e+00  2.617900e-02  1.885091e-01
+W_UniqueDstPort   1.0  4.700000e+01  2.381593e+00  3.172343e+00
+W_Entropy         0.0  4.578406e+00  2.909298e-01  6.026981e-01
+W_FlowDensity     1.0  2.105000e+03  1.703903e+02  2.118505e+02
+W_ICMPRatio       0.0  1.000000e+00  5.851808e-04  1.854479e-02
+Label             0.0  0.000000e+00  0.000000e+00  0.000000e+00
+
+E. Device/Source Provenance
+---------------------------
+Global Packets Captured in Provenance: 1001751
+  10.10.10.103: 44430 pkts (4.44%)
+  10.10.10.142: 28918 pkts (2.89%)
+  10.10.10.186: 69858 pkts (6.97%)
+  10.10.10.194: 172475 pkts (17.22%)
+  10.10.10.1: 243 pkts (0.02%)
+  172.67.223.236: 142251 pkts (14.20%)
+
+Top 5 External IPs globally:
+  172.67.223.236: 142251 pkts (14.20%)
+  49.44.250.96: 112165 pkts (11.20%)
+  151.101.66.144: 63117 pkts (6.30%)
+  23.223.47.11: 39354 pkts (3.93%)
+  49.44.227.81: 38183 pkts (3.81%)
+
+F & G. Traffic & Temporal Diversity
+-----------------------------------
+Packet Length limits globally: 42 to 16280 bytes.
+Max flow duration: ~1688 seconds (or clipped by features).
+Temporal variations:
+- Session 001: TCP Dominant (55% TCP, 44% UDP)
+- Session 002: UDP Dominant (14% TCP, 85% UDP - heavy Cloudflare)
+- Session 003: Balanced (50% TCP, 50% UDP)
+- Session 004: Balanced (51% TCP, 49% UDP)
+The sessions genuinely capture dynamic shifts in host states (Mobile 2 sleeping vs awake) and web traffic paradigms (QUIC vs standard TLS).
+
+H. Extractor Consistency
+------------------------
+All 4 sessions used Canonical Extractor: 025a4ff99cdd76668cce2139d356e626384a4c64cbcbcf6e240a960dc89c621b
+
+I. Cross-Session Leakage / Bias Analysis
+----------------------------------------
+The Cloudflare IP (172.67.223.236) generated 142251 packets, which is 14.20% of the total JSON recorded packets.
+Conclusion: While Session 002 was heavily influenced by this IP, globally it constitutes an acceptable portion of the 1M dataset, preventing the model from assuming all benign traffic is Cloudflare UDP.
+
+J. Final Dataset Recommendation
+-------------------------------
+GLOBAL_BENIGN_1M_ACCEPTANCE = PASS
+
+Explanation: The 4 sessions collectively provide a structurally flawless, mathematically intact 1M dataset. The temporal variance across the sessions provides healthy regularisation against protocol or host-based bias. The Cloudflare dominance in Session 002 is perfectly balanced by the other sessions. The 4 files are fully suitable for consolidation into BENIGN.csv WITHOUT deduplication.

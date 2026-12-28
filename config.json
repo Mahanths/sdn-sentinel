@@ -1,0 +1,39 @@
+{
+    "anomaly_threshold": 0.75,
+    "autonomous_blocking": true,
+    "startup_grace_period": 30,
+    "enable_onos": true,
+    "sniffer_interface": "mirror0",
+    "physical_ingress_interface": "enx00e04c3a1890",
+    "monitored_subnets": [
+        "10.10.10.0/24",
+        "10.0.0.0/24"
+    ],
+    "enable_internet_sharing": true,
+    "health_refresh_interval": 2.0,
+    "onos_conn_cache_ttl": 5.0,
+    "flow_verify_retries": 10,
+    "flow_verify_retry_delay": 0.2,
+    "deployment_mode": "development",
+    "active_environment": "PRODUCTION",
+    "environments": {
+        "PRODUCTION": {
+            "monitored_subnets": ["10.10.10.0/24", "10.0.0.0/24"],
+            "hidden_subnets": ["192.168.0.0/16", "172.16.0.0/12", "169.254.0.0/16"],
+            "enforcement_enabled": true,
+            "admission_policy": "strict"
+        },
+        "LABORATORY": {
+            "monitored_subnets": ["10.0.0.0/24", "10.10.10.0/24"],
+            "hidden_subnets": [],
+            "enforcement_enabled": true,
+            "admission_policy": "auto"
+        },
+        "SIMULATION": {
+            "monitored_subnets": ["10.0.0.0/8"],
+            "hidden_subnets": [],
+            "enforcement_enabled": false,
+            "admission_policy": "tag_only"
+        }
+    }
+}

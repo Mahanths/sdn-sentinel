@@ -1,0 +1,44 @@
+{
+  "dataset_id": "DS-0014",
+  "dataset_name": "Tuesday-WorkingHours.pcap_ISCX",
+  "provenance": {
+    "source_name": "/home/mahanth-s/CICIDS2018_ML",
+    "source_directory": "/home/mahanth-s/CICIDS2018_ML",
+    "discovery_timestamp": "2026-07-23T19:10:20.563233",
+    "original_filename": "Tuesday-WorkingHours.pcap_ISCX.csv",
+    "copied_filename": "Tuesday-WorkingHours.pcap_ISCX.csv",
+    "sha256": "52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851",
+    "size_bytes": 135078995,
+    "audit_version": "1.1"
+  },
+  "rows": 445909,
+  "columns": 79,
+  "representation": "Flow-level, CICFlowMeter-derived",
+  "label_metadata": {
+    "total_unique": 3,
+    "type": "Multiclass",
+    "suspected_benign": [
+      "BENIGN"
+    ],
+    "suspected_attack": [
+      "FTP-Patator",
+      "SSH-Patator"
+    ],
+    "suspected_unknown": [],
+    "label_column": " Label"
+  },
+  "encoding": "utf-8",
+  "delimiter": ",",
+  "qualified": "Pending",
+  "parsing_statistics": {
+    "parsing_time_sec": 4.02,
+    "hashing_time_sec": 0.17,
+    "rows_per_sec": 110828
+  },
+  "quality_score_informational": {
+    "Integrity": "20/20",
+    "Completeness": "16/20",
+    "Documentation": "10/10",
+    "Parse Success": "20/20"
+  }
+}

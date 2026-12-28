@@ -1,0 +1,17 @@
+{
+  "dataset": "DS-0022",
+  "required_actions": [
+    {
+      "feature": "Flow IAT Min",
+      "operation": "clean",
+      "rule": "drop_negative",
+      "reason": "Negative values detected in strictly positive feature"
+    },
+    {
+      "feature": "Fwd IAT Std",
+      "operation": "multiply",
+      "value": 1000000,
+      "reason": "Statistical inference: scale suggests seconds"
+    }
+  ]
+}

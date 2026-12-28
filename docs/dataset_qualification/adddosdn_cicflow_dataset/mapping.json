@@ -1,0 +1,242 @@
+[
+  {
+    "Feature": "Flow Duration",
+    "Dataset Column": "flow_duration",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Total Fwd Packets",
+    "Dataset Column": "tot_fwd_pkts",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Total Backward Packets",
+    "Dataset Column": "tot_bwd_pkts",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Total Length of Fwd Packets",
+    "Dataset Column": "totlen_fwd_pkts",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Total Length of Bwd Packets",
+    "Dataset Column": "totlen_bwd_pkts",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Fwd Packet Length Max",
+    "Dataset Column": "fwd_pkt_len_max",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Fwd Packet Length Min",
+    "Dataset Column": "fwd_pkt_len_min",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Fwd Packet Length Mean",
+    "Dataset Column": "fwd_pkt_len_mean",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Fwd Packet Length Std",
+    "Dataset Column": "fwd_pkt_len_std",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Bwd Packet Length Max",
+    "Dataset Column": "bwd_pkt_len_max",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Bwd Packet Length Min",
+    "Dataset Column": "bwd_pkt_len_min",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Bwd Packet Length Mean",
+    "Dataset Column": "bwd_pkt_len_mean",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Bwd Packet Length Std",
+    "Dataset Column": "bwd_pkt_len_std",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Flow Bytes/s",
+    "Dataset Column": "flow_byts_s",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Flow Packets/s",
+    "Dataset Column": "flow_pkts_s",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Flow IAT Mean",
+    "Dataset Column": "flow_iat_mean",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Flow IAT Std",
+    "Dataset Column": "flow_iat_std",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Flow IAT Max",
+    "Dataset Column": "flow_iat_max",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Flow IAT Min",
+    "Dataset Column": "flow_iat_min",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Fwd IAT Total",
+    "Dataset Column": "fwd_iat_tot",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Fwd IAT Mean",
+    "Dataset Column": "fwd_iat_mean",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Fwd IAT Std",
+    "Dataset Column": "fwd_iat_std",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Fwd IAT Max",
+    "Dataset Column": "fwd_iat_max",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Fwd IAT Min",
+    "Dataset Column": "fwd_iat_min",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Bwd IAT Total",
+    "Dataset Column": "bwd_iat_tot",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Bwd IAT Mean",
+    "Dataset Column": "bwd_iat_mean",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Bwd IAT Std",
+    "Dataset Column": "bwd_iat_std",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Bwd IAT Max",
+    "Dataset Column": "bwd_iat_max",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Bwd IAT Min",
+    "Dataset Column": "bwd_iat_min",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Fwd PSH Flags",
+    "Dataset Column": "fwd_psh_flags",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Bwd PSH Flags",
+    "Dataset Column": "bwd_psh_flags",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Fwd URG Flags",
+    "Dataset Column": "fwd_urg_flags",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Bwd URG Flags",
+    "Dataset Column": "bwd_urg_flags",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Fwd Header Length",
+    "Dataset Column": "fwd_header_len",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Bwd Header Length",
+    "Dataset Column": "bwd_header_len",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Fwd Packets/s",
+    "Dataset Column": "fwd_pkts_s",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Bwd Packets/s",
+    "Dataset Column": "bwd_pkts_s",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Min Packet Length",
+    "Dataset Column": "pkt_len_min",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Max Packet Length",
+    "Dataset Column": "pkt_len_max",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  },
+  {
+    "Feature": "Packet Length Mean",
+    "Dataset Column": "pkt_len_mean",
+    "Mapping Type": "Synonym",
+    "Confidence": "95%"
+  }
+]

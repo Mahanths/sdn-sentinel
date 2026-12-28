@@ -1,0 +1,16 @@
+{
+  "experiment": "EXP-4A-003",
+  "run": 1,
+  "max_queue_depth": 13,
+  "avg_queue_depth": 0.05592105263157895,
+  "final_queue_depth": 0,
+  "time_to_drain_sec": 60.043702840805054,
+  "tasks_submitted": 63,
+  "tasks_completed": 63,
+  "tasks_rejected": 0,
+  "outstanding_tasks": 0,
+  "queue_recovered": true,
+  "conservation_met": true,
+  "pass": true,
+  "timestamp": "2026-08-02T10:09:15.374168+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "experiment": "EXP-4A-004",
+  "run": 1,
+  "pre_metrics": {
+    "total": 15,
+    "peak": 16,
+    "daemon": 12,
+    "executor": 2,
+    "names": "main,Reference Handler,Finalizer,Signal Dispatcher,Notification Thread,Common-Cleaner,telemetry-metrics,HttpClient-1-SelectorManager,pool-1-thread-1,pool-1-thread-2,HttpClient-1-Worker-0,HttpClient-1-Worker-1,HttpClient-1-Worker-2,HttpClient-1-Worker-3,Keep-Alive-Timer,"
+  },
+  "post_metrics": {
+    "total": 15,
+    "peak": 16,
+    "daemon": 12,
+    "executor": 2,
+    "names": "main,Reference Handler,Finalizer,Signal Dispatcher,Notification Thread,Common-Cleaner,telemetry-metrics,HttpClient-1-SelectorManager,pool-1-thread-1,pool-1-thread-2,HttpClient-1-Worker-0,HttpClient-1-Worker-1,HttpClient-1-Worker-2,HttpClient-1-Worker-3,Keep-Alive-Timer,"
+  },
+  "total_thread_diff": 0,
+  "executor_thread_diff": 0,
+  "no_executor_leak": true,
+  "no_jvm_leak": true,
+  "pass": true,
+  "timestamp": "2026-08-02T10:22:49.471142+00:00"
+}

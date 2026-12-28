@@ -1,0 +1,242 @@
+[
+  {
+    "Feature": "Flow Duration",
+    "Dataset Column": "Flow Duration",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Total Fwd Packets",
+    "Dataset Column": "Total Fwd Packets",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Total Backward Packets",
+    "Dataset Column": "Total Backward Packets",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Total Length of Fwd Packets",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Total Length of Bwd Packets",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Fwd Packet Length Max",
+    "Dataset Column": "Fwd Packet Length Max",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Fwd Packet Length Min",
+    "Dataset Column": "Fwd Packet Length Min",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Fwd Packet Length Mean",
+    "Dataset Column": "Fwd Packet Length Mean",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Fwd Packet Length Std",
+    "Dataset Column": "Fwd Packet Length Std",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Bwd Packet Length Max",
+    "Dataset Column": "Bwd Packet Length Max",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Bwd Packet Length Min",
+    "Dataset Column": "Bwd Packet Length Min",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Bwd Packet Length Mean",
+    "Dataset Column": "Bwd Packet Length Mean",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Bwd Packet Length Std",
+    "Dataset Column": "Bwd Packet Length Std",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Flow Bytes/s",
+    "Dataset Column": "Flow Bytes/s",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Flow Packets/s",
+    "Dataset Column": "Flow Packets/s",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Flow IAT Mean",
+    "Dataset Column": "Flow IAT Mean",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Flow IAT Std",
+    "Dataset Column": "Flow IAT Std",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Flow IAT Max",
+    "Dataset Column": "Flow IAT Max",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Flow IAT Min",
+    "Dataset Column": "Flow IAT Min",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Fwd IAT Total",
+    "Dataset Column": "Fwd IAT Total",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Fwd IAT Mean",
+    "Dataset Column": "Fwd IAT Mean",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Fwd IAT Std",
+    "Dataset Column": "Fwd IAT Std",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Fwd IAT Max",
+    "Dataset Column": "Fwd IAT Max",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Fwd IAT Min",
+    "Dataset Column": "Fwd IAT Min",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Bwd IAT Total",
+    "Dataset Column": "Bwd IAT Total",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Bwd IAT Mean",
+    "Dataset Column": "Bwd IAT Mean",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Bwd IAT Std",
+    "Dataset Column": "Bwd IAT Std",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Bwd IAT Max",
+    "Dataset Column": "Bwd IAT Max",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Bwd IAT Min",
+    "Dataset Column": "Bwd IAT Min",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Fwd PSH Flags",
+    "Dataset Column": "Fwd PSH Flags",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Bwd PSH Flags",
+    "Dataset Column": "Bwd PSH Flags",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Fwd URG Flags",
+    "Dataset Column": "Fwd URG Flags",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Bwd URG Flags",
+    "Dataset Column": "Bwd URG Flags",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Fwd Header Length",
+    "Dataset Column": "Fwd Header Length",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Bwd Header Length",
+    "Dataset Column": "Bwd Header Length",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Fwd Packets/s",
+    "Dataset Column": "Fwd Packets/s",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Bwd Packets/s",
+    "Dataset Column": "Bwd Packets/s",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  },
+  {
+    "Feature": "Min Packet Length",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Max Packet Length",
+    "Dataset Column": "Missing",
+    "Mapping Type": "Missing",
+    "Confidence": "0%"
+  },
+  {
+    "Feature": "Packet Length Mean",
+    "Dataset Column": "Packet Length Mean",
+    "Mapping Type": "Exact",
+    "Confidence": "100%"
+  }
+]

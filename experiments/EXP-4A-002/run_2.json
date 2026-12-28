@@ -1,0 +1,22 @@
+{
+  "experiment": "EXP-4A-002",
+  "run": 2,
+  "sampled_flows_count": 1,
+  "all_lifecycles_valid": true,
+  "details": {
+    "10.10.10.103-3.236.67.29:443-6": {
+      "valid": true,
+      "reason": "Valid Lifecycle",
+      "states": [
+        "Created",
+        "Qualified",
+        "FeatureGenerated",
+        "PredictionSent",
+        "PredictionReturned",
+        "Published",
+        "Completed"
+      ]
+    }
+  },
+  "timestamp": "2026-08-02T09:54:06.243508+00:00"
+}

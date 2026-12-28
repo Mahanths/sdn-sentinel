@@ -1,0 +1,13 @@
+{
+  "mininet_topology": "Custom OVS Topology (s1 + h1-h5)",
+  "traffic_generators": [
+    "hping3",
+    "iperf3",
+    "tcpreplay"
+  ],
+  "dataset_baseline": [
+    "CICIDS2017",
+    "CICIDS2018"
+  ],
+  "random_seed": 42
+}

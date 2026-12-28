@@ -1,0 +1,25 @@
+{
+  "priority": 50000,
+  "timeout": 0,
+  "isPermanent": true,
+  "deviceId": "of:0000000000000001",
+  "treatment": {
+    "instructions": [
+      {
+        "type": "NOACTION"
+      }
+    ]
+  },
+  "selector": {
+    "criteria": [
+      {
+        "type": "ETH_SRC",
+        "mac": "EA:56:04:C1:31:3B"
+      },
+      {
+        "type": "ETH_TYPE",
+        "ethType": "0x0800"
+      }
+    ]
+  }
+}

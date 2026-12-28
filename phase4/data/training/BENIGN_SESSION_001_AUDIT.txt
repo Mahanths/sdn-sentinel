@@ -1,0 +1,618 @@
+SESSION 001 POST-COLLECTION AUDIT
+=================================
+
+1. Exact row count (excluding header): 250000
+2. Exact column count: 41
+3. Exact column order match: True
+4. Label distribution: {0.0: 250000}
+5. Total NaN count: 0
+6. Total Inf count: 0
+7. Duplicate row count: 1226
+8. Unique row count: 248774
+
+9. Basic Statistics for features:
+                         mean   min           max           std
+PktLen           1.335838e+03  42.0  1.602900e+04  2.257780e+03
+IPHdrLen         2.006498e+01  20.0  4.000000e+01  1.118717e+00
+TransHdrLen      2.370891e+01   0.0  6.000000e+01  1.510879e+01
+Proto            1.084246e+01   0.0  5.800000e+01  5.539627e+00
+IsSYN            2.752000e-03   0.0  1.000000e+00  5.238738e-02
+IsACK            5.532240e-01   0.0  1.000000e+00  4.971601e-01
+IsRST            1.616000e-03   0.0  1.000000e+00  4.016709e-02
+IsPSH            1.010680e-01   0.0  1.000000e+00  3.014193e-01
+TCPWin           4.767264e+03   0.0  6.553500e+04  8.107502e+03
+TTL              7.301342e+01   1.0  2.550000e+02  2.936001e+01
+PktCount         2.674600e+04   1.0  1.130000e+05  3.494501e+04
+Dur              2.311368e+02   0.0  1.018292e+03  2.689542e+02
+FwdCount         1.400350e+04   0.0  5.997600e+04  1.910740e+04
+BwdCount         1.274250e+04   0.0  5.302400e+04  1.598624e+04
+Bytes            4.880668e+07  54.0  2.132903e+08  6.572466e+07
+MinLen           7.565280e+01  42.0  2.962000e+03  9.579116e+01
+MaxLen           8.142938e+03  54.0  1.602900e+04  7.290385e+03
+MeanLen          1.307469e+03  51.0  6.361750e+03  5.509370e+02
+VarLen           4.568801e+06   0.0  3.145527e+07  4.686555e+06
+MeanIAT          1.404119e-01   0.0  1.194629e+02  1.138866e+00
+MaxIAT           1.860462e+01   0.0  1.199867e+02  3.063462e+01
+MinIAT           1.207198e-02   0.0  1.194629e+02  5.638850e-01
+FwdPSH           2.756794e+02   0.0  1.294000e+03  3.896211e+02
+BwdPSH           3.081752e+03   0.0  1.365200e+04  4.294962e+03
+W_PktsPerSec     2.322168e+02   1.0  2.494000e+03  3.498847e+02
+W_BytesPerSec    2.981864e+05  42.0  3.137118e+06  5.000482e+05
+W_UniqueSrcIP    2.295000e+00   1.0  3.700000e+01  2.957394e+00
+W_UniqueSrcPort  1.212752e+00   1.0  1.000000e+01  5.285014e-01
+W_NewFlows       8.725800e-01   0.0  3.200000e+01  2.439354e+00
+W_1PktRatio      1.011215e-01   0.0  1.000000e+00  2.223497e-01
+W_SYNPerSec      5.373200e-02   0.0  1.000000e+01  3.968948e-01
+W_SYNRatio       6.333156e-03   0.0  1.000000e+00  5.701161e-02
+W_ACKPerSec      8.981665e+01   0.0  1.191000e+03  1.447410e+02
+W_RSTPerSec      4.334800e-02   0.0  1.000000e+01  3.799757e-01
+W_UDPPerSec      1.422141e+02   0.0  2.494000e+03  3.545873e+02
+W_ICMPPerSec     9.864000e-02   0.0  6.000000e+00  3.434976e-01
+W_UniqueDstPort  2.541268e+00   1.0  4.100000e+01  3.550265e+00
+W_Entropy        3.555491e-01   0.0  4.578406e+00  7.342778e-01
+W_FlowDensity    1.255917e+02   1.0  1.264000e+03  1.552141e+02
+W_ICMPRatio      2.244492e-03   0.0  1.000000e+00  3.627815e-02
+Label            0.000000e+00   0.0  0.000000e+00  0.000000e+00
+
+10. Protocol Distribution: {6.0: 139238, 17.0: 109996, 1.0: 447, 2.0: 171, 58.0: 77, 0.0: 71}
+11. TCP=139238, UDP=109996, ICMP=524
+
+12. Traffic Diversity Analysis:
+    PktLen range: 42.0 to 16029.0
+    TCPWin unique values: 2560
+    TTL unique values: 59
+
+13/14. Device Provenance (From JSON report):
+    10.10.10.181 (MAC: 54:b8:02:ac:c4:f7): 5428 pkts, 2629029 bytes
+    142.250.206.14 (MAC: 6e:8c:20:2a:6f:11): 203 pkts, 69181 bytes
+    10.10.10.103 (MAC: ea:56:04:c1:31:3b): 13767 pkts, 5394423 bytes
+    142.251.156.119 (MAC: 6e:8c:20:2a:6f:11): 229 pkts, 213247 bytes
+    10.10.10.186 (MAC: 24:fb:e3:3d:be:1e): 2754 pkts, 828298 bytes
+    172.211.123.249 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 912 bytes
+    57.144.52.141 (MAC: 6e:8c:20:2a:6f:11): 280 pkts, 135364 bytes
+    10.10.10.142 (MAC: 96:7b:4c:33:2b:06): 17512 pkts, 9061322 bytes
+    104.17.25.14 (MAC: 6e:8c:20:2a:6f:11): 161 pkts, 68791 bytes
+    142.250.205.110 (MAC: 6e:8c:20:2a:6f:11): 105 pkts, 40171 bytes
+    172.217.117.4 (MAC: 6e:8c:20:2a:6f:11): 733 pkts, 280096 bytes
+    10.10.10.194 (MAC: bc:c7:da:20:25:48): 61617 pkts, 5051735 bytes
+    151.101.66.144 (MAC: 6e:8c:20:2a:6f:11): 53030 pkts, 208451702 bytes
+    10.10.10.254 (MAC: 50:d4:f7:72:be:cd): 170 pkts, 10968 bytes
+    34.49.230.111 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 132 bytes
+    fe80::8834:39f5:e2ff:7eaa (MAC: bc:c7:da:20:25:48): 501 pkts, 121575 bytes
+    49.44.190.247 (MAC: 6e:8c:20:2a:6f:11): 24 pkts, 5242 bytes
+    142.251.223.3 (MAC: 6e:8c:20:2a:6f:11): 102 pkts, 92508 bytes
+    52.107.253.90 (MAC: 6e:8c:20:2a:6f:11): 55 pkts, 3866 bytes
+    :: (MAC: 00:e0:4c:3a:18:90): 58 pkts, 6316 bytes
+    0.0.0.0 (MAC: 00:e0:4c:3a:18:90): 75 pkts, 25728 bytes
+    57.144.53.33 (MAC: 6e:8c:20:2a:6f:11): 589 pkts, 89520 bytes
+    fe80::9bac:5837:9bf0:e0f (MAC: 00:e0:4c:3a:18:90): 94 pkts, 10378 bytes
+    fe80::947b:4cff:fe33:2b06 (MAC: 96:7b:4c:33:2b:06): 54 pkts, 7592 bytes
+    57.144.52.196 (MAC: 6e:8c:20:2a:6f:11): 730 pkts, 108468 bytes
+    8.8.8.8 (MAC: 6e:8c:20:2a:6f:11): 2292 pkts, 757908 bytes
+    57.144.52.192 (MAC: 6e:8c:20:2a:6f:11): 1771 pkts, 1287379 bytes
+    57.144.52.144 (MAC: 6e:8c:20:2a:6f:11): 68 pkts, 16608 bytes
+    57.144.56.192 (MAC: 6e:8c:20:2a:6f:11): 77 pkts, 31257 bytes
+    49.44.250.96 (MAC: 6e:8c:20:2a:6f:11): 19503 pkts, 24269471 bytes
+    44.198.49.166 (MAC: 6e:8c:20:2a:6f:11): 6 pkts, 420 bytes
+    157.240.11.52 (MAC: 6e:8c:20:2a:6f:11): 23 pkts, 18498 bytes
+    49.44.250.160 (MAC: 6e:8c:20:2a:6f:11): 2933 pkts, 3564277 bytes
+    49.44.88.32 (MAC: 6e:8c:20:2a:6f:11): 2406 pkts, 2950292 bytes
+    49.44.142.46 (MAC: 6e:8c:20:2a:6f:11): 7762 pkts, 9548244 bytes
+    148.113.16.36 (MAC: 6e:8c:20:2a:6f:11): 96 pkts, 6144 bytes
+    52.107.236.134 (MAC: 6e:8c:20:2a:6f:11): 66 pkts, 4684 bytes
+    49.44.172.97 (MAC: 6e:8c:20:2a:6f:11): 3868 pkts, 4795578 bytes
+    54.192.35.123 (MAC: 6e:8c:20:2a:6f:11): 80 pkts, 13449 bytes
+    34.195.165.140 (MAC: 6e:8c:20:2a:6f:11): 21 pkts, 6935 bytes
+    142.251.152.119 (MAC: 6e:8c:20:2a:6f:11): 224 pkts, 228108 bytes
+    65.1.81.233 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 271 bytes
+    13.205.35.26 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 945 bytes
+    142.251.223.174 (MAC: 6e:8c:20:2a:6f:11): 205 pkts, 72240 bytes
+    172.217.116.4 (MAC: 6e:8c:20:2a:6f:11): 257 pkts, 112740 bytes
+    57.144.52.3 (MAC: 6e:8c:20:2a:6f:11): 224 pkts, 38460 bytes
+    142.251.157.4 (MAC: 6e:8c:20:2a:6f:11): 31 pkts, 12518 bytes
+    10.10.10.101 (MAC: 72:80:0f:be:26:e8): 520 pkts, 88319 bytes
+    57.144.169.33 (MAC: 6e:8c:20:2a:6f:11): 152 pkts, 80375 bytes
+    23.211.60.76 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 1431 bytes
+    99.86.182.4 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 9193 bytes
+    57.144.53.32 (MAC: 6e:8c:20:2a:6f:11): 328 pkts, 258323 bytes
+    34.117.245.175 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 132 bytes
+    23.202.229.46 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 1431 bytes
+    4.145.79.82 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 797 bytes
+    10.10.10.1 (MAC: 6e:8c:20:2a:6f:11): 213 pkts, 18470 bytes
+    104.17.207.5 (MAC: 6e:8c:20:2a:6f:11): 28 pkts, 11403 bytes
+    151.101.1.155 (MAC: 6e:8c:20:2a:6f:11): 21 pkts, 4572 bytes
+    142.250.205.10 (MAC: 6e:8c:20:2a:6f:11): 56 pkts, 30863 bytes
+    172.217.24.163 (MAC: 6e:8c:20:2a:6f:11): 101 pkts, 46527 bytes
+    142.251.43.195 (MAC: 6e:8c:20:2a:6f:11): 99 pkts, 60646 bytes
+    192.179.26.188 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 156 bytes
+    74.125.68.188 (MAC: 6e:8c:20:2a:6f:11): 10 pkts, 1921 bytes
+    216.239.35.4 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 180 bytes
+    129.227.29.102 (MAC: 6e:8c:20:2a:6f:11): 35 pkts, 10014 bytes
+    129.227.29.60 (MAC: 6e:8c:20:2a:6f:11): 72 pkts, 26093 bytes
+    3.7.186.172 (MAC: 6e:8c:20:2a:6f:11): 40 pkts, 8069 bytes
+    162.159.61.3 (MAC: 6e:8c:20:2a:6f:11): 62 pkts, 30608 bytes
+    172.217.115.4 (MAC: 6e:8c:20:2a:6f:11): 1514 pkts, 795738 bytes
+    172.217.24.206 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 66 bytes
+    142.251.222.202 (MAC: 6e:8c:20:2a:6f:11): 26 pkts, 13101 bytes
+    20.209.56.33 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 66 bytes
+    20.219.57.229 (MAC: 6e:8c:20:2a:6f:11): 69 pkts, 148842 bytes
+    20.157.92.188 (MAC: 6e:8c:20:2a:6f:11): 38 pkts, 32464 bytes
+    44.240.6.158 (MAC: 6e:8c:20:2a:6f:11): 26 pkts, 5285 bytes
+    104.18.41.41 (MAC: 6e:8c:20:2a:6f:11): 61 pkts, 42194 bytes
+    52.110.15.177 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 54 bytes
+    35.241.3.184 (MAC: 6e:8c:20:2a:6f:11): 23 pkts, 25376 bytes
+    34.120.28.121 (MAC: 6e:8c:20:2a:6f:11): 26 pkts, 26880 bytes
+    34.160.81.0 (MAC: 6e:8c:20:2a:6f:11): 10 pkts, 5306 bytes
+    172.217.113.4 (MAC: 6e:8c:20:2a:6f:11): 608 pkts, 453874 bytes
+    172.217.24.195 (MAC: 6e:8c:20:2a:6f:11): 13 pkts, 6879 bytes
+    142.250.77.99 (MAC: 6e:8c:20:2a:6f:11): 54 pkts, 22537 bytes
+    8.8.4.4 (MAC: 6e:8c:20:2a:6f:11): 459 pkts, 154853 bytes
+    142.251.156.4 (MAC: 6e:8c:20:2a:6f:11): 149 pkts, 57770 bytes
+    172.64.152.129 (MAC: 6e:8c:20:2a:6f:11): 44 pkts, 28134 bytes
+    142.251.223.226 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 120 bytes
+    142.251.150.119 (MAC: 6e:8c:20:2a:6f:11): 75 pkts, 40020 bytes
+    172.217.114.4 (MAC: 6e:8c:20:2a:6f:11): 794 pkts, 727482 bytes
+    172.217.118.4 (MAC: 6e:8c:20:2a:6f:11): 727 pkts, 193925 bytes
+    192.178.211.84 (MAC: 6e:8c:20:2a:6f:11): 49 pkts, 28026 bytes
+    20.57.103.21 (MAC: 6e:8c:20:2a:6f:11): 15 pkts, 11589 bytes
+    23.211.60.68 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 477 bytes
+    49.44.136.89 (MAC: 6e:8c:20:2a:6f:11): 44 pkts, 59402 bytes
+    142.250.183.142 (MAC: 6e:8c:20:2a:6f:11): 295 pkts, 104386 bytes
+    18.161.216.42 (MAC: 6e:8c:20:2a:6f:11): 9 pkts, 2548 bytes
+    54.214.153.210 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 4661 bytes
+    129.227.29.227 (MAC: 6e:8c:20:2a:6f:11): 13 pkts, 8426 bytes
+    129.227.29.124 (MAC: 6e:8c:20:2a:6f:11): 15 pkts, 6514 bytes
+    35.154.128.249 (MAC: 6e:8c:20:2a:6f:11): 15 pkts, 6524 bytes
+    172.65.55.248 (MAC: 6e:8c:20:2a:6f:11): 22 pkts, 5985 bytes
+    49.44.232.99 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 7555 bytes
+    150.171.22.17 (MAC: 6e:8c:20:2a:6f:11): 21 pkts, 30905 bytes
+    57.144.123.32 (MAC: 6e:8c:20:2a:6f:11): 22 pkts, 9570 bytes
+    52.123.226.69 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 11181 bytes
+    52.123.226.33 (MAC: 6e:8c:20:2a:6f:11): 62 pkts, 211251 bytes
+    49.44.185.77 (MAC: 6e:8c:20:2a:6f:11): 61 pkts, 54057 bytes
+    49.44.84.81 (MAC: 6e:8c:20:2a:6f:11): 1661 pkts, 2119241 bytes
+    49.44.142.51 (MAC: 6e:8c:20:2a:6f:11): 18 pkts, 14456 bytes
+    49.44.80.241 (MAC: 6e:8c:20:2a:6f:11): 1497 pkts, 1903487 bytes
+    49.44.80.239 (MAC: 6e:8c:20:2a:6f:11): 18 pkts, 14698 bytes
+    49.44.84.80 (MAC: 6e:8c:20:2a:6f:11): 250 pkts, 234240 bytes
+    49.44.84.77 (MAC: 6e:8c:20:2a:6f:11): 505 pkts, 643729 bytes
+    216.239.35.12 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 270 bytes
+    49.44.80.237 (MAC: 6e:8c:20:2a:6f:11): 33 pkts, 23815 bytes
+    49.44.142.50 (MAC: 6e:8c:20:2a:6f:11): 37 pkts, 26535 bytes
+    51.104.15.252 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 10361 bytes
+    164.100.133.126 (MAC: 6e:8c:20:2a:6f:11): 1258 pkts, 3263730 bytes
+    4.150.223.115 (MAC: 6e:8c:20:2a:6f:11): 25 pkts, 20891 bytes
+    142.250.183.131 (MAC: 6e:8c:20:2a:6f:11): 48 pkts, 32810 bytes
+    142.250.77.130 (MAC: 6e:8c:20:2a:6f:11): 95 pkts, 35119 bytes
+    142.251.223.232 (MAC: 6e:8c:20:2a:6f:11): 46 pkts, 23222 bytes
+    142.250.67.42 (MAC: 6e:8c:20:2a:6f:11): 92 pkts, 59696 bytes
+    142.251.151.119 (MAC: 6e:8c:20:2a:6f:11): 1351 pkts, 1123042 bytes
+    129.227.192.4 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 168 bytes
+    216.239.35.0 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 180 bytes
+    129.227.29.24 (MAC: 6e:8c:20:2a:6f:11): 23 pkts, 16716 bytes
+    142.251.222.195 (MAC: 6e:8c:20:2a:6f:11): 30 pkts, 5659 bytes
+    23.211.142.20 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 477 bytes
+    129.227.29.67 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 1422 bytes
+    142.250.205.3 (MAC: 6e:8c:20:2a:6f:11): 15 pkts, 9189 bytes
+    142.251.43.35 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 205 bytes
+    142.251.220.106 (MAC: 6e:8c:20:2a:6f:11): 46 pkts, 28563 bytes
+    151.101.193.155 (MAC: 6e:8c:20:2a:6f:11): 26 pkts, 9846 bytes
+    172.217.119.4 (MAC: 6e:8c:20:2a:6f:11): 317 pkts, 240642 bytes
+    99.84.152.51 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 13155 bytes
+    129.227.192.7 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 168 bytes
+    172.235.18.237 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 180 bytes
+    142.251.223.14 (MAC: 6e:8c:20:2a:6f:11): 35 pkts, 16878 bytes
+    142.251.221.99 (MAC: 6e:8c:20:2a:6f:11): 390 pkts, 438405 bytes
+    23.57.75.138 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 477 bytes
+    57.144.169.32 (MAC: 6e:8c:20:2a:6f:11): 969 pkts, 1407119 bytes
+    142.251.43.142 (MAC: 6e:8c:20:2a:6f:11): 89 pkts, 45535 bytes
+    20.190.145.143 (MAC: 6e:8c:20:2a:6f:11): 17 pkts, 17184 bytes
+    48.211.4.16 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 4921 bytes
+    fe80::49c:16d5:f416:b46 (MAC: 54:b8:02:ac:c4:f7): 1 pkts, 70 bytes
+    4.150.223.112 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 5696 bytes
+    74.125.200.188 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 930 bytes
+    49.44.227.79 (MAC: 6e:8c:20:2a:6f:11): 4968 pkts, 6220252 bytes
+    49.44.80.204 (MAC: 6e:8c:20:2a:6f:11): 20 pkts, 14490 bytes
+    49.44.84.78 (MAC: 6e:8c:20:2a:6f:11): 33 pkts, 25213 bytes
+    23.57.75.155 (MAC: 6e:8c:20:2a:6f:11): 9 pkts, 1020 bytes
+    1.1.1.1 (MAC: 6e:8c:20:2a:6f:11): 31 pkts, 12374 bytes
+    150.171.22.11 (MAC: 6e:8c:20:2a:6f:11): 17 pkts, 16710 bytes
+    172.253.118.119 (MAC: 6e:8c:20:2a:6f:11): 1364 pkts, 1592024 bytes
+    18.161.216.101 (MAC: 6e:8c:20:2a:6f:11): 90 pkts, 468481 bytes
+    142.250.193.163 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 7961 bytes
+    142.251.153.4 (MAC: 6e:8c:20:2a:6f:11): 183 pkts, 55610 bytes
+    49.44.227.77 (MAC: 6e:8c:20:2a:6f:11): 2309 pkts, 2862545 bytes
+    49.44.142.48 (MAC: 6e:8c:20:2a:6f:11): 23 pkts, 10623 bytes
+    142.251.152.6 (MAC: 6e:8c:20:2a:6f:11): 380 pkts, 46048 bytes
+    142.251.222.131 (MAC: 6e:8c:20:2a:6f:11): 34 pkts, 18857 bytes
+    142.251.221.110 (MAC: 6e:8c:20:2a:6f:11): 215 pkts, 90462 bytes
+    99.86.182.96 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 8776 bytes
+    142.251.220.110 (MAC: 6e:8c:20:2a:6f:11): 160 pkts, 70924 bytes
+    104.17.110.183 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 4936 bytes
+    172.217.112.4 (MAC: 6e:8c:20:2a:6f:11): 132 pkts, 130434 bytes
+    99.86.182.6 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 6878 bytes
+    104.18.35.23 (MAC: 6e:8c:20:2a:6f:11): 19 pkts, 6415 bytes
+    52.84.205.4 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 8320 bytes
+    172.64.147.179 (MAC: 6e:8c:20:2a:6f:11): 20 pkts, 8885 bytes
+    172.67.74.152 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 5542 bytes
+    34.128.128.0 (MAC: 6e:8c:20:2a:6f:11): 46 pkts, 31793 bytes
+    104.21.84.101 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 9261 bytes
+    142.251.221.98 (MAC: 6e:8c:20:2a:6f:11): 224 pkts, 462235 bytes
+    57.144.238.5 (MAC: 6e:8c:20:2a:6f:11): 9 pkts, 4547 bytes
+    4.150.223.108 (MAC: 6e:8c:20:2a:6f:11): 28 pkts, 20980 bytes
+    142.251.150.4 (MAC: 6e:8c:20:2a:6f:11): 95 pkts, 38922 bytes
+    57.144.49.32 (MAC: 6e:8c:20:2a:6f:11): 149 pkts, 166140 bytes
+    23.57.75.145 (MAC: 6e:8c:20:2a:6f:11): 10 pkts, 1094 bytes
+    49.44.142.49 (MAC: 6e:8c:20:2a:6f:11): 584 pkts, 639020 bytes
+    49.44.80.207 (MAC: 6e:8c:20:2a:6f:11): 1767 pkts, 2103972 bytes
+    172.253.118.132 (MAC: 6e:8c:20:2a:6f:11): 453 pkts, 529505 bytes
+    142.251.43.238 (MAC: 6e:8c:20:2a:6f:11): 7 pkts, 1597 bytes
+    fe80::e17d:776f:40c3:59d9 (MAC: 00:e0:4c:3a:18:90): 67 pkts, 7091 bytes
+    192.178.211.188 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 5138 bytes
+    129.227.192.13 (MAC: 6e:8c:20:2a:6f:11): 6 pkts, 344 bytes
+    35.190.63.69 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 6224 bytes
+    49.40.65.8 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 6828 bytes
+    49.44.136.113 (MAC: 6e:8c:20:2a:6f:11): 34 pkts, 4584 bytes
+    216.239.38.135 (MAC: 6e:8c:20:2a:6f:11): 105 pkts, 53862 bytes
+    49.44.227.78 (MAC: 6e:8c:20:2a:6f:11): 394 pkts, 449834 bytes
+    142.250.207.67 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 6640 bytes
+    49.44.142.47 (MAC: 6e:8c:20:2a:6f:11): 6384 pkts, 8103216 bytes
+    18.155.98.61 (MAC: 6e:8c:20:2a:6f:11): 47 pkts, 110740 bytes
+    49.44.80.206 (MAC: 6e:8c:20:2a:6f:11): 555 pkts, 700481 bytes
+    142.250.182.66 (MAC: 6e:8c:20:2a:6f:11): 103 pkts, 225527 bytes
+    18.64.211.113 (MAC: 6e:8c:20:2a:6f:11): 42 pkts, 12001 bytes
+    18.64.211.65 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 74 bytes
+    57.144.168.1 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 1324 bytes
+    57.144.42.141 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 3453 bytes
+    57.144.168.141 (MAC: 6e:8c:20:2a:6f:11): 19 pkts, 3939 bytes
+    57.144.242.1 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 3452 bytes
+    49.44.80.240 (MAC: 6e:8c:20:2a:6f:11): 19 pkts, 15048 bytes
+    49.44.80.236 (MAC: 6e:8c:20:2a:6f:11): 717 pkts, 920703 bytes
+    142.251.43.78 (MAC: 6e:8c:20:2a:6f:11): 25 pkts, 21568 bytes
+    13.227.254.140 (MAC: 6e:8c:20:2a:6f:11): 13 pkts, 6537 bytes
+    99.86.173.50 (MAC: 6e:8c:20:2a:6f:11): 41 pkts, 29261 bytes
+    52.205.213.37 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 5689 bytes
+    fe80::fc70:73ff:fe68:de43 (MAC: 00:e0:4c:3a:18:90): 2 pkts, 177 bytes
+    142.251.221.197 (MAC: 6e:8c:20:2a:6f:11): 29 pkts, 21227 bytes
+    44.231.76.127 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 74 bytes
+    44.236.127.245 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 74 bytes
+    49.44.232.98 (MAC: 6e:8c:20:2a:6f:11): 783 pkts, 960104 bytes
+    23.57.75.168 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 477 bytes
+    49.44.185.82 (MAC: 6e:8c:20:2a:6f:11): 121 pkts, 145029 bytes
+    74.125.130.119 (MAC: 6e:8c:20:2a:6f:11): 187 pkts, 200024 bytes
+    34.104.35.123 (MAC: 6e:8c:20:2a:6f:11): 66 pkts, 153942 bytes
+    142.251.155.119 (MAC: 6e:8c:20:2a:6f:11): 112 pkts, 40350 bytes
+    15.207.13.4 (MAC: 6e:8c:20:2a:6f:11): 20 pkts, 6728 bytes
+    74.125.200.119 (MAC: 6e:8c:20:2a:6f:11): 13 pkts, 10256 bytes
+    23.200.50.101 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 5792 bytes
+    18.155.99.46 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 6728 bytes
+    142.251.222.200 (MAC: 6e:8c:20:2a:6f:11): 10 pkts, 5478 bytes
+    23.211.60.82 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 477 bytes
+    20.42.65.85 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 9698 bytes
+    54.189.185.191 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 5043 bytes
+    74.125.130.188 (MAC: 6e:8c:20:2a:6f:11): 15 pkts, 9051 bytes
+    52.84.205.129 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 9611 bytes
+    192.178.211.192 (MAC: 6e:8c:20:2a:6f:11): 20 pkts, 7855 bytes
+    3.211.163.190 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 5361 bytes
+    142.250.205.14 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 8451 bytes
+    142.251.12.119 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 10359 bytes
+    49.40.49.132 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 66 bytes
+    13.235.202.91 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 5450 bytes
+    72.154.7.110 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 719 bytes
+    142.251.223.238 (MAC: 6e:8c:20:2a:6f:11): 176 pkts, 235434 bytes
+    142.250.67.46 (MAC: 6e:8c:20:2a:6f:11): 106 pkts, 23953 bytes
+    104.18.10.207 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 8199 bytes
+    104.21.94.218 (MAC: 6e:8c:20:2a:6f:11): 1411 pkts, 1761421 bytes
+    142.250.66.8 (MAC: 6e:8c:20:2a:6f:11): 117 pkts, 144813 bytes
+    69.41.167.159 (MAC: 6e:8c:20:2a:6f:11): 52 pkts, 26846 bytes
+    142.251.222.142 (MAC: 6e:8c:20:2a:6f:11): 36 pkts, 12258 bytes
+    104.18.40.68 (MAC: 6e:8c:20:2a:6f:11): 56 pkts, 13812 bytes
+    35.190.80.1 (MAC: 6e:8c:20:2a:6f:11): 50 pkts, 20394 bytes
+    163.53.76.86 (MAC: 6e:8c:20:2a:6f:11): 44 pkts, 37138 bytes
+    49.44.136.83 (MAC: 6e:8c:20:2a:6f:11): 110 pkts, 188046 bytes
+    104.17.24.14 (MAC: 6e:8c:20:2a:6f:11): 9 pkts, 2996 bytes
+    151.101.129.155 (MAC: 6e:8c:20:2a:6f:11): 6 pkts, 1953 bytes
+    142.250.205.74 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 7018 bytes
+    69.41.167.139 (MAC: 6e:8c:20:2a:6f:11): 50 pkts, 41495 bytes
+    45.43.142.5 (MAC: 6e:8c:20:2a:6f:11): 10 pkts, 10022 bytes
+    172.241.7.254 (MAC: 6e:8c:20:2a:6f:11): 86 pkts, 134012 bytes
+    34.36.209.50 (MAC: 6e:8c:20:2a:6f:11): 62 pkts, 10874 bytes
+    23.202.229.132 (MAC: 6e:8c:20:2a:6f:11): 188 pkts, 181536 bytes
+    162.247.243.24 (MAC: 6e:8c:20:2a:6f:11): 27 pkts, 7120 bytes
+    49.44.136.10 (MAC: 6e:8c:20:2a:6f:11): 82 pkts, 239512 bytes
+    129.227.30.5 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 54 bytes
+    69.41.166.148 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 6496 bytes
+    172.255.103.120 (MAC: 6e:8c:20:2a:6f:11): 111 pkts, 264587 bytes
+    142.250.183.162 (MAC: 6e:8c:20:2a:6f:11): 29 pkts, 14005 bytes
+    49.44.227.81 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 11488 bytes
+    150.171.110.87 (MAC: 6e:8c:20:2a:6f:11): 19 pkts, 12788 bytes
+    23.193.56.41 (MAC: 6e:8c:20:2a:6f:11): 43 pkts, 118640 bytes
+    104.21.57.182 (MAC: 6e:8c:20:2a:6f:11): 41 pkts, 29794 bytes
+    151.101.195.42 (MAC: 6e:8c:20:2a:6f:11): 49 pkts, 121664 bytes
+    23.109.135.13 (MAC: 6e:8c:20:2a:6f:11): 10 pkts, 849 bytes
+    69.41.166.22 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 654 bytes
+    23.109.135.36 (MAC: 6e:8c:20:2a:6f:11): 9 pkts, 720 bytes
+    57.155.104.224 (MAC: 6e:8c:20:2a:6f:11): 189 pkts, 313260 bytes
+    69.41.167.99 (MAC: 6e:8c:20:2a:6f:11): 13 pkts, 5618 bytes
+    172.217.24.131 (MAC: 6e:8c:20:2a:6f:11): 81 pkts, 47155 bytes
+    23.202.229.49 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 954 bytes
+    142.250.183.168 (MAC: 6e:8c:20:2a:6f:11): 13 pkts, 7131 bytes
+    104.16.79.73 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 66 bytes
+    142.251.222.163 (MAC: 6e:8c:20:2a:6f:11): 151 pkts, 161004 bytes
+    142.250.66.14 (MAC: 6e:8c:20:2a:6f:11): 44 pkts, 21820 bytes
+    104.18.42.140 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 4522 bytes
+    139.45.195.5 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 7106 bytes
+    142.251.128.99 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 6812 bytes
+    184.84.233.202 (MAC: 6e:8c:20:2a:6f:11): 28 pkts, 46162 bytes
+    13.226.244.75 (MAC: 6e:8c:20:2a:6f:11): 13 pkts, 2662 bytes
+    72.25.64.2 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 5086 bytes
+    18.180.23.88 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 5689 bytes
+    172.64.145.116 (MAC: 6e:8c:20:2a:6f:11): 28 pkts, 13239 bytes
+    104.21.71.63 (MAC: 6e:8c:20:2a:6f:11): 51 pkts, 59349 bytes
+    23.109.135.12 (MAC: 6e:8c:20:2a:6f:11): 27 pkts, 15971 bytes
+    142.251.222.162 (MAC: 6e:8c:20:2a:6f:11): 48 pkts, 58598 bytes
+    142.251.43.66 (MAC: 6e:8c:20:2a:6f:11): 7 pkts, 1931 bytes
+    104.21.49.247 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 8478 bytes
+    99.86.182.100 (MAC: 6e:8c:20:2a:6f:11): 32 pkts, 14706 bytes
+    35.74.181.22 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 4772 bytes
+    172.241.7.178 (MAC: 6e:8c:20:2a:6f:11): 28 pkts, 12304 bytes
+    172.241.7.222 (MAC: 6e:8c:20:2a:6f:11): 35 pkts, 12788 bytes
+    172.241.7.246 (MAC: 6e:8c:20:2a:6f:11): 44 pkts, 23947 bytes
+    172.241.7.210 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 2720 bytes
+    23.109.135.102 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 4964 bytes
+    142.250.182.67 (MAC: 6e:8c:20:2a:6f:11): 23 pkts, 17558 bytes
+    142.251.43.46 (MAC: 6e:8c:20:2a:6f:11): 111 pkts, 27796 bytes
+    99.86.182.93 (MAC: 6e:8c:20:2a:6f:11): 64 pkts, 56648 bytes
+    52.84.205.113 (MAC: 6e:8c:20:2a:6f:11): 67 pkts, 51805 bytes
+    49.40.21.194 (MAC: 6e:8c:20:2a:6f:11): 7 pkts, 5814 bytes
+    172.67.140.134 (MAC: 6e:8c:20:2a:6f:11): 256 pkts, 287921 bytes
+    52.85.118.52 (MAC: 6e:8c:20:2a:6f:11): 6 pkts, 956 bytes
+    172.241.7.27 (MAC: 6e:8c:20:2a:6f:11): 7 pkts, 588 bytes
+    172.241.7.58 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 327 bytes
+    fe80::7080:fff:febe:26e8 (MAC: 72:80:0f:be:26:e8): 1 pkts, 70 bytes
+    31.13.80.35 (MAC: 6e:8c:20:2a:6f:11): 6 pkts, 3707 bytes
+    142.251.43.225 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 65 bytes
+    104.17.208.5 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 10578 bytes
+    142.251.43.131 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 6475 bytes
+    49.40.11.41 (MAC: 6e:8c:20:2a:6f:11): 15 pkts, 6263 bytes
+    13.225.5.39 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 6644 bytes
+    54.192.35.107 (MAC: 6e:8c:20:2a:6f:11): 9 pkts, 1219 bytes
+    172.217.24.14 (MAC: 6e:8c:20:2a:6f:11): 228 pkts, 451906 bytes
+    142.251.221.174 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 4668 bytes
+    104.16.80.73 (MAC: 6e:8c:20:2a:6f:11): 17 pkts, 8711 bytes
+    192.0.66.60 (MAC: 6e:8c:20:2a:6f:11): 53 pkts, 53850 bytes
+    172.217.24.142 (MAC: 6e:8c:20:2a:6f:11): 29 pkts, 17062 bytes
+    142.251.221.131 (MAC: 6e:8c:20:2a:6f:11): 26 pkts, 17041 bytes
+    49.44.136.55 (MAC: 6e:8c:20:2a:6f:11): 26 pkts, 65013 bytes
+    34.106.86.104 (MAC: 6e:8c:20:2a:6f:11): 24 pkts, 6647 bytes
+    18.155.99.61 (MAC: 6e:8c:20:2a:6f:11): 27 pkts, 160185 bytes
+    192.0.76.3 (MAC: 6e:8c:20:2a:6f:11): 7 pkts, 6089 bytes
+    23.200.49.26 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 2125 bytes
+    18.155.99.40 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 74 bytes
+    49.44.136.18 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 1137 bytes
+    172.64.155.119 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 4981 bytes
+    118.214.101.42 (MAC: 6e:8c:20:2a:6f:11): 79 pkts, 147824 bytes
+    151.101.130.202 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 448 bytes
+    142.251.220.98 (MAC: 6e:8c:20:2a:6f:11): 15 pkts, 7471 bytes
+    18.161.216.37 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 576 bytes
+    34.96.70.87 (MAC: 6e:8c:20:2a:6f:11): 7 pkts, 4954 bytes
+    34.102.146.192 (MAC: 6e:8c:20:2a:6f:11): 7 pkts, 4928 bytes
+    23.200.48.234 (MAC: 6e:8c:20:2a:6f:11): 5 pkts, 377 bytes
+    142.250.206.66 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 68 bytes
+    172.66.1.242 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 11596 bytes
+    34.223.199.221 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 7275 bytes
+    3.233.87.136 (MAC: 6e:8c:20:2a:6f:11): 7 pkts, 745 bytes
+    162.247.243.29 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 1535 bytes
+    54.197.124.126 (MAC: 6e:8c:20:2a:6f:11): 5 pkts, 357 bytes
+    172.64.155.110 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 837 bytes
+    104.18.3.135 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 5198 bytes
+    54.155.18.159 (MAC: 6e:8c:20:2a:6f:11): 5 pkts, 392 bytes
+    66.117.22.190 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 327 bytes
+    104.18.26.73 (MAC: 6e:8c:20:2a:6f:11): 7 pkts, 1450 bytes
+    151.101.65.155 (MAC: 6e:8c:20:2a:6f:11): 6 pkts, 1953 bytes
+    142.251.153.119 (MAC: 6e:8c:20:2a:6f:11): 13 pkts, 6248 bytes
+    172.67.170.1 (MAC: 6e:8c:20:2a:6f:11): 77 pkts, 99605 bytes
+    3.33.220.150 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 341 bytes
+    142.250.66.2 (MAC: 6e:8c:20:2a:6f:11): 53 pkts, 29516 bytes
+    182.161.73.173 (MAC: 6e:8c:20:2a:6f:11): 22 pkts, 13069 bytes
+    151.101.1.91 (MAC: 6e:8c:20:2a:6f:11): 43 pkts, 10107 bytes
+    104.21.66.10 (MAC: 6e:8c:20:2a:6f:11): 488 pkts, 342960 bytes
+    99.86.182.52 (MAC: 6e:8c:20:2a:6f:11): 284 pkts, 363616 bytes
+    142.251.222.130 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 6378 bytes
+    136.69.42.170 (MAC: 6e:8c:20:2a:6f:11): 160 pkts, 24201 bytes
+    34.107.140.113 (MAC: 6e:8c:20:2a:6f:11): 116 pkts, 21550 bytes
+    104.18.26.193 (MAC: 6e:8c:20:2a:6f:11): 78 pkts, 30479 bytes
+    172.67.221.192 (MAC: 6e:8c:20:2a:6f:11): 17 pkts, 9018 bytes
+    23.109.134.32 (MAC: 6e:8c:20:2a:6f:11): 191 pkts, 75696 bytes
+    51.79.154.29 (MAC: 6e:8c:20:2a:6f:11): 142 pkts, 27428 bytes
+    23.106.127.37 (MAC: 6e:8c:20:2a:6f:11): 101 pkts, 20945 bytes
+    4.243.157.117 (MAC: 6e:8c:20:2a:6f:11): 91 pkts, 25229 bytes
+    34.254.219.252 (MAC: 6e:8c:20:2a:6f:11): 82 pkts, 16029 bytes
+    23.106.127.160 (MAC: 6e:8c:20:2a:6f:11): 13 pkts, 5883 bytes
+    212.95.38.74 (MAC: 6e:8c:20:2a:6f:11): 89 pkts, 29176 bytes
+    13.229.47.174 (MAC: 6e:8c:20:2a:6f:11): 7 pkts, 378 bytes
+    34.149.50.64 (MAC: 6e:8c:20:2a:6f:11): 89 pkts, 16363 bytes
+    172.66.162.254 (MAC: 6e:8c:20:2a:6f:11): 40 pkts, 27470 bytes
+    129.227.30.14 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 54 bytes
+    142.251.222.194 (MAC: 6e:8c:20:2a:6f:11): 34 pkts, 27496 bytes
+    15.236.241.135 (MAC: 6e:8c:20:2a:6f:11): 19 pkts, 6062 bytes
+    142.251.221.97 (MAC: 6e:8c:20:2a:6f:11): 32 pkts, 17408 bytes
+    142.250.77.98 (MAC: 6e:8c:20:2a:6f:11): 15 pkts, 7740 bytes
+    57.144.56.144 (MAC: 6e:8c:20:2a:6f:11): 15 pkts, 4028 bytes
+    100.29.69.117 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 198 bytes
+    57.144.125.32 (MAC: 6e:8c:20:2a:6f:11): 51 pkts, 126817 bytes
+    82.145.213.8 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 163 bytes
+    172.66.170.159 (MAC: 6e:8c:20:2a:6f:11): 38 pkts, 17908 bytes
+    104.18.19.98 (MAC: 6e:8c:20:2a:6f:11): 9 pkts, 4150 bytes
+    142.250.207.72 (MAC: 6e:8c:20:2a:6f:11): 71 pkts, 58551 bytes
+    18.155.99.27 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 13804 bytes
+    142.251.43.193 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 66 bytes
+    172.67.69.66 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 5451 bytes
+    34.36.214.49 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 4897 bytes
+    49.44.145.37 (MAC: 6e:8c:20:2a:6f:11): 27 pkts, 10424 bytes
+    135.125.170.108 (MAC: 6e:8c:20:2a:6f:11): 24 pkts, 6330 bytes
+    27.123.42.205 (MAC: 6e:8c:20:2a:6f:11): 5 pkts, 987 bytes
+    135.125.170.28 (MAC: 6e:8c:20:2a:6f:11): 17 pkts, 5769 bytes
+    182.161.73.131 (MAC: 6e:8c:20:2a:6f:11): 18 pkts, 6821 bytes
+    69.173.158.64 (MAC: 6e:8c:20:2a:6f:11): 10 pkts, 7331 bytes
+    69.173.158.92 (MAC: 6e:8c:20:2a:6f:11): 41 pkts, 12862 bytes
+    142.251.221.194 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 514 bytes
+    27.123.43.205 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 66 bytes
+    104.20.0.161 (MAC: 6e:8c:20:2a:6f:11): 32 pkts, 13920 bytes
+    18.140.43.42 (MAC: 6e:8c:20:2a:6f:11): 6 pkts, 894 bytes
+    34.144.233.101 (MAC: 6e:8c:20:2a:6f:11): 15 pkts, 8828 bytes
+    152.228.215.159 (MAC: 6e:8c:20:2a:6f:11): 33 pkts, 25498 bytes
+    47.130.6.73 (MAC: 6e:8c:20:2a:6f:11): 20 pkts, 9555 bytes
+    4.243.157.191 (MAC: 6e:8c:20:2a:6f:11): 24 pkts, 15061 bytes
+    151.101.130.49 (MAC: 6e:8c:20:2a:6f:11): 68 pkts, 12187 bytes
+    142.251.223.162 (MAC: 6e:8c:20:2a:6f:11): 45 pkts, 11880 bytes
+    34.1.250.35 (MAC: 6e:8c:20:2a:6f:11): 21 pkts, 8580 bytes
+    35.169.71.173 (MAC: 6e:8c:20:2a:6f:11): 15 pkts, 9707 bytes
+    104.18.41.104 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 411 bytes
+    80.82.210.217 (MAC: 6e:8c:20:2a:6f:11): 22 pkts, 11430 bytes
+    51.79.152.76 (MAC: 6e:8c:20:2a:6f:11): 18 pkts, 8317 bytes
+    35.244.154.8 (MAC: 6e:8c:20:2a:6f:11): 9 pkts, 5014 bytes
+    141.94.175.218 (MAC: 6e:8c:20:2a:6f:11): 5 pkts, 1778 bytes
+    104.20.39.95 (MAC: 6e:8c:20:2a:6f:11): 20 pkts, 12927 bytes
+    3.0.235.245 (MAC: 6e:8c:20:2a:6f:11): 7 pkts, 883 bytes
+    172.66.151.220 (MAC: 6e:8c:20:2a:6f:11): 22 pkts, 1985 bytes
+    15.204.155.3 (MAC: 6e:8c:20:2a:6f:11): 15 pkts, 7786 bytes
+    103.67.201.72 (MAC: 6e:8c:20:2a:6f:11): 7 pkts, 4116 bytes
+    159.65.230.82 (MAC: 6e:8c:20:2a:6f:11): 7 pkts, 6298 bytes
+    72.28.123.104 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 331 bytes
+    35.207.140.152 (MAC: 6e:8c:20:2a:6f:11): 5 pkts, 370 bytes
+    34.240.47.88 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 272 bytes
+    34.36.216.150 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 7025 bytes
+    34.2.23.33 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 4604 bytes
+    13.250.16.180 (MAC: 6e:8c:20:2a:6f:11): 10 pkts, 5700 bytes
+    23.106.127.165 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 74 bytes
+    172.66.154.88 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 4170 bytes
+    172.67.72.113 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 8838 bytes
+    80.77.87.190 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 2434 bytes
+    150.136.156.92 (MAC: 6e:8c:20:2a:6f:11): 6 pkts, 3942 bytes
+    103.231.99.209 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 181 bytes
+    69.147.224.39 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 140 bytes
+    131.153.206.100 (MAC: 6e:8c:20:2a:6f:11): 10 pkts, 5329 bytes
+    13.228.29.185 (MAC: 6e:8c:20:2a:6f:11): 6 pkts, 4224 bytes
+    136.110.189.215 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 66 bytes
+    172.67.72.108 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 7020 bytes
+    131.153.206.80 (MAC: 6e:8c:20:2a:6f:11): 9 pkts, 5744 bytes
+    172.111.38.111 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 74 bytes
+    52.74.105.28 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 230 bytes
+    172.111.38.86 (MAC: 6e:8c:20:2a:6f:11): 5 pkts, 326 bytes
+    35.213.7.90 (MAC: 6e:8c:20:2a:6f:11): 6 pkts, 958 bytes
+    104.26.15.135 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 7382 bytes
+    104.26.6.88 (MAC: 6e:8c:20:2a:6f:11): 6 pkts, 2634 bytes
+    34.96.105.8 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 1426 bytes
+    172.111.38.54 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 4307 bytes
+    182.161.73.164 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 343 bytes
+    50.17.254.21 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 341 bytes
+    104.26.9.169 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 418 bytes
+    18.142.215.137 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 335 bytes
+    100.26.31.2 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 156 bytes
+    72.28.123.105 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 261 bytes
+    80.77.82.130 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 327 bytes
+    70.42.32.127 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 312 bytes
+    104.16.55.62 (MAC: 6e:8c:20:2a:6f:11): 13 pkts, 16676 bytes
+    3.112.152.219 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 261 bytes
+    172.240.35.228 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 128 bytes
+    49.44.144.26 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 66 bytes
+    49.44.136.90 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 319 bytes
+    13.69.239.69 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 10190 bytes
+    142.251.221.195 (MAC: 6e:8c:20:2a:6f:11): 18 pkts, 2550 bytes
+    49.44.136.17 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 222 bytes
+    131.153.206.103 (MAC: 6e:8c:20:2a:6f:11): 5 pkts, 410 bytes
+    142.251.43.34 (MAC: 6e:8c:20:2a:6f:11): 41 pkts, 18646 bytes
+    51.79.154.31 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 74 bytes
+    49.44.80.205 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 11410 bytes
+    49.44.185.80 (MAC: 6e:8c:20:2a:6f:11): 18 pkts, 12536 bytes
+    34.54.185.74 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 321 bytes
+    67.199.150.83 (MAC: 6e:8c:20:2a:6f:11): 40 pkts, 35657 bytes
+    103.229.10.211 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 3597 bytes
+    49.44.136.11 (MAC: 6e:8c:20:2a:6f:11): 19 pkts, 11902 bytes
+    54.72.24.105 (MAC: 6e:8c:20:2a:6f:11): 22 pkts, 14500 bytes
+    52.84.205.116 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 8807 bytes
+    99.86.182.68 (MAC: 6e:8c:20:2a:6f:11): 22 pkts, 19751 bytes
+    3.112.165.138 (MAC: 6e:8c:20:2a:6f:11): 17 pkts, 6383 bytes
+    130.211.115.4 (MAC: 6e:8c:20:2a:6f:11): 37 pkts, 12232 bytes
+    103.231.99.231 (MAC: 6e:8c:20:2a:6f:11): 15 pkts, 5666 bytes
+    99.86.182.63 (MAC: 6e:8c:20:2a:6f:11): 109 pkts, 47423 bytes
+    49.44.136.88 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 12494 bytes
+    98.87.100.164 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 5016 bytes
+    172.217.24.110 (MAC: 6e:8c:20:2a:6f:11): 13 pkts, 5536 bytes
+    34.18.10.222 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 206 bytes
+    35.219.224.178 (MAC: 6e:8c:20:2a:6f:11): 15 pkts, 5989 bytes
+    151.101.193.108 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 229 bytes
+    104.18.25.18 (MAC: 6e:8c:20:2a:6f:11): 9 pkts, 4352 bytes
+    34.160.128.112 (MAC: 6e:8c:20:2a:6f:11): 46 pkts, 20050 bytes
+    216.239.36.158 (MAC: 6e:8c:20:2a:6f:11): 24 pkts, 9380 bytes
+    18.161.216.45 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 749 bytes
+    18.161.216.9 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 1098 bytes
+    18.161.216.98 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 140 bytes
+    35.190.125.54 (MAC: 6e:8c:20:2a:6f:11): 17 pkts, 8846 bytes
+    104.20.24.93 (MAC: 6e:8c:20:2a:6f:11): 7 pkts, 1167 bytes
+    49.44.113.9 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 4462 bytes
+    151.101.65.108 (MAC: 6e:8c:20:2a:6f:11): 13 pkts, 5344 bytes
+    52.221.81.247 (MAC: 6e:8c:20:2a:6f:11): 10 pkts, 1067 bytes
+    34.4.35.11 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 156 bytes
+    151.101.194.49 (MAC: 6e:8c:20:2a:6f:11): 6 pkts, 1698 bytes
+    43.249.38.110 (MAC: 6e:8c:20:2a:6f:11): 13 pkts, 5889 bytes
+    47.131.106.68 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 3956 bytes
+    131.153.206.102 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 156 bytes
+    4.243.157.56 (MAC: 6e:8c:20:2a:6f:11): 24 pkts, 7169 bytes
+    162.159.141.246 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 4084 bytes
+    35.244.195.33 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 264 bytes
+    172.64.146.152 (MAC: 6e:8c:20:2a:6f:11): 11 pkts, 4919 bytes
+    3.163.238.4 (MAC: 6e:8c:20:2a:6f:11): 212 pkts, 291956 bytes
+    172.64.41.3 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 4087 bytes
+    35.171.211.239 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 206 bytes
+    23.44.10.19 (MAC: 6e:8c:20:2a:6f:11): 5 pkts, 2146 bytes
+    23.44.10.201 (MAC: 6e:8c:20:2a:6f:11): 9 pkts, 4226 bytes
+    35.214.247.56 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 12361 bytes
+    99.86.182.18 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 603 bytes
+    104.20.40.222 (MAC: 6e:8c:20:2a:6f:11): 8 pkts, 4109 bytes
+    142.251.221.170 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 139 bytes
+    49.44.241.19 (MAC: 6e:8c:20:2a:6f:11): 176 pkts, 577978 bytes
+    57.144.53.54 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 110 bytes
+    49.44.172.81 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 108 bytes
+    57.144.55.54 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 110 bytes
+    163.70.140.62 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 220 bytes
+    50.115.7.52 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 54 bytes
+    135.125.170.98 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 831 bytes
+    57.144.176.1 (MAC: 6e:8c:20:2a:6f:11): 6 pkts, 3876 bytes
+    45.137.176.88 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 686 bytes
+    57.144.169.54 (MAC: 6e:8c:20:2a:6f:11): 759 pkts, 527023 bytes
+    57.144.57.54 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 110 bytes
+    23.211.60.74 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 477 bytes
+    4.243.157.68 (MAC: 6e:8c:20:2a:6f:11): 29 pkts, 5718 bytes
+    52.10.186.221 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 66 bytes
+    23.106.127.51 (MAC: 6e:8c:20:2a:6f:11): 22 pkts, 5925 bytes
+    54.75.124.31 (MAC: 6e:8c:20:2a:6f:11): 17 pkts, 2308 bytes
+    34.160.152.31 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 11639 bytes
+    23.106.127.48 (MAC: 6e:8c:20:2a:6f:11): 6 pkts, 1585 bytes
+    34.193.171.116 (MAC: 6e:8c:20:2a:6f:11): 3 pkts, 1670 bytes
+    134.209.217.76 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 858 bytes
+    8.2.110.13 (MAC: 6e:8c:20:2a:6f:11): 7 pkts, 4939 bytes
+    20.42.65.94 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 54 bytes
+    23.211.60.80 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 477 bytes
+    49.44.185.78 (MAC: 6e:8c:20:2a:6f:11): 16 pkts, 10620 bytes
+    57.144.52.1 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 10685 bytes
+    163.70.144.35 (MAC: 6e:8c:20:2a:6f:11): 14 pkts, 10141 bytes
+    72.28.123.110 (MAC: 6e:8c:20:2a:6f:11): 2 pkts, 156 bytes
+    23.106.127.170 (MAC: 6e:8c:20:2a:6f:11): 4 pkts, 327 bytes
+    13.107.139.11 (MAC: 6e:8c:20:2a:6f:11): 13 pkts, 10224 bytes
+    142.251.157.119 (MAC: 6e:8c:20:2a:6f:11): 12 pkts, 6256 bytes
+    130.211.23.194 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 66 bytes
+    18.155.99.44 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 66 bytes
+    104.20.20.189 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 66 bytes
+    72.34.249.209 (MAC: 6e:8c:20:2a:6f:11): 1 pkts, 54 bytes
+
+15. Final CSV SHA-256 Hash:
+    ca77c2ee7bec6004d295ac010e972e9dda6a35156cbaff325a895cf6ae6f48e0
+
+16. Extractor Origin:
+    Extractor Hash from Manifest: 025a4ff99cdd76668cce2139d356e626384a4c64cbcbcf6e240a960dc89c621b
+    -> VALIDATED: Matches canonical UnifiedFeatureExtractor!
+
+=================================
+FINAL ASSESSMENT: PASS

@@ -1,0 +1,58 @@
+{
+  "hosts": [
+    {
+      "id": "EA:56:04:C1:31:3B/None",
+      "mac": "EA:56:04:C1:31:3B",
+      "vlan": "None",
+      "innerVlan": "None",
+      "outerTpid": "0x0000",
+      "configured": false,
+      "suspended": false,
+      "ipAddresses": [
+        "10.10.10.103"
+      ],
+      "locations": [
+        {
+          "elementId": "of:0000000000000001",
+          "port": "3"
+        }
+      ]
+    },
+    {
+      "id": "54:B8:02:AC:C4:F7/None",
+      "mac": "54:B8:02:AC:C4:F7",
+      "vlan": "None",
+      "innerVlan": "None",
+      "outerTpid": "0x0000",
+      "configured": false,
+      "suspended": false,
+      "ipAddresses": [
+        "10.10.10.181"
+      ],
+      "locations": [
+        {
+          "elementId": "of:0000000000000001",
+          "port": "3"
+        }
+      ]
+    },
+    {
+      "id": "6E:8C:20:2A:6F:11/None",
+      "mac": "6E:8C:20:2A:6F:11",
+      "vlan": "None",
+      "innerVlan": "None",
+      "outerTpid": "0x0000",
+      "configured": false,
+      "suspended": false,
+      "ipAddresses": [
+        "10.10.10.1"
+      ],
+      "locations": [
+        {
+          "elementId": "of:0000000000000001",
+          "port": "1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "Flow Duration": {
+    "reference_mean": 3262928.69196,
+    "candidate_mean": 116479.91016,
+    "composite_difference_percent": 94.2
+  },
+  "Total Fwd Packets": {
+    "reference_mean": 4.36978,
+    "candidate_mean": 1.01962,
+    "composite_difference_percent": 81.06
+  },
+  "Total Backward Packets": {
+    "reference_mean": 3.39994,
+    "candidate_mean": 1.02874,
+    "composite_difference_percent": 71.21
+  },
+  "Total Length of Fwd Packets": {
+    "reference_mean": 246.34488,
+    "candidate_mean": 1.57096,
+    "composite_difference_percent": 98.41
+  },
+  "Total Length of Bwd Packets": {
+    "reference_mean": 543.21296,
+    "candidate_mean": 36.24696,
+    "composite_difference_percent": 88.32
+  },
+  "Fwd Packet Length Max": {
+    "reference_mean": 177.06376,
+    "candidate_mean": 0.8214,
+    "composite_difference_percent": 96.7
+  },
+  "Fwd Packet Length Min": {
+    "reference_mean": 1.43698,
+    "candidate_mean": 0.02784,
+    "composite_difference_percent": 42.57
+  },
+  "Fwd Packet Length Mean": {
+    "reference_mean": 54.43510069552843,
+    "candidate_mean": 0.22014236952256003,
+    "composite_difference_percent": 96.19
+  },
+  "Fwd Packet Length Std": {
+    "reference_mean": 89.66623352740395,
+    "candidate_mean": 0.3189663898808,
+    "composite_difference_percent": 96.95
+  },
+  "Bwd Packet Length Max": {
+    "reference_mean": 141.62382,
+    "candidate_mean": 1.13112,
+    "composite_difference_percent": 94.98
+  },
+  "Bwd Packet Length Min": {
+    "reference_mean": 3.38012,
+    "candidate_mean": 0.02632,
+    "composite_difference_percent": 46.18
+  },
+  "Bwd Packet Length Mean": {
+    "reference_mean": 39.05660754076624,
+    "candidate_mean": 0.3011053569096,
+    "composite_difference_percent": 94.6
+  },
+  "Bwd Packet Length Std": {
+    "reference_mean": 58.25844581707914,
+    "candidate_mean": 0.32631406936359997,
+    "composite_difference_percent": 97.05
+  },
+  "Flow Bytes/s": {
+    "reference_mean": 50578.77575786217,
+    "candidate_mean": 356.49931664244,
+    "composite_difference_percent": 99.44
+  },
+  "Flow Packets/s": {
+    "reference_mean": 6616.5696293919445,
+    "candidate_mean": 735199.4900525622,
+    "composite_difference_percent": 31631.43
+  },
+  "Flow IAT Mean": {
+    "reference_mean": 150072.27775028415,
+    "candidate_mean": 55157.84562843261,
+    "composite_difference_percent": 66.42
+  },
+  "Flow IAT Std": {
+    "reference_mean": 215514.18192273498,
+    "candidate_mean": 2053.274937245983,
+    "composite_difference_percent": 95.66
+  },
+  "Flow IAT Max": {
+    "reference_mean": 788911.13554,
+    "candidate_mean": 59385.55826,
+    "composite_difference_percent": 89.8
+  },
+  "Flow IAT Min": {
+    "reference_mean": 40468.47882,
+    "candidate_mean": 54073.93314,
+    "composite_difference_percent": 57.63
+  },
+  "Fwd IAT Total": {
+    "reference_mean": 3201208.88888,
+    "candidate_mean": 116809.7082,
+    "composite_difference_percent": 94.13
+  },
+  "Fwd IAT Mean": {
+    "reference_mean": 237189.6319409557,
+    "candidate_mean": 56968.58928764794,
+    "composite_difference_percent": 73.84
+  },
+  "Fwd IAT Std": {
+    "reference_mean": 221230.74702059242,
+    "candidate_mean": 1207.342135807187,
+    "composite_difference_percent": 98.15
+  },
+  "Fwd IAT Max": {
+    "reference_mean": 769482.48438,
+    "candidate_mean": 59389.41136,
+    "composite_difference_percent": 89.53
+  },
+  "Fwd IAT Min": {
+    "reference_mean": 88422.15076,
+    "candidate_mean": 56251.1474,
+    "composite_difference_percent": 61.28
+  },
+  "Bwd IAT Total": {
+    "reference_mean": 2334292.82948,
+    "candidate_mean": 6492.2893,
+    "composite_difference_percent": 98.97
+  },
+  "Bwd IAT Mean": {
+    "reference_mean": 196171.390399981,
+    "candidate_mean": 2729.9153417699717,
+    "composite_difference_percent": 93.65
+  },
+  "Bwd IAT Std": {
+    "reference_mean": 176016.826672203,
+    "candidate_mean": 780.4775969046399,
+    "composite_difference_percent": 73.06
+  },
+  "Bwd IAT Max": {
+    "reference_mean": 556658.13178,
+    "candidate_mean": 3974.79766,
+    "composite_difference_percent": 97.21
+  },
+  "Bwd IAT Min": {
+    "reference_mean": 69948.8559,
+    "candidate_mean": 2185.68052,
+    "composite_difference_percent": 66.99
+  },
+  "Fwd PSH Flags": {
+    "reference_mean": 0.012,
+    "candidate_mean": 0.00038,
+    "composite_difference_percent": 44.73
+  },
+  "Bwd PSH Flags": {
+    "reference_mean": 0.0,
+    "candidate_mean": 0.0,
+    "composite_difference_percent": 0.0
+  },
+  "Fwd URG Flags": {
+    "reference_mean": 0.0,
+    "candidate_mean": 0.0,
+    "composite_difference_percent": 0.0
+  },
+  "Bwd URG Flags": {
+    "reference_mean": 0.0,
+    "candidate_mean": 0.0,
+    "composite_difference_percent": 0.0
+  },
+  "Fwd Header Length": {
+    "reference_mean": 83.21488,
+    "candidate_mean": 40.46544,
+    "composite_difference_percent": 65.5
+  },
+  "Bwd Header Length": {
+    "reference_mean": 71.97088,
+    "candidate_mean": 20.89016,
+    "composite_difference_percent": 67.91
+  },
+  "Fwd Packets/s": {
+    "reference_mean": 5981.966658548607,
+    "candidate_mean": 367600.2534084578,
+    "composite_difference_percent": 30920.3
+  },
+  "Bwd Packets/s": {
+    "reference_mean": 627.4570756678241,
+    "candidate_mean": 367599.2366117296,
+    "composite_difference_percent": 2513564.71
+  },
+  "Min Packet Length": {
+    "reference_mean": 1.4157,
+    "candidate_mean": 0.024,
+    "composite_difference_percent": 42.59
+  },
+  "Max Packet Length": {
+    "reference_mean": 224.99586,
+    "candidate_mean": 1.39976,
+    "composite_difference_percent": 95.02
+  },
+  "Packet Length Mean": {
+    "reference_mean": 39.84388618508374,
+    "candidate_mean": 0.3476691428606,
+    "composite_difference_percent": 93.59
+  }
+}

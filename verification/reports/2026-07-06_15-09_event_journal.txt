@@ -1,0 +1,24 @@
+====================================================================
+  SDN SENTINEL — Phase 5E: Event Journal Consistency
+  Read-only. No side effects. Safe to run repeatedly.
+  Report File: /home/mahanth-s/sdnproject/verification/reports/2026-07-06_15-09_event_journal.txt
+====================================================================
+
+  ── Verification Results ──
+  Journal file readable                                ✅ PASS         100 entries
+  Journal status distribution                          ✅ PASS         {'failed': 9, 'rollback': 9, 'pending': 45, 'success': 37}
+  Backend /hosts reachable (enforcement states)        ✅ PASS         16 device policies
+  ONOS sentinel flows readable                         ✅ PASS         0 sentinel flow(s)
+  No SUCCESS/FAILED inconsistencies                    ✅ PASS         0 inconsistency(-ies) found
+  No orphaned PENDING transactions                     ✅ PASS         0 orphaned transaction(s)
+  Journal FAILED rate < 30%                            ✅ PASS         9.0% failed (9/100)
+
+  ── Inconsistency Report ──
+  ✅ No SUCCESS/FAILED inconsistencies detected.
+
+  ── Orphaned Pending Transactions ──
+  ✅ No orphaned PENDING transactions.
+
+====================================================================
+  Overall: PASS=7 FAIL=0
+====================================================================

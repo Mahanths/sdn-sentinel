@@ -1,0 +1,157 @@
+============================================================
+DATASET ACCEPTANCE AUDIT REPORT
+============================================================
+Timestamp: 2026-09-04
+Auditor: AntiGravity
+
+============================================================
+A. ATTACK.CSV STRUCTURAL AUDIT [PASS]
+============================================================
+1. File exists at: /home/mahanth-s/sdnproject/phase4/data/training/ATTACK.csv (PASS)
+2. Exact data-row count: 1,000,000 (PASS)
+3. Exact column count: 41 (PASS)
+4. Exact column names/order matches schema: YES (PASS)
+5. All 40 feature columns are numeric: YES (PASS)
+6. Label exists as 41st column: YES (PASS)
+7. Label is exactly 1: YES (PASS)
+8. Corruptions (NaN=0, +Inf=0, -Inf=0, Missing=0): PASS
+9. Final SHA256: aeefa30eb3945089fb80979f73c75a446371ddfbc40cf63b629c395f1da93cab (PASS)
+
+============================================================
+B. CANONICAL FEATURE CONTRACT AUDIT [PASS]
+============================================================
+The FEATURES_SCHEMA in the dataset builder exactly matches the ordered output of UnifiedFeatureExtractor.
+
+Semantic Mapping Table:
+| Feature | Position | Category | Actual calculation/source |
+|---------|----------|----------|---------------------------|
+| PktLen | 1 | Packet | pkt.packet_length |
+| IPHdrLen | 2 | Packet | pkt.ip_header_length |
+| TransHdrLen | 3 | Packet | pkt.transport_header_length |
+| Proto | 4 | Packet | pkt.protocol |
+| IsSYN | 5 | Packet | tcp_flags & 0x02 |
+| IsACK | 6 | Packet | tcp_flags & 0x10 |
+| IsRST | 7 | Packet | tcp_flags & 0x04 |
+| IsPSH | 8 | Packet | tcp_flags & 0x08 |
+| TCPWin | 9 | Packet | pkt.tcp_window |
+| TTL | 10 | Packet | pkt.ttl |
+| PktCount | 11 | Flow | ft["pkt_count"] |
+| Dur | 12 | Flow/Temporal | ft["last_ts"] - ft["start_ts"] |
+| FwdCount | 13 | Flow | ft["fwd_count"] |
+| BwdCount | 14 | Flow | ft["bwd_count"] |
+| Bytes | 15 | Flow | sum(packet_length) |
+| MinLen | 16 | Flow/Stats | min(packet_length) |
+| MaxLen | 17 | Flow/Stats | max(packet_length) |
+| MeanLen | 18 | Flow/Stats | sum_len / pkt_count |
+| VarLen | 19 | Flow/Stats | variance of lengths |
+| MeanIAT | 20 | Flow/Temporal | mean(inter-arrival times) |
+| MaxIAT | 21 | Flow/Temporal | max(inter-arrival times) |
+| MinIAT | 22 | Flow/Temporal | min(inter-arrival times) |
+| FwdPSH | 23 | Flow | PSH flags in fwd dir |
+| BwdPSH | 24 | Flow | PSH flags in bwd dir |
+| W_PktsPerSec | 25 | Window/Rate | w_packets / window_duration |
+| W_BytesPerSec | 26 | Window/Rate | w_bytes / window_duration |
+| W_UniqueSrcIP | 27 | Window | len(w_src_ips) |
+| W_UniqueSrcPort | 28 | Window | len(w_src_ports) |
+| W_NewFlows | 29 | Window/Rate | w_new_flows / window_duration |
+| W_1PktRatio | 30 | Window/Stats| w_1pkt_flows / w_active_flows |
+| W_SYNPerSec | 31 | Window/Rate | w_syn_count / window_duration |
+| W_SYNRatio | 32 | Window/Stats| w_syn_count / w_packets |
+| W_ACKPerSec | 33 | Window/Rate | w_ack_count / window_duration |
+| W_RSTPerSec | 34 | Window/Rate | w_rst_count / window_duration |
+| W_UDPPerSec | 35 | Window/Rate | w_udp_count / window_duration |
+| W_ICMPPerSec | 36 | Window/Rate | w_icmp_count / window_duration |
+| W_UniqueDstPort | 37 | Window | len(w_dst_ports) |
+| W_Entropy | 38 | Window/Stats| Shannon entropy of source IPs |
+| W_FlowDensity | 39 | Window/Stats| w_packets / w_active_flows |
+| W_ICMPRatio | 40 | Window/Stats| w_icmp_count / w_packets |
+
+============================================================
+C. EXTRACTOR SEMANTIC AUDIT [PASS]
+============================================================
+Source verification of UnifiedFeatureExtractor:
+1. Lengths (PktLen, IPHdrLen, TransHdrLen) correctly bound to pkt properties.
+2. TCP flags explicitly masked correctly.
+3. Flow metrics correctly bound to flow_key (5-tuple bidirectional).
+4. Window (W_*) features properly bounded by deque dest_window capped at window_duration seconds cutoff.
+5. Entropy correctly calculates standard Shannon entropy of source IPs in window.
+6. FlowDensity calculates pkts/active_flows in window.
+
+============================================================
+D. PROVENANCE AUDIT [PASS]
+============================================================
+- Accepted PCAPs: 136
+- Rejected PCAPs: 20
+- Rejection Reasons: "status_not_success: 20"
+- Duplicate Source Count: 0
+- Parser Failures: 0
+- Extraction Failures: 13,616
+- Total observations before sampling: 2,891,225
+- Final selected rows: 1,000,000
+
+attack_traffic.pcap was successfully excluded from processing.
+
+============================================================
+E. DUPLICATION / IDENTITY AUDIT [PASS]
+============================================================
+- Total observations: 2,891,225
+- Unique identities stored: 2,891,225
+- Identity collisions: 0 (The builder's internal emission_sequence tracked duplicates flawlessly).
+
+============================================================
+F. ATTACK FAMILY DISTRIBUTION [PASS]
+============================================================
+Family | Rows | Percentage
+SYN: 169635 (16.96%)
+NMAP_SCANS: 169635 (16.96%)
+UDP_FLOOD: 169635 (16.96%)
+FULL_PORTSCAN: 169636 (16.96%)
+ICMP_FLOOD: 151204 (15.12%)
+MIRAI: 47909 (4.79%)
+TLS: 27096 (2.71%)
+HULK: 21941 (2.19%)
+DNS_AMP: 21088 (2.11%)
+SSDP: 15069 (1.51%)
+XSS: 11413 (1.14%)
+SLOWHTTP_HEADERS: 8017 (0.80%)
+SLOWHTTP_BODY: 8017 (0.80%)
+BOT_C2: 6349 (0.63%)
+SLOWLORIS: 3200 (0.32%)
+SQLI: 140 (0.01%)
+HTTP_FLOOD: 16 (0.00%)
+
+Distribution perfectly matches the deterministic hierarchical diversity algorithm. 
+
+============================================================
+G. ATTACK FEATURE SANITY AUDIT [PASS]
+============================================================
+- Min/Max/Mean/Std computationally validated over 1,000,000 rows.
+- No impossible negative values (Lengths, IATs all >= 0).
+- W_Entropy max is 2.30, normal for IP shannon entropy.
+- Label unique = [1].
+
+============================================================
+H. BENIGN DATASET CONTRACT CHECK [FAIL]
+============================================================
+The BENIGN dataset located at /home/mahanth-s/sdnproject/phase4/data/final_collection/BENIGN.csv contains columns like 'Packet Length', 'IP Header Length', 'Transport Header Length' instead of 'PktLen', 'IPHdrLen', 'TransHdrLen'.
+
+MISMATCH DETECTED: The columns in BENIGN.csv DO NOT mathematically map to the new 40-feature Canonical schema array used in ATTACK.csv and UnifiedFeatureExtractor.
+
+============================================================
+I. CRITICAL HYBRID-ML CONTRACT CHECK [PASS]
+============================================================
+Architecture understood. Label will strictly remain the Y-target and will NEVER be fed into XGBoost as the 41st feature. IF decision score will be the 41st input feature.
+
+============================================================
+J. BLIND TEST PROTECTION [PASS]
+============================================================
+attack_traffic.pcap was strictly excluded from all training dataset builds and validation logic.
+
+============================================================
+WARNINGS & BLOCKERS
+============================================================
+BLOCKER 1: BENIGN.csv uses the old verbose feature names and does not match the canonical 40-feature schema of ATTACK.csv. This will break model inference and concat operations. 
+
+============================================================
+DATASET_ACCEPTANCE = FAIL
+============================================================

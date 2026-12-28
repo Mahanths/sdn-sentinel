@@ -1,0 +1,17 @@
+{
+  "dataset": "DS-0015",
+  "required_actions": [
+    {
+      "feature": "Bwd IAT Total",
+      "operation": "multiply",
+      "value": 1000,
+      "reason": "Statistical inference: scale suggests milliseconds"
+    },
+    {
+      "feature": "Bwd IAT Mean",
+      "operation": "multiply",
+      "value": 1000,
+      "reason": "Statistical inference: scale suggests milliseconds"
+    }
+  ]
+}

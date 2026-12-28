@@ -1,0 +1,42 @@
+=== BASELINE STATE ===
+\n--- Historical Datasets Hashes ---
+a1822bff9876803723dd3de0f1808e0e32fa9bfbe35e02bc242fe57ebeebb32e  runtime_dataset/csv/benign_session.csv
+dd5d2aca4f8954c02c398e73589526d14aeb718a68e8c004387f2dcc8ddd8d74  runtime_dataset/csv/attack_session.csv
+a720fae8a7b8a0b728167aedb1cd4b206dfe336000ac14144eed615f442c9dc9  data/dataset_v3/master_benign_clean.csv
+\n--- Git Hash ---
+abf5c16ccca3402f54f7396b045df388c357d615
+\n--- Java Artifacts Hashes ---
+db4b0ff6b982c837e4ab63bb7b0ecf165e4d37aa06952101e304bc541dd950f8  common-ml-core/target/common-ml-core-1.0-SNAPSHOT.jar
+ee7f9f51f6dbe01c856fe16e0c75f3ea65388665987d902b1d346746f8281707  telemetry-service/target/telemetry-service-1.0-SNAPSHOT.jar
+d9eb32fc4d8394e1a82638d71137c87f595d03f53828afd516882254fad5ec6e  telemetry-service/target/telemetry-service-1.0-SNAPSHOT-jar-with-dependencies.jar
+\n--- Models & Schema Hashes ---
+a663f3d7126f1a1d814797a96e309fc034c8843711caba88530fe1c59e8e7385  models_v2/feature_list_v2.json
+55e16e0c7a5d6cd8b4aecf35cdfa3449a3d4b354be6f42daa258101fee9360ac  ml_training_v2/preprocessor/preprocessing_metadata.json
+No models found
+\n--- Source File Hashes ---
+12450d7019b8b17bb3371c4d6f3acbd128a18b70e1b9471896fda9d8b4862141  common-ml-core/src/main/java/org/sdnsentinel/ml/FeatureExtractor.java
+f0221833709d670969cfbedd30ca8195742a36b06736bd0a02d1b267bab151dd  telemetry-service/src/main/java/org/sdnsentinel/telemetry/MLEngine.java
+e3036c79f3b5b34ca65c8c6892a2dd193443f83f7842d63bfba8bcb18dcbc64e  brain/api_server.py
+cff64fbff5b6fa40f2cd988fb852a9a41943c1ee62b8c3f9710e318ac494a089  brain/inference_engine.py
+\n--- Active Processes ---
+root        4596  0.0  0.0   2624  1800 ?        Ss   15:23   0:00 /bin/sh /root/onos/apache-karaf-4.2.14/bin/karaf server server server
+root        4831  2.3 14.0 7306508 1840772 ?     Sl   15:23   3:22 /usr/lib/jvm/zulu11/bin/java -Xms1g -Xmx3g --add-reads=java.xml=java.logging --add-exports=java.base/org.apache.karaf.specs.locator=java.xml,ALL-UNNAMED --patch-module java.base=/root/onos/apache-karaf-4.2.14/lib/endorsed/org.apache.karaf.specs.locator-4.2.14.jar --patch-module java.xml=/root/onos/apache-karaf-4.2.14/lib/endorsed/org.apache.karaf.specs.java.xml-4.2.14.jar --add-opens java.base/java.security=ALL-UNNAMED --add-opens java.base/java.net=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.util=ALL-UNNAMED --add-opens java.naming/javax.naming.spi=ALL-UNNAMED --add-opens java.rmi/sun.rmi.transport.tcp=ALL-UNNAMED --add-exports=java.base/sun.net.www.protocol.file=ALL-UNNAMED --add-exports=java.base/sun.net.www.protocol.ftp=ALL-UNNAMED --add-exports=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-exports=java.base/sun.net.www.protocol.https=ALL-UNNAMED --add-exports=java.base/sun.net.www.protocol.jar=ALL-UNNAMED --add-exports=java.base/sun.net.www.content.text=ALL-UNNAMED --add-exports=jdk.xml.dom/org.w3c.dom.html=ALL-UNNAMED --add-exports=jdk.naming.rmi/com.sun.jndi.url.rmi=ALL-UNNAMED --add-exports java.security.sasl/com.sun.security.sasl=ALL-UNNAMED -Dkaraf.instances=/root/onos/apache-karaf-4.2.14/instances -Dkaraf.home=/root/onos/apache-karaf-4.2.14 -Dkaraf.base=/root/onos/apache-karaf-4.2.14 -Dkaraf.data=/root/onos/apache-karaf-4.2.14/data -Dkaraf.etc=/root/onos/apache-karaf-4.2.14/etc -Dkaraf.log=/root/onos/apache-karaf-4.2.14/data/log -Dkaraf.restart.jvm.supported=true -Djava.io.tmpdir=/root/onos/apache-karaf-4.2.14/data/tmp -Djava.util.logging.config.file=/root/onos/apache-karaf-4.2.14/etc/java.util.logging.properties -Dkaraf.startLocalConsole=false -Dkaraf.startRemoteShell=true -classpath /root/onos/apache-karaf-4.2.14/lib/boot/opendmk_jmxremote_optional_jar-1.0-b01-ea.jar:/root/onos/apache-karaf-4.2.14/lib/boot/org.apache.karaf.diagnostic.boot-4.2.14.jar:/root/onos/apache-karaf-4.2.14/lib/boot/org.apache.karaf.jaas.boot-4.2.14.jar:/root/onos/apache-karaf-4.2.14/lib/boot/org.apache.karaf.main-4.2.14.jar:/root/onos/apache-karaf-4.2.14/lib/boot/org.apache.karaf.specs.activator-4.2.14.jar:/root/onos/apache-karaf-4.2.14/lib/boot/osgi.core-6.0.0.jar:/root/onos/apache-karaf-4.2.14/lib/jdk9plus/istack-commons-runtime-3.0.10.jar:/root/onos/apache-karaf-4.2.14/lib/jdk9plus/jakarta.xml.bind-api-2.3.3.jar:/root/onos/apache-karaf-4.2.14/lib/jdk9plus/javax.annotation-api-1.3.1.jar:/root/onos/apache-karaf-4.2.14/lib/jdk9plus/jaxb-runtime-2.3.3.jar:/root/onos/apache-karaf-4.2.14/lib/jdk9plus/org.apache.servicemix.specs.activation-api-1.2.1-1.2.1_3.jar:/root/onos/apache-karaf-4.2.14/lib/jdk9plus/txw2-2.3.3.jar org.apache.karaf.main.Main
+\n--- OVS & Mirror0 Status ---
+7de94b70-95f1-4432-beb0-16565a5d8445
+    Bridge s1
+        Controller "tcp:127.0.0.1:6653"
+            is_connected: true
+        fail_mode: standalone
+        Port ovs-wan
+            Interface ovs-wan
+        Port mirror0
+            Interface mirror0
+                type: internal
+        Port s1
+            Interface s1
+                type: internal
+        Port enx00e04c3a1890
+            Interface enx00e04c3a1890
+    ovs_version: "3.3.4"
+5: mirror0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/ether 02:85:55:26:7f:39 brd ff:ff:ff:ff:ff:ff

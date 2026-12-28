@@ -1,0 +1,36 @@
+{
+  "report_type": "bidirectional_block",
+  "generated_at": "2026-07-06T09:39:49Z",
+  "summary": {
+    "pass": 3,
+    "fail": 0
+  },
+  "results": [
+    {
+      "check": "OVS dump-flows reachable",
+      "pass": true,
+      "observed": "rc=0",
+      "expected": "rc=0",
+      "detail": ""
+    },
+    {
+      "check": "Backend /hosts reachable",
+      "pass": true,
+      "observed": "0 blocked host(s)"
+    },
+    {
+      "check": "Bidirectional block audit",
+      "pass": true,
+      "observed": "No blocked hosts \u2014 nothing to audit",
+      "detail": "Block a host manually, then re-run."
+    }
+  ],
+  "raw_evidence": {
+    "ovs_rc": 0,
+    "ovs_err": "",
+    "total_rules": 8,
+    "drop_rules_count": 0,
+    "blocked_host_count": 0,
+    "host_audits": []
+  }
+}

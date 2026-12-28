@@ -1,0 +1,172 @@
+[
+  {
+    "id": "ea9a1fc8-2939-4f64-9b10-2eab3c27a222",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "Enforcement Success",
+    "severity": "INFO",
+    "message": "Action 'unblock' verified in datapath",
+    "timestamp": 1783159432.6414974,
+    "tx_id": "evt-manual-625dfc55-be8a-4f22-9e23-a8f89d94425e",
+    "action": "unblock",
+    "status": "SUCCESS",
+    "resolved": 1,
+    "verification_stage": "SUCCESS",
+    "created_at": 1783159432.1241968,
+    "updated_at": 1783159432.6414974,
+    "completed_at": 1783159432.6414974
+  },
+  {
+    "id": "f19472de-2738-427f-b329-e6a417043636",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "FLOW VERIFIED",
+    "severity": "INFO",
+    "message": "Action: unblock | Details: Flow rules for MAC: 00:00:00:00:00:88 verified in OVS datapath | IP:  | User: system",
+    "timestamp": 1783159432.6445334
+  },
+  {
+    "id": "4c9115dc-8f9b-4a3a-ba88-838ecd0f867a",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "ACTION RECEIVED",
+    "severity": "INFO",
+    "message": "Action: unblock | Details: Manual unblock action received for MAC: 00:00:00:00:00:88 | IP: None | User: admin",
+    "timestamp": 1783159432.1216836
+  },
+  {
+    "id": "a6b15a7b-590f-4879-a33c-e2524ef3921d",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "FLOW VERIFY FAILED",
+    "severity": "CRITICAL",
+    "message": "Action: isolate | Details: Flow rules for MAC: 00:00:00:00:00:88 failed verification in OVS datapath. System DEGRADED. Rolled back. | IP:  | User: system",
+    "timestamp": 1783159431.093716
+  },
+  {
+    "id": "0858dec3-6701-4298-bca6-a63eda0dc979",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "ACTION RECEIVED",
+    "severity": "INFO",
+    "message": "Action: isolate | Details: Manual isolate action received for MAC: 00:00:00:00:00:88 | IP: None | User: admin",
+    "timestamp": 1783159430.5681574
+  },
+  {
+    "id": "caca9566-e813-495b-9205-8b13294429a5",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "FLOW VERIFY FAILED",
+    "severity": "CRITICAL",
+    "message": "Action: rate_limit | Details: Flow rules for MAC: 00:00:00:00:00:88 failed verification in OVS datapath. System DEGRADED. Rolled back. | IP:  | User: system",
+    "timestamp": 1783159429.5327797
+  },
+  {
+    "id": "a62aafec-6f83-41ac-936b-23e58e0cf89f",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "ACTION RECEIVED",
+    "severity": "INFO",
+    "message": "Action: rate_limit | Details: Manual rate_limit action received for MAC: 00:00:00:00:00:88 | IP: None | User: admin",
+    "timestamp": 1783159429.0081117
+  },
+  {
+    "id": "865d4d6d-42b8-4363-ac9a-fcc4ee0d8b7a",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "FLOW VERIFY FAILED",
+    "severity": "CRITICAL",
+    "message": "Action: block | Details: Flow rules for MAC: 00:00:00:00:00:88 failed verification in OVS datapath. System DEGRADED. Rolled back. | IP:  | User: system",
+    "timestamp": 1783159427.9809172
+  },
+  {
+    "id": "47463030-affa-4a8f-95c9-d278c289e6a8",
+    "mac": "00:00:00:00:00:88",
+    "alert_type": "ACTION RECEIVED",
+    "severity": "INFO",
+    "message": "Action: block | Details: Manual block action received for MAC: 00:00:00:00:00:88 | IP: None | User: admin",
+    "timestamp": 1783159427.4476733
+  },
+  {
+    "timestamp": "2026-07-04T09:56:59Z",
+    "tx_id": "evt-manual-cd3e6983-a82e-4147-b89b-cfcbcd637bf5",
+    "mac": "00:00:00:00:00:88",
+    "ip": null,
+    "action": "block",
+    "status": "pending",
+    "details": "Manual block action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:00:21Z",
+    "tx_id": "evt-manual-8dad702c-55c2-41bd-8a17-8862873d57c6",
+    "mac": "00:00:00:00:00:88",
+    "ip": null,
+    "action": "block",
+    "status": "pending",
+    "details": "Manual block action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:47Z",
+    "tx_id": "evt-manual-f42974df-91dc-479c-8c39-9d18164b576a",
+    "mac": "00:00:00:00:00:88",
+    "ip": null,
+    "action": "block",
+    "status": "pending",
+    "details": "Manual block action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:47Z",
+    "tx_id": "evt-manual-f42974df-91dc-479c-8c39-9d18164b576a",
+    "mac": "00:00:00:00:00:88",
+    "ip": "",
+    "action": "block",
+    "status": "failed",
+    "details": "Manual block action failed verification in OVS datapath, rolled back"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:49Z",
+    "tx_id": "evt-manual-42e4cf83-3c67-4efc-90a4-a8369601f491",
+    "mac": "00:00:00:00:00:88",
+    "ip": null,
+    "action": "rate_limit",
+    "status": "pending",
+    "details": "Manual rate_limit action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:49Z",
+    "tx_id": "evt-manual-42e4cf83-3c67-4efc-90a4-a8369601f491",
+    "mac": "00:00:00:00:00:88",
+    "ip": "",
+    "action": "rate_limit",
+    "status": "failed",
+    "details": "Manual rate_limit action failed verification in OVS datapath, rolled back"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:50Z",
+    "tx_id": "evt-manual-670c86bb-5a79-4365-b94b-c0b0511b88de",
+    "mac": "00:00:00:00:00:88",
+    "ip": null,
+    "action": "isolate",
+    "status": "pending",
+    "details": "Manual isolate action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:51Z",
+    "tx_id": "evt-manual-670c86bb-5a79-4365-b94b-c0b0511b88de",
+    "mac": "00:00:00:00:00:88",
+    "ip": "",
+    "action": "isolate",
+    "status": "failed",
+    "details": "Manual isolate action failed verification in OVS datapath, rolled back"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:52Z",
+    "tx_id": "evt-manual-625dfc55-be8a-4f22-9e23-a8f89d94425e",
+    "mac": "00:00:00:00:00:88",
+    "ip": null,
+    "action": "unblock",
+    "status": "pending",
+    "details": "Manual unblock action received"
+  },
+  {
+    "timestamp": "2026-07-04T10:03:52Z",
+    "tx_id": "evt-manual-625dfc55-be8a-4f22-9e23-a8f89d94425e",
+    "mac": "00:00:00:00:00:88",
+    "ip": "",
+    "action": "unblock",
+    "status": "success",
+    "details": "Manual unblock action verified in OVS datapath"
+  }
+]
